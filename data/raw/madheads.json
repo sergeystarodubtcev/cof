@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 243,
-  "seconds": 318.1,
+  "items": 242,
+  "seconds": 223.6,
   "ok": true,
   "error": null,
-  "at": "2026-11-28T08:04:33+00:00"
+  "at": "2026-11-29T07:40:48+00:00"
  },
  "items": [
   {
@@ -1115,23 +1115,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/uMwGcMMq6o",
-   "name": "Ручна кавомолка Hario Mini Black PRO",
-   "description": "Ручна кавомолка Hario Mini Black PRO|Hario Mini Black PRO manual coffee grinder",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/651/0/large.jpeg",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Ручна кавомолка Hario Mini Black PRO / Ручна кавомолка Hario Mini Black PRO",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2789.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/S66AGaCWMq4",
    "name": "Фільтри паперові Bravilor Bonamat",
    "description": "Фільтри паперові Bravilor Bonamat|Paper filters Bravilor Bonamat",
@@ -1263,6 +1246,23 @@
     {
      "weight_g": null,
      "price": 349.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/mY2c2ikweGs",
+   "name": "Електронні ваги Hario Polaris",
+   "description": "Електронні ваги Hario Polaris|Hario Polaris electronic scales",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/525/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Електронні ваги Hario Polaris / Електронні ваги Hario Polaris",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 5120.0,
      "available": true
     }
    ]
@@ -4017,23 +4017,6 @@
     {
      "weight_g": null,
      "price": 339.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/mY2c2ikweGs",
-   "name": "Електронні ваги Hario Polaris",
-   "description": "Електронні ваги Hario Polaris|Hario Polaris electronic scales",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/525/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Електронні ваги Hario Polaris / Електронні ваги Hario Polaris",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 5120.0,
      "available": true
     }
    ]

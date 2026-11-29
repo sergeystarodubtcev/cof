@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 93,
-  "seconds": 2012.4,
+  "seconds": 1931.3,
   "ok": true,
   "error": null,
-  "at": "2026-11-28T08:27:49+00:00"
+  "at": "2026-11-29T08:04:08+00:00"
  },
  "items": [
   {
@@ -2840,23 +2840,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/robusta-vietnam/",
-   "name": "Робуста Вьетнам 250 гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/4bb/ldybcczcahm9f5dq56o5jbxkm01jltag.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 545.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/aziatskoe-nikhao/",
    "name": "Азиатское Нихао 200гр",
    "description": "",
@@ -2869,6 +2852,23 @@
     {
      "weight_g": 200,
      "price": 528.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/robusta-vietnam/",
+   "name": "Робуста Вьетнам 250 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/4bb/ldybcczcahm9f5dq56o5jbxkm01jltag.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 545.0,
      "available": true
     }
    ]

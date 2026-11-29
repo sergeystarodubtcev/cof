@@ -20983,5 +20983,46 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-11-29T08:04:08+00:00",
+  "added": [],
+  "removed": [
+   {
+    "id": "e0d8b508612b",
+    "roaster": "bolshe",
+    "name": "Бразилия Коликоли",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-523254442371-braziliya-kolikoli",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ef41ba77134f",
+    "roaster": "madheads",
+    "name": "Ручна кавомолка Hario Mini Black PRO",
+    "url": "https://madheadscoffee.com/p/uMwGcMMq6o",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "71a6c83786f4",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Бобы тонка, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-boby-tonka-filtr-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b576acb2c278",
+    "roaster": "specialtyru",
+    "name": "Субмарина Колумбия Толима Декаф, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-tolima-dekaf-espresso-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "d1c986f2f3af",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Бленд Брауни, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-blend-brauni-espresso-250-g/",
+    "reason": "нет в наличии"
+   }
+  ]
  }
 ]

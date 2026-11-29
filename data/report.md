@@ -1,6 +1,6 @@
-# Обновление каталога 2026-11-28T08:28:19+00:00
+# Обновление каталога 2026-11-29T08:04:08+00:00
 
-Товаров: 1737, лотов у ≥2 обжарщиков: 124
+Товаров: 1732, лотов у ≥2 обжарщиков: 124
 
 ## Обжарщики
 
@@ -24,11 +24,11 @@
 | Yankee Sierra | tilda | 39 | ok |
 | Double B | tilda+generic | 0 | нет данных |
 | KANGA | generic | 37 | ok |
-| H2O | unreachable | 120 | старые данные |
+| H2O | bitrix+generic | 120 | ok |
 | Fauno Coffee | tilda | 37 | ok |
 | Stereo Coffee | tilda | 46 | ok |
-| Specialty.ru (собственная обжарка) | bitrix+generic | 197 | ok |
-| Bolshe Coffee Roasters | tilda | 58 | ok |
+| Specialty.ru (собственная обжарка) | bitrix+generic | 194 | ok |
+| Bolshe Coffee Roasters | tilda | 57 | ok |
 | Zerno Coffee Roasters | tilda | 40 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
 | The Welder Catherine | bitrix+generic | 94 | ok |
@@ -44,7 +44,7 @@
 | Kofeop Roastery | bitrix+generic | 23 | ok |
 | Нотик Кофе | bitrix+generic | 0 | нет данных |
 | Solo Coffee | woocommerce | 30 | ok |
-| Mad Heads | generic | 10 | ok |
+| Mad Heads | generic | 9 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
 ## Новые лоты (131)
@@ -53,8 +53,8 @@
 - **Bolshe Coffee Roasters** — [Бразилия амазонская робуста от Хуана Травейна](https://bolshecoffee.ru/coffee/tproduct/512406604-276930318343-braziliya-amazonskaya-robusta-ot-huana-t) — от 887 ₽
 - **Bolshe Coffee Roasters** — [Жидкость для очистки молочных систем](https://bolshecoffee.ru/gadgets/tproduct/1874321531-463978764272-zhidkost-dlya-ochistki-molochnih-sistem) — от 550 ₽
 - **Bolshe Coffee Roasters** — [Какао Кокосовый микс](https://bolshecoffee.ru/tproduct/1-246461685803-kakao-kokosovii-miks) — от 1900 ₽
-- **Bolshe Coffee Roasters** — [Кения Гатомбоя](https://bolshecoffee.ru/coffee/tproduct/512406604-927686838633-keniya-gatomboya) — от 1021 ₽
 - **Bolshe Coffee Roasters** — [Кения Гатомбоя](https://bolshecoffee.ru/coffee/tproduct/721156284-964738369113-keniya-gatomboya) — от 1021 ₽
+- **Bolshe Coffee Roasters** — [Кения Гатомбоя](https://bolshecoffee.ru/coffee/tproduct/512406604-927686838633-keniya-gatomboya) — от 1021 ₽
 - **Bolshe Coffee Roasters** — [Колумбия декаф](https://bolshecoffee.ru/coffee/tproduct/512384010-423776597393-kolumbiya-dekaf) — от 642 ₽
 - **Bolshe Coffee Roasters** — [Подставка под кофе Паллет](https://bolshecoffee.ru/gadgets/tproduct/477792610-515203477022-podstavka-pod-kofe-pallet) — от 390 ₽
 - **Bolshe Coffee Roasters** — [Порошок для очистки от кофейных масел](https://bolshecoffee.ru/gadgets/tproduct/1874321531-963620174522-poroshok-dlya-ochistki-ot-kofeinih-masel) — от 900 ₽
@@ -75,8 +75,8 @@
 - **Botanica Coffee** — [Сенча](https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-965628693541-sencha) — от 290 ₽
 - **Botanica Coffee** — [Те Гуань Инь](https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-380343669361-te-guan-in) — от 360 ₽
 - **Botanica Coffee** — [Чёрный с чабрецом](https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-872986038321-chyornii-s-chabretsom) — от 410 ₽
-- **Botanica Coffee** — [Эфиопия Нафкот Адмасу](https://botanicacoffee.ru/ethiopia-nafkot-admasu-filter) — от 1400 ₽
 - **Botanica Coffee** — [Эфиопия Нафкот Адмасу](https://botanicacoffee.ru/ethiopia-nafkot-admasu-espresso) — от 1400 ₽
+- **Botanica Coffee** — [Эфиопия Нафкот Адмасу](https://botanicacoffee.ru/ethiopia-nafkot-admasu-filter) — от 1400 ₽
 - **Caffeine Lab** — [Гватемала Блю Аярза для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-101929441382-gvatemala-blyu-ayarza-dlya-filtra) — от 955 ₽
 - **Caffeine Lab** — [Гватемала Блю Аярза для эспрессо](https://caffeinelab.ru/coffee/espresso/tproduct/834531917-687928832941-gvatemala-blyu-ayarza-dlya-espresso) — от 955 ₽
 - **Caffeine Lab** — [Колумбия Дулима для эспрессо](https://caffeinelab.ru/coffee/espresso/tproduct/834531917-803354497213-kolumbiya-dulima-dlya-espresso) — от 840 ₽
@@ -183,31 +183,10 @@
 - **Zerno Coffee Roasters** — [ЗИМНЯЯ ВИШНЯ](https://zerno.spb.ru/coffee/595518257133-zimnyaya-vishnya) — от 805 ₽
 - **Zerno Coffee Roasters** — [СНЕЖНО и НЕЖНО](https://zerno.spb.ru/coffee/339712732963-snezhno-i-nezhno) — от 805 ₽
 
-## Изменения этой проверки: +15 / −11
+## Изменения этой проверки: +0 / −5
 
-- ➕ **Tasty Coffee** — [Руанда Килимби Хани](https://shop.tastycoffee.ru/coffee/espresso-rwanda-kilimbi-honey-2026)
-- ➕ **Tasty Coffee** — [Перу Гейша Тереса Ливаке](https://shop.tastycoffee.ru/coffee/peru-geisha-teresa-livake)
-- ➕ **Tasty Coffee** — [Перу Гейша Дамиан Эспиноса](https://shop.tastycoffee.ru/coffee/peru-geisha-damian-espinosa)
-- ➕ **Tasty Coffee** — [Кения Киримири](https://shop.tastycoffee.ru/coffee/kenya-kirimiri-2026)
-- ➕ **Tasty Coffee** — [Мексика Декаф](https://shop.tastycoffee.ru/coffee/mexico-decaf)
-- ➕ **Tasty Coffee** — [Колумбия Розовая Гейша Монтеверде](https://shop.tastycoffee.ru/coffee/colombia-pink-geisha-monteverde)
-- ➕ **Tasty Coffee** — [Яркий микролот для эспрессо](https://shop.tastycoffee.ru/coffee/v-zernah?page=8)
-- ➕ **Tasty Coffee** — [Яркий микролот для эспрессо](https://shop.tastycoffee.ru/coffee/dlia-turki?page=8)
-- ➕ **Триптих** — [Thank you, little goat!](https://triptychcoffee.com/little-goat/tproduct/891179173343-thank-you-little-goat)
-- ➕ **Fauno Coffee** — [Ethiopia Balese Dinigu](https://fauno.coffee/catalog/ethiopia-balese-dinigu) (снова в продаже)
-- ➕ **Fauno Coffee** — [Rwanda Nyamasheke](https://fauno.coffee/catalog/rwanda-nyamasheke-washed) (снова в продаже)
-- ➕ **Fauno Coffee** — [Colombia Lychee](https://fauno.coffee/catalog/colombia-lychee) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Bloom-N-Brew Эфиопия Гуджи, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-bloom-n-brew-efiopiya-gudzhi-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Bloom-N-Brew Кения АА, фильтр 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-bloom-n-brew-keniya-aa-filtr-200-g/)
-- ➕ **Bolshe Coffee Roasters** — [Фильтры Hario VCF-02-100W белые](https://bolshecoffee.ru/gadgets/tproduct/477792449-602970607181-filtri-hario-vcf-02-100w-belie) (снова в продаже)
-- ➖ **Caffeine Lab** — Колумбия Росадо для фильтра (нет в наличии)
-- ➖ **Fauno Coffee** — Verona Espresso Blend (нет в наличии)
-- ➖ **KANGA** — Микс трех вкусов 9 шт (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Коджо Коста-Рика Лос-Сантос Кристиан Альварес, эспрессо, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Нева Кофе Ростерс Колумбия Уила Омблигон, фильтр, 200 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Субмарина Гватемала Перископ Фернандо Диас, эспрессо, 200 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Кения Муранга Иригуини, эспрессо, 250 г (нет в наличии)
-- ➖ **The Welder Catherine** — Галараствор Колумбия Компанья Либертад Ф6 (пропал с сайта)
-- ➖ **The Welder Catherine** — Галараствор Эфиопия Ворка (пропал с сайта)
-- ➖ **The Welder Catherine** — Кения Олбаната (пропал с сайта)
-- ➖ **The Welder Catherine** — Кения Олбаната (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Бразилия Коликоли (нет в наличии)
+- ➖ **Mad Heads** — Ручна кавомолка Hario Mini Black PRO (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Бразилия Бобы тонка, фильтр, 200 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Субмарина Колумбия Толима Декаф, эспрессо, 200 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Бленд Брауни, эспрессо, 250 г (нет в наличии)
