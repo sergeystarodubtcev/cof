@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 461,
-  "seconds": 1252.7,
+  "items": 462,
+  "seconds": 943.1,
   "ok": true,
   "error": null,
-  "at": "2026-11-29T07:50:49+00:00"
+  "at": "2026-11-30T08:42:35+00:00"
  },
  "items": [
   {
@@ -785,38 +785,6 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-sidra-edinson-argote",
-   "name": "Колумбия Сидра Эдинсон Арготе",
-   "description": "Колумбия Сидра Эдинсон Арготе, мытый фанки — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795165334.2722-colombia-sidra-edinson-argote-768.jpg",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Уила, Опорапа",
-    "Способ обработки": "мытый фанки",
-    "Высота произрастания": "1800 м",
-    "Урожай": "2026",
-    "Разновидность": "сидра"
-   },
-   "gallery": [
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795165334.3774-colombia-sidra-edinson-argote-1024.jpg",
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795165334.1591-colombia-sidra-edinson-argote-480.jpg"
-   ],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1679.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5709.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://shop.tastycoffee.ru/coffee/espresso-rwanda-nyamasheke-2026",
    "name": "Руанда Ньямашеке",
    "description": "Руанда Ньямашеке для эспрессо в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
@@ -844,38 +812,6 @@
     {
      "weight_g": 1000,
      "price": 3569.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-java-las-flores",
-   "name": "Колумбия Ява Лас-Флорес",
-   "description": "Колумбия Ява Лас-Флорес, инфьюзд — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1794562904.6718-colombia-java-las-flores-front-768.jpg",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Уила, Асеведо",
-    "Способ обработки": "инфьюзд",
-    "Высота произрастания": "1700–1780 м",
-    "Урожай": "2026",
-    "Разновидность": "ява"
-   },
-   "gallery": [
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1794562904.8073-colombia-java-las-flores-front-1024.jpg",
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1794562904.4857-colombia-java-las-flores-front-480.jpg"
-   ],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1519.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5159.0,
      "available": true
     }
    ]
@@ -1311,64 +1247,6 @@
     {
      "weight_g": 1000,
      "price": 3669.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/ethiopia-chelchele-2026",
-   "name": "Эфиопия Челчеле",
-   "description": "Эфиопия Челчеле, натуральный — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/ethiopia-chelchele-2026-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Гедео",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "1900–2100 м",
-    "Урожай": "2026",
-    "Разновидность": "местные"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1139.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3869.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-ethiopia-gedeb",
-   "name": "Эфиопия Гедеб",
-   "description": "Эфиопия Гедеб, натуральный — купить свежеобжаренный кофе для эспрессо в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-ethiopia-gedeb-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "эспрессо",
-    "Регион": "Гедео",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "2000–2200 м",
-    "Урожай": "2026",
-    "Разновидность": "местные"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1139.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3869.0,
      "available": true
     }
    ]
@@ -2177,61 +2055,6 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-pink-geisha-monteverde",
-   "name": "Колумбия Розовая Гейша Монтеверде",
-   "description": "Колумбия Розовая Гейша Монтеверде, натуральный фанки — купить свежеобжаренный кофе для фильтра. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795781555.3649-colombia-pink-geisha-monteverde-front-768.jpg",
-   "category": "",
-   "specs": {
-    "Сорт": "недели",
-    "Степень обжарки": "фильтр",
-    "Регион": "Толима",
-    "Способ обработки": "натуральный фанки",
-    "Высота произрастания": "1900 м",
-    "Урожай": "2026",
-    "Разновидность": "гейша"
-   },
-   "gallery": [
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795781555.4943-colombia-pink-geisha-monteverde-front-1024.jpg",
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795781555.2141-colombia-pink-geisha-monteverde-front-480.jpg"
-   ],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 100,
-     "price": 739.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-stripped-bourbon-las-brisas",
-   "name": "Колумбия Стриппд Бурбон Лас-Брисас",
-   "description": "Колумбия Стриппд Бурбон Лас-Брисас , натуральный — купить свежеобжаренный кофе для фильтра. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795165641.0956-colombia-stripped-bourbon-las-brisas-768.jpg",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Уила, Асеведо",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "1800 м",
-    "Урожай": "2026",
-    "Разновидность": "стриппд бурбон"
-   },
-   "gallery": [
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795165641.1907-colombia-stripped-bourbon-las-brisas-1024.jpg",
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1795165640.9691-colombia-stripped-bourbon-las-brisas-480.jpg"
-   ],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 100,
-     "price": 819.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://shop.tastycoffee.ru/coffee/yemen-manaha-anaerobic",
    "name": "Йемен Манаха Анаэробный",
    "description": "Йемен Манаха Анаэробный, натуральный фанки — купить свежеобжаренный кофе для фильтра в пачках по 100 г. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
@@ -2254,33 +2077,6 @@
     {
      "weight_g": 100,
      "price": 1129.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-pacamara-las-brisas",
-   "name": "Колумбия Пакамара Лас-Брисас",
-   "description": "Колумбия Пакамара Лас-Брисас, натуральный — купить свежеобжаренный кофе для фильтра. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1793248747.627-colombia-pacamara-las-brisas-front-1-768.jpg",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Уила, Асеведо",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "1800 м",
-    "Урожай": "2026",
-    "Разновидность": "пакамара"
-   },
-   "gallery": [
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1793248747.751-colombia-pacamara-las-brisas-front-1-1024.jpg",
-    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1793248747.0204-colombia-pacamara-las-brisas-front-1-480.jpg"
-   ],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 100,
-     "price": 869.0,
      "available": true
     }
    ]
@@ -2407,14 +2203,13 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/v-zernah?page=8",
+   "url": "https://shop.tastycoffee.ru/coffee/bright-espresso-microlot",
    "name": "Яркий микролот для эспрессо",
    "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
    "category": "",
    "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
+    "Степень обжарки": "эспрессо"
    },
    "gallery": [],
    "available": true,
@@ -2468,45 +2263,6 @@
     {
      "weight_g": null,
      "price": 1749.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/bright-espresso-microlot",
-   "name": "Яркий микролот для эспрессо",
-   "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/dlia-turki?page=8",
-   "name": "Яркий микролот для эспрессо",
-   "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
      "available": true
     }
    ]
@@ -3956,6 +3712,28 @@
      "weight_g": 1000,
      "price": 4039.0,
      "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/cleanskin",
+   "name": "Клин Скин",
+   "description": "Мы обжариваем кофе ежедневно, и иногда у нас остаются небольшие партии свежего кофе. Эта смесь может включать моносорт, микролот или разные смеси для эспрессо, фильтра и декафа. В пачке будет свежеобжаренная арабика по сниженной цене с обжаркой до 7 дней назад.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack6/alt-mono/cleanskin2024.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 689.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2339.0,
+     "available": true
     }
    ]
   },
@@ -14116,6 +13894,299 @@
     {
      "weight_g": 1000,
      "price": 3939.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-ethiopia-chelchele-2025",
+   "name": "Эфиопия Челчеле",
+   "description": "Эфиопия Челчеле сладкий кофе с нотами вишни, кураги, листа смородины и какао. Кофе из Эфиопии свежеобжаренный в пачках по 250, 1000 гр.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760091630.2189-espresso-ethiopia-chelchele-2025-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Гедео",
+    "Способ обработки": "натуральный",
+    "Высота произрастания": "1900 –2100 м",
+    "Урожай": "2024/2025",
+    "Разновидность": "местные"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760091632.4532-espresso-ethiopia-chelchele-2025-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760091634.1971-espresso-ethiopia-chelchele-2025-beans-768.webp"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 949.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3229.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-costa-rica-ceres-encinos-2025",
+   "name": "Коста-Рика Церес Энсинос",
+   "description": "Кофе Коста-Рика Церес Энсинос в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1759486582.1734-espresso-costa-rica-ceres-encinos-2025-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Тарразу",
+    "Способ обработки": "хани",
+    "Высота произрастания": "1400 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1759486584.3208-espresso-costa-rica-ceres-encinos-2025-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1759486585.9709-espresso-costa-rica-ceres-encinos-2025-beans-768.webp"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1079.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3179.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-ethiopia-solomon-getu",
+   "name": "Эфиопия Соломон Гету",
+   "description": "Эфиопия Соломон Гету в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. Акция! При покупке 6 пачек кофе 250 г - подарок!",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760096541.6324-espresso-ethiopia-solomon-getu-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Гедео",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "2000–2200 м",
+    "Урожай": "2024/2025",
+    "Разновидность": "местные"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760096543.8893-espresso-ethiopia-solomon-getu-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760096545.5712-espresso-ethiopia-solomon-getu-beans-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289620.8137-espresso-ethiopia-solomon-getu-front-768.jpg"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 929.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3159.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-ethiopia-geri-anaerobic",
+   "name": "Эфиопия Гери Анаэробный",
+   "description": "Эфиопия Гери Анаэробный в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. Акция! При покупке 6 пачек кофе 250 г - подарок!",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1779450009.3974-espresso-ethiopia-geri-anaerobic-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Кочере",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "1900–2000 м",
+    "Урожай": "2024/2025",
+    "Разновидность": "местные"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1779450011.387-espresso-ethiopia-geri-anaerobic-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1779450012.9207-espresso-ethiopia-geri-anaerobic-beans-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289620.4271-espresso-ethiopia-geri-anaerobic-front-768.jpg"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1029.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3499.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-costa-rica-la-fila",
+   "name": "Коста-Рика Ла Фила",
+   "description": "Коста-Рика Ла Фила в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. Акция! При покупке 6 пачек кофе 250 г - подарок!",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1770374342.179-espresso-costa-rica-la-fila-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Брунка",
+    "Способ обработки": "натуральный",
+    "Высота произрастания": "1700 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1770374344.2497-espresso-costa-rica-la-fila-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1770374345.6557-espresso-costa-rica-la-fila-beans-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289620.0855-espresso-costa-rica-la-fila-front-768.jpg"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1059.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3599.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/ethiopia-mukera-taco-2025",
+   "name": "Эфиопия Мукера Тако",
+   "description": "Купить кофе Эфиопия Мукера Тако в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1770712800.9891-ethiopia-mukera-taco-2025-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Гедеб",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "2000–2200 м",
+    "Урожай": "2024/2025",
+    "Разновидность": "местные"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1770712803.0825-ethiopia-mukera-taco-2025-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1770712804.6423-ethiopia-mukera-taco-2025-beans-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289619.6079-ethiopia-mukera-taco-2025-front-768.jpg"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1099.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3739.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-tematica",
+   "name": "Коста-Рика Тематика",
+   "description": "Купить кофе Коста-Рика Тематика в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1764361927.6147-costa-rica-tematica-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Ла Пастора",
+    "Способ обработки": "натуральный",
+    "Высота произрастания": "1400 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1764361929.5943-costa-rica-tematica-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1764361931.1167-costa-rica-tematica-beans-768.webp"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1159.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3939.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/kenya-kamviu-peaberry",
+   "name": "Кения Камвиу Пиберри",
+   "description": "Купить кофе Кения Камвиу Пиберри в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760097826.0547-kenya-kamviu-peaberry-250-768.webp",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Эмбу",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1700–1900 м",
+    "Урожай": "2025",
+    "Разновидность": "SL28, SL34"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760097828.2744-kenya-kamviu-peaberry-1000-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product/1760097829.8331-kenya-kamviu-peaberry-beans-768.webp",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289618.8626-kenya-kamviu-peaberry-front-768.jpg"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 979.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3329.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/kenya-gituara",
+   "name": "Кения Гитуара",
+   "description": "Купить кофе Кения Гитуара в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289618.3984-kenya-gituara-front-768.jpg",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Ньери",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1700–1900 м",
+    "Урожай": "2025",
+    "Разновидность": "SL28, SL34"
+   },
+   "gallery": [
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289618.5249-kenya-gituara-front-1024.jpg",
+    "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/product-description/1782289618.2563-kenya-gituara-front-480.jpg"
+   ],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 999.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3399.0,
      "available": false
     }
    ]

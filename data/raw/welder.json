@@ -3,10 +3,10 @@
   "id": "welder",
   "platform": "bitrix+generic",
   "items": 121,
-  "seconds": 1356.5,
+  "seconds": 1128.3,
   "ok": true,
   "error": null,
-  "at": "2026-11-29T07:54:20+00:00"
+  "at": "2026-11-30T08:47:15+00:00"
  },
  "items": [
   {
@@ -29,7 +29,7 @@
    "variants": [
     {
      "weight_g": 90,
-     "price": 4245.0,
+     "price": 3995.0,
      "available": true
     }
    ]
@@ -671,11 +671,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": 250,
-     "price": 1593.0,
-     "available": true
-    },
     {
      "weight_g": 250,
      "price": 1593.0,
@@ -3164,11 +3159,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": 250,
-     "price": 1593.0,
-     "available": true
-    },
     {
      "weight_g": 250,
      "price": 1593.0,

@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 242,
-  "seconds": 223.6,
+  "items": 240,
+  "seconds": 264.4,
   "ok": true,
   "error": null,
-  "at": "2026-11-29T07:40:48+00:00"
+  "at": "2026-11-30T08:37:43+00:00"
  },
  "items": [
   {
@@ -1149,23 +1149,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/E8oMQKCeE8g",
-   "name": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 600 мл",
-   "description": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 600 мл|Glass serving kettle Hario BARISTA V60, Volume - 600 ml",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/545/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 600 мл / Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 600 мл",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1053.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/O068koi28S4",
    "name": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл",
    "description": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл|Glass serving kettle Hario BARISTA V60, Volume - 360 ml",
@@ -1263,6 +1246,23 @@
     {
      "weight_g": null,
      "price": 5120.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/ogEIwKWg4Gu",
+   "name": "Паперові фільтри Hario для пуровера 01, 100 шт",
+   "description": "Паперові фільтри Hario для пуровера 01, 100 шт|Hario paper filters for pourover 01, 100 pcs",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/486/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера 01, 100 шт / Паперові фільтри Hario для пуровера 01, 100 шт",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 250.0,
      "available": true
     }
    ]
@@ -1654,23 +1654,6 @@
     {
      "weight_g": null,
      "price": 614.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/pP0nX8oofCI-9bf671ec",
-   "name": "El Rosal *GUR COLLAB",
-   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/205234/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / El Rosal *GUR COLLAB / El Rosal *GUR COLLAB",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 636.0,
      "available": true
     }
    ]
@@ -3983,23 +3966,6 @@
     {
      "weight_g": null,
      "price": 1328.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/ogEIwKWg4Gu",
-   "name": "Паперові фільтри Hario для пуровера 01, 100 шт",
-   "description": "Паперові фільтри Hario для пуровера 01, 100 шт|Hario paper filters for pourover 01, 100 pcs",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/486/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера 01, 100 шт / Паперові фільтри Hario для пуровера 01, 100 шт",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 250.0,
      "available": true
     }
    ]
