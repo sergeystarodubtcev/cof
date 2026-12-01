@@ -3,10 +3,10 @@
   "id": "solo",
   "platform": "woocommerce",
   "items": 55,
-  "seconds": 2.6,
+  "seconds": 3.9,
   "ok": true,
   "error": null,
-  "at": "2026-11-30T08:33:19+00:00"
+  "at": "2026-12-01T16:14:44+00:00"
  },
  "items": [
   {
@@ -154,7 +154,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1183.0,
+     "price": 1132.0,
      "available": true
     }
    ]
@@ -240,12 +240,12 @@
    "description": "Сладкий, чистый кофе с хорошей кислотностью, нотками тёмных ягод, тёмного шоколада и сухофруктов.",
    "category": "Свежеобжаренный кофе Кофе зерновой Кофе молотый",
    "image": "https://solocoffee.ru/wp-content/uploads/2025/02/supremo-1kg.png",
-   "available": false,
+   "available": true,
    "variants": [
     {
      "weight_g": null,
      "price": 1756.0,
-     "available": false
+     "available": true
     }
    ]
   },
@@ -289,7 +289,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1776.0,
+     "price": 1742.0,
      "available": true
     }
    ]

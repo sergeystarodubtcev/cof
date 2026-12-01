@@ -3,12 +3,29 @@
   "id": "madheads",
   "platform": "generic",
   "items": 240,
-  "seconds": 264.4,
+  "seconds": 198.1,
   "ok": true,
   "error": null,
-  "at": "2026-11-30T08:37:43+00:00"
+  "at": "2026-12-01T16:18:02+00:00"
  },
  "items": [
+  {
+   "url": "https://madheadscoffee.com/p/Fm8LXXh9Gms-8a620ec1",
+   "name": "Morazan",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/460195/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Morazan / Morazan",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 501.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://madheadscoffee.com/p/nTsMhctHYeE-acaa7d17",
    "name": "Indonesia Atu Lintang *GUR COLLAB",
@@ -299,23 +316,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/wW6JuN863cM-bedcfbae",
-   "name": "Banko Chelchele",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/350192/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Banko Chelchele / Banko Chelchele",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 566.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/75EECC6Ww6E-937c1309",
    "name": "Guji Hambella Gr.2 Easy Drip",
    "description": "Перейдіть до каталога щоб обрати товар",
@@ -508,23 +508,6 @@
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/260842/0/large.png",
    "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / La Joya Easy Drip / La Joya Easy Drip",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 470.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/uQBtE1t6bsM-06b1a451",
-   "name": "Kaffa Bono Gr.2 Easy Drip",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/250654/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / Kaffa Bono Gr.2 Easy Drip / Kaffa Bono Gr.2 Easy Drip",
    "specs": {},
    "gallery": [],
    "available": true,
@@ -1450,6 +1433,23 @@
     {
      "weight_g": null,
      "price": 614.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/wW6JuN863cM-bedcfbae",
+   "name": "Banko Chelchele",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/350192/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Banko Chelchele / Banko Chelchele",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 566.0,
      "available": true
     }
    ]
@@ -2458,7 +2458,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/A8jBmnrmzOw-1cd9f43c",
+   "url": "https://madheadscoffee.com/p/1EaKkLhxGXu-b49107a4",
    "name": "Футболка сіра «Who Satan vol.3»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/163784/0/large.jpg",
@@ -2475,7 +2475,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/RfkezcFy2RK-3d91970e",
+   "url": "https://madheadscoffee.com/p/u4Su2ZAadYs-249f4226",
    "name": "Футболка чорна «Who Satan vol.3»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/163785/0/large.jpg",
@@ -2543,7 +2543,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/VvS9fg4c9hu-6bfc244b",
+   "url": "https://madheadscoffee.com/p/d7eArxRp380-d756167c",
    "name": "Футболка сіра з ефектом виварювання «Take it easy»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/163778/0/large.jpg",

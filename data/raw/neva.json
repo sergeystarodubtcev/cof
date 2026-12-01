@@ -2,11 +2,11 @@
  "status": {
   "id": "neva",
   "platform": "bitrix+generic",
-  "items": 109,
-  "seconds": 1599.7,
+  "items": 93,
+  "seconds": 1672.1,
   "ok": true,
   "error": null,
-  "at": "2026-11-30T08:55:07+00:00"
+  "at": "2026-12-01T16:38:09+00:00"
  },
  "items": [
   {
@@ -448,35 +448,10 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/indoneziya/",
-   "name": "Индонезия Суматра 200 гр (фильтр)",
-   "description": "Натуральный кофе Индонезии - закажите в Санкт-Петербурге. Бесплатная доставка по СПб и МСК до дома от 2800. Помол под любой способ: турка, френч-пресс, эспрессо. Зерно здравого смысла — не сомNEVAйтесь. Постоянным клиентам накопительные скидки с каждого заказа.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе  Индонезии",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 72,
-     "price": 500.0,
-     "available": true
-    },
-    {
-     "weight_g": 200,
-     "price": 544.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/podarochnye-nabory/novogodniy-nabor-pod-molochko/",
    "name": "Подарочный набор «Под молочко»",
    "description": "Бразилия Суль де Минас ↗ — 150 г\n Эфиопия Гуджи 4 ↗ — 150 г\n Classic ↗ — 150 г\n Mild ↗ — 150 г\n Вес набора: 600 г.\n Нажмите на название кофе, чтобы узнать о нём больше.\n Карточка откроется в новой вкладке.",
-   "image": "https://nevacoffee.ru/upload/iblock/50a/tavtkoost1owzsqev79lulk87rg9yael.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
    "category": "Главная / Главная / Каталог / Каталог / Подарочные наборы / Подарочные наборы / Подарочный набор «Под молочко»",
    "specs": {},
    "gallery": [],
@@ -1849,481 +1824,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/?display=list&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?display=list&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?display=table&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?display=tile&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=CATALOG_PRICE_1&order=desc&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=CATALOG_PRICE_1&order=asc&PAGEN_2=4",
-   "name": "Бразилия Ранчо Гранде Перископ 200гр",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 675.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1075.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=SHOWS&order=desc&PAGEN_2=4",
-   "name": "Гуджи, 200 гр.",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 596.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 62.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=SHOWS&order=asc&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?display=price&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?display=table&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?display=tile&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?sort=CATALOG_PRICE_1&order=desc&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?sort=CATALOG_PRICE_1&order=asc&PAGEN_2=4",
-   "name": "Бразилия Ранчо Гранде Перископ 200гр",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 675.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1075.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?sort=SHOWS&order=desc&PAGEN_2=4",
-   "name": "Гуджи, 200 гр.",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 596.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 62.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?sort=SHOWS&order=asc&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?display=price&PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/?PAGEN_2=4",
-   "name": "Авторская смесь 0,25",
-   "description": "Купить зерновой кофе от обжарщика. Помол под турку, гейзер или кофемашину. Обжарка под заказ, доставка по всей России.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 617.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/uganda/",
-   "name": "Дрип Уганда Сиронко (фильтр) 1 дрип",
-   "description": "Натуральный кофе Уганды - закажите в Санкт-Петербурге. Бесплатная доставка по СПб и МСК до дома от 2800. Помол под любой способ: турка, френч-пресс, эспрессо. Зерно здравого смысла — не сомNEVAйтесь. Постоянным клиентам накопительные скидки с каждого заказа.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе  Уганды",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 85.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 809.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/kosta-rika/",
    "name": "Тарразу Ла Пастора 250 гр",
    "description": "Натуральный кофе Коста-рики - закажите в Санкт-Петербурге. Бесплатная доставка по СПб и МСК до дома от 2800. Помол под любой способ: турка, френч-пресс, эспрессо. Зерно здравого смысла — не сомNEVAйтесь. Постоянным клиентам накопительные скидки с каждого заказа.",
@@ -2384,6 +1884,46 @@
     {
      "weight_g": 250,
      "price": 675.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/srednyaya/?PAGEN_2=2",
+   "name": "Авторская смесь 0,25",
+   "description": "Кофе со средней кислотностью — отличный выбор для тех, кто ищет ровный, сбалансированный вкус без резкой кислинки. Подходит как кофе в зернах и для помола дома: для эспрессо, фильтра, френч-пресса и турки.",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
+   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе средней кислотности",
+   "specs": {
+    "Способ обработки": "Гилинг басах",
+    "Степень обжарки": "Темная"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 617.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/yarkaya/?PAGEN_2=2",
+   "name": "Кения АБ 200 гр",
+   "description": "Кофе с яркой кислотностью и выразительным вкусом: фруктовые и ягодные оттенки, свежий аромат и чистое, долгое послевкусие. Подходит для фильтра, пуровера и эспрессо.",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
+   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе с яркой кислотностью",
+   "specs": {
+    "Способ обработки": "Гилинг басах",
+    "Степень обжарки": "Темная"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 600.0,
      "available": true
     }
    ]
@@ -2579,6 +2119,40 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/glintveyn-blend/",
+   "name": "Глинтвейн Бленд",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/211/viaqax4gzvvut26707w90xce1qvxblgj.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 620.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
+   "name": "Колумбия Асокафе",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 590.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/brazil-sul-de-minas/",
    "name": "Суль де Минас 200 гр.",
    "description": "",
@@ -2749,23 +2323,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/indoneziya-sumatra/",
-   "name": "Индонезия Суматра 200 гр (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/3f7/2000_2000_140cd750bba9870f18aada2478b24840a/xt4yeon5imht5agkyawdliakcddm4ns6.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 544.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/guatemala-ayaraza/",
    "name": "Гватемала Аяраза 250 гр",
    "description": "",
@@ -2783,19 +2340,19 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-dulima/",
-   "name": "Колумбия Дулима 250 гр",
+   "url": "https://nevacoffee.ru/catalog/coffee/indoneziya-sumatra/",
+   "name": "Индонезия Суматра 200 гр (фильтр)",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/e59/2000_2000_140cd750bba9870f18aada2478b24840a/f4bhgmj3ikmrj6aako5r071evbfdc80b.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/3f7/2000_2000_140cd750bba9870f18aada2478b24840a/xt4yeon5imht5agkyawdliakcddm4ns6.webp",
    "category": "",
    "specs": {},
    "gallery": [],
-   "available": false,
+   "available": true,
    "variants": [
     {
-     "weight_g": 250,
-     "price": 750.0,
-     "available": false
+     "weight_g": 200,
+     "price": 544.0,
+     "available": true
     }
    ]
   },
@@ -2851,23 +2408,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/crema/",
-   "name": "Crema 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/b1b/trakrpnzq910l30patoedwfzmqg73dac.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 588.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/colombia-pink-bourbon-mr-smith-filtr/",
    "name": "Pink Bourbon Mr.Smith (фильтр)",
    "description": "",
@@ -2880,6 +2420,57 @@
     {
      "weight_g": null,
      "price": 869.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-dulima/",
+   "name": "Колумбия Дулима 250 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/e59/2000_2000_140cd750bba9870f18aada2478b24840a/f4bhgmj3ikmrj6aako5r071evbfdc80b.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 750.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/kolumbiya-dulima-filtr/",
+   "name": "Колумбия Дулима (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/0fa/2000_2000_140cd750bba9870f18aada2478b24840a/096g3pxd9pj210mwn6o29pg1pp7ezdup.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 609.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/burundi-burasira/",
+   "name": "Бурунди Бурасира 250 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/cc4/2000_2000_140cd750bba9870f18aada2478b24840a/wuop729lces4rl1hz6gb39che14yv55p.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 675.0,
      "available": false
     }
    ]
@@ -2936,19 +2527,19 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/ethiopia-yirgacheffe-gr-2/",
-   "name": "Иргачеффе 250 гр.",
+   "url": "https://nevacoffee.ru/catalog/coffee/crema/",
+   "name": "Crema 250 гр.",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/e11/2000_2000_140cd750bba9870f18aada2478b24840a/uf98y7d5ou8i0oxdq052zkdgj0dky5my.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/b1b/trakrpnzq910l30patoedwfzmqg73dac.webp",
    "category": "",
    "specs": {},
    "gallery": [],
-   "available": false,
+   "available": true,
    "variants": [
     {
      "weight_g": 250,
-     "price": 718.0,
-     "available": false
+     "price": 588.0,
+     "available": true
     }
    ]
   },
@@ -3034,23 +2625,6 @@
      "weight_g": 250,
      "price": 573.0,
      "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/kolumbiya-dulima-filtr/",
-   "name": "Колумбия Дулима (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/0fa/2000_2000_140cd750bba9870f18aada2478b24840a/096g3pxd9pj210mwn6o29pg1pp7ezdup.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 609.0,
-     "available": false
     }
    ]
   },
@@ -3293,23 +2867,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/efiopiya-gudzhi-gr-2-filtr/",
-   "name": "Дрип Эфиопия Гуджи (фильтр) 1 дрип",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/1c2/2000_2000_140cd750bba9870f18aada2478b24840a/jrzu2tf120kbjn3kqb196dsyycm7c083.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 67.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/aroma/",
    "name": "Aroma 250 гр.",
    "description": "",
@@ -3361,6 +2918,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/efiopiya-gudzhi-gr-2-filtr/",
+   "name": "Дрип Эфиопия Гуджи (фильтр) 1 дрип",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/1c2/2000_2000_140cd750bba9870f18aada2478b24840a/jrzu2tf120kbjn3kqb196dsyycm7c083.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 67.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/nikaragua-maragodzhip/",
    "name": "Никарагуа Марагоджип 250 гр",
    "description": "",
@@ -3378,10 +2952,10 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/burundi-burasira/",
-   "name": "Бурунди Бурасира 250 гр",
+   "url": "https://nevacoffee.ru/catalog/coffee/ethiopia-yirgacheffe-gr-2/",
+   "name": "Иргачеффе 250 гр.",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/cc4/wuop729lces4rl1hz6gb39che14yv55p.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/e11/uf98y7d5ou8i0oxdq052zkdgj0dky5my.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -3389,7 +2963,7 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 675.0,
+     "price": 718.0,
      "available": true
     }
    ]

@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 121,
-  "seconds": 1128.3,
+  "items": 122,
+  "seconds": 1196.0,
   "ok": true,
   "error": null,
-  "at": "2026-11-30T08:47:15+00:00"
+  "at": "2026-12-01T16:29:54+00:00"
  },
  "items": [
   {
@@ -30,31 +30,6 @@
     {
      "weight_g": 90,
      "price": 3995.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/boliviya_alasitas_geysha_1/",
-   "name": "Боливия Аласитас гейша",
-   "description": "Боливия Аласитас гейша",
-   "image": "https://theweldercatherine.ru/upload/iblock/cdc/i97yyod7bwj3jg8834e0v3yslq9j0cmu/Boliviya-Alasitas-gei_sha_korobka-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
-   "specs": {
-    "Разновидность": "гейша",
-    "Регион": "Каранави",
-    "Сбор урожая": "Сентябрь 2025",
-    "Способ обработки": "натуральный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Agricafe",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 90,
-     "price": 1815.0,
      "available": true
     }
    ]
@@ -100,12 +75,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1159.0,
+     "price": 1188.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3478.0,
+     "price": 3564.0,
      "available": true
     }
    ]
@@ -130,12 +105,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1254.0,
+     "price": 1281.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3763.0,
+     "price": 3842.0,
      "available": true
     }
    ]
@@ -160,12 +135,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1209.0,
+     "price": 1237.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3627.0,
+     "price": 3710.0,
      "available": true
     }
    ]
@@ -190,22 +165,62 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1678.0,
+     "price": 1696.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5033.0,
+     "price": 5088.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1678.0,
+     "price": 1696.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5033.0,
+     "price": 5088.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_lalisa2/",
+   "name": "Эфиопия Лалиса",
+   "description": "Кофе Эфиопия Лалиса",
+   "image": "https://theweldercatherine.ru/upload/iblock/7f4/uknlz0p9p4hck9ym3eg0burn6hbrok9q/Efiopiya-Lalisa-sayt-250g-_1_-_2_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "местные разновидности типики",
+    "Регион": "Иргачифф",
+    "Сбор урожая": "Январь 2025",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "\"Lalesa\"",
+    "Обжарка": "фильтр, эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1281.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3842.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1238.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3715.0,
      "available": true
     }
    ]
@@ -226,12 +241,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1164.0,
+     "price": 1192.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3492.0,
+     "price": 3577.0,
      "available": true
     }
    ]
@@ -252,12 +267,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1182.0,
+     "price": 1210.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3546.0,
+     "price": 3630.0,
      "available": true
     }
    ]
@@ -278,12 +293,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1254.0,
+     "price": 1281.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3763.0,
+     "price": 3842.0,
      "available": true
     }
    ]
@@ -337,12 +352,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1187.0,
+     "price": 1214.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3560.0,
+     "price": 3643.0,
      "available": true
     }
    ]
@@ -366,12 +381,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1171.0,
+     "price": 1199.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3512.0,
+     "price": 3597.0,
      "available": true
     }
    ]
@@ -396,22 +411,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1277.0,
+     "price": 1303.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3831.0,
+     "price": 3908.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1277.0,
+     "price": 1303.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3831.0,
+     "price": 3908.0,
      "available": true
     }
    ]
@@ -436,7 +451,7 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1254.0,
+     "price": 1281.0,
      "available": true
     },
     {
@@ -465,22 +480,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1390.0,
+     "price": 1413.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4169.0,
+     "price": 4239.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1390.0,
+     "price": 1413.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4169.0,
+     "price": 4239.0,
      "available": true
     }
    ]
@@ -505,12 +520,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1209.0,
+     "price": 1237.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3627.0,
+     "price": 3710.0,
      "available": true
     }
    ]
@@ -534,12 +549,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1446.0,
+     "price": 1472.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4338.0,
+     "price": 4415.0,
      "available": true
     }
    ]
@@ -564,22 +579,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1458.0,
+     "price": 1437.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4373.0,
+     "price": 4311.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1458.0,
+     "price": 1437.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4373.0,
+     "price": 4311.0,
      "available": true
     }
    ]
@@ -604,22 +619,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1480.0,
+     "price": 1501.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4440.0,
+     "price": 4504.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1480.0,
+     "price": 1501.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4440.0,
+     "price": 4504.0,
      "available": true
     }
    ]
@@ -644,12 +659,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1254.0,
+     "price": 1281.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3763.0,
+     "price": 3842.0,
      "available": true
     }
    ]
@@ -673,12 +688,17 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1593.0,
+     "price": 1612.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1569.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4779.0,
+     "price": 4708.0,
      "available": true
     }
    ]
@@ -702,12 +722,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1390.0,
+     "price": 1413.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4169.0,
+     "price": 4239.0,
      "available": true
     }
    ]
@@ -731,12 +751,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1318.0,
+     "price": 1342.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3953.0,
+     "price": 4027.0,
      "available": true
     }
    ]
@@ -761,22 +781,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4102.0,
+     "price": 4173.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4102.0,
+     "price": 4173.0,
      "available": true
     }
    ]
@@ -798,12 +818,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1200.0,
+     "price": 1228.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3600.0,
+     "price": 3683.0,
      "available": true
     }
    ]
@@ -828,22 +848,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1412.0,
+     "price": 1435.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4237.0,
+     "price": 4305.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1412.0,
+     "price": 1435.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4237.0,
+     "price": 4305.0,
      "available": true
     }
    ]
@@ -868,12 +888,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1232.0,
+     "price": 1259.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3695.0,
+     "price": 3776.0,
      "available": true
     }
    ]
@@ -897,12 +917,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1159.0,
+     "price": 1188.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3478.0,
+     "price": 3564.0,
      "available": true
     }
    ]
@@ -927,12 +947,12 @@
    "variants": [
     {
      "weight_g": 1000,
-     "price": 3763.0,
+     "price": 3842.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1254.0,
+     "price": 1281.0,
      "available": true
     }
    ]
@@ -957,12 +977,12 @@
    "variants": [
     {
      "weight_g": 1000,
-     "price": 3560.0,
+     "price": 3643.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1187.0,
+     "price": 1214.0,
      "available": true
     }
    ]
@@ -986,12 +1006,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1209.0,
+     "price": 1237.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3627.0,
+     "price": 3710.0,
      "available": true
     }
    ]
@@ -1046,12 +1066,12 @@
    "variants": [
     {
      "weight_g": 1000,
-     "price": 3627.0,
+     "price": 3710.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1209.0,
+     "price": 1237.0,
      "available": true
     }
    ]
@@ -1076,12 +1096,12 @@
    "variants": [
     {
      "weight_g": 1000,
-     "price": 4102.0,
+     "price": 4173.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     }
    ]
@@ -1106,12 +1126,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1503.0,
+     "price": 1523.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4508.0,
+     "price": 4570.0,
      "available": true
     }
    ]
@@ -1136,12 +1156,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1412.0,
+     "price": 1435.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4237.0,
+     "price": 4305.0,
      "available": true
     }
    ]
@@ -1165,12 +1185,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1254.0,
+     "price": 1281.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3763.0,
+     "price": 3842.0,
      "available": true
     }
    ]
@@ -1195,41 +1215,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4102.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/",
-   "name": "Коста-Рика Уильям Мора",
-   "description": "Кофе Коста-Рика Уильям Мора",
-   "image": "https://theweldercatherine.ru/upload/iblock/80f/163u44802cycupemcf7r676d57ml3k7s/250g-_1_-_76_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Лос Сантос, Паритийя",
-    "Сбор урожая": "Март 2026",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1503.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4508.0,
+     "price": 4173.0,
      "available": true
     }
    ]
@@ -1254,12 +1245,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1503.0,
+     "price": 1523.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4508.0,
+     "price": 4570.0,
      "available": true
     }
    ]
@@ -1284,12 +1275,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1390.0,
+     "price": 1413.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4169.0,
+     "price": 4239.0,
      "available": true
     }
    ]
@@ -1313,12 +1304,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1480.0,
+     "price": 1501.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4440.0,
+     "price": 4504.0,
      "available": true
     }
    ]
@@ -1343,12 +1334,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1345.0,
+     "price": 1369.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4034.0,
+     "price": 4107.0,
      "available": true
     }
    ]
@@ -1373,12 +1364,36 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1678.0,
+     "price": 1696.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5033.0,
+     "price": 5088.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/peru_valle_sagrado_iz_bochki/",
+   "name": "Перу Valle Sagrado из бочки",
+   "description": "Кофе Перу Valle Sagrado из бочки",
+   "image": "https://theweldercatherine.ru/upload/iblock/4e3/sk76tcbj3dpnlttc9extgxjern5aoyhv/250g-_1_-_45_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "бурбон, типика, катурра",
+    "Регион": "Долина Конвенций",
+    "Сбор урожая": "Декабрь 2025",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр, эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1518.0,
      "available": true
     }
    ]
@@ -1433,12 +1448,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1570.0,
+     "price": 1590.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4711.0,
+     "price": 4769.0,
      "available": true
     }
    ]
@@ -1462,12 +1477,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4102.0,
+     "price": 4173.0,
      "available": true
     }
    ]
@@ -1492,12 +1507,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1277.0,
+     "price": 1303.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3831.0,
+     "price": 3908.0,
      "available": true
     }
    ]
@@ -1522,12 +1537,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1728.0,
+     "price": 1744.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5185.0,
+     "price": 5232.0,
      "available": true
     }
    ]
@@ -1552,12 +1567,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1728.0,
+     "price": 1744.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5185.0,
+     "price": 5232.0,
      "available": true
     }
    ]
@@ -1582,12 +1597,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1412.0,
+     "price": 1435.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4237.0,
+     "price": 4305.0,
      "available": true
     }
    ]
@@ -1612,12 +1627,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1299.0,
+     "price": 1325.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3898.0,
+     "price": 3974.0,
      "available": true
     }
    ]
@@ -1642,12 +1657,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 2180.0,
+     "price": 2185.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 6540.0,
+     "price": 6556.0,
      "available": true
     }
    ]
@@ -1672,12 +1687,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1819.0,
+     "price": 1832.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5456.0,
+     "price": 5497.0,
      "available": true
     }
    ]
@@ -1702,12 +1717,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1245.0,
+     "price": 1272.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3736.0,
+     "price": 3815.0,
      "available": true
     }
    ]
@@ -1732,12 +1747,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1593.0,
+     "price": 1612.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4779.0,
+     "price": 4835.0,
      "available": true
     }
    ]
@@ -1762,12 +1777,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1593.0,
+     "price": 1612.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4779.0,
+     "price": 4835.0,
      "available": true
     }
    ]
@@ -1792,7 +1807,7 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1491.0,
+     "price": 1474.0,
      "available": true
     }
    ]
@@ -2476,46 +2491,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_lalisa2/",
-   "name": "Эфиопия Лалиса",
-   "description": "Кофе Эфиопия Лалиса",
-   "image": "https://theweldercatherine.ru/upload/iblock/7f4/uknlz0p9p4hck9ym3eg0burn6hbrok9q/Efiopiya-Lalisa-sayt-250g-_1_-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Архив кофе / Архив кофе",
-   "specs": {
-    "Разновидность": "местные разновидности типики",
-    "Регион": "Иргачифф",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "\"Lalesa\"",
-    "Обжарка": "фильтр, эспрессо"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1254.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3763.0,
-     "available": false
-    },
-    {
-     "weight_g": 250,
-     "price": 1254.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3763.0,
-     "available": false
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/peru_demian_espinoza/",
    "name": "Перу Демиан Эспиноза",
    "description": "Кофе Перу Демиан Эспиноза",
@@ -2721,6 +2696,30 @@
      "weight_g": null,
      "price": 775.0,
      "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/",
+   "name": "Коста-Рика Уильям Мора",
+   "description": "Кофе Коста-Рика Уильям Мора",
+   "image": "https://theweldercatherine.ru/upload/iblock/80f/163u44802cycupemcf7r676d57ml3k7s/250g-_1_-_76_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Архив кофе / Архив кофе",
+   "specs": {
+    "Разновидность": "катурра",
+    "Регион": "Лос Сантос, Паритийя",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "натуральный, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 1000,
+     "price": 4570.0,
+     "available": false
     }
    ]
   },
@@ -3082,22 +3081,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1412.0,
+     "price": 1435.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4237.0,
+     "price": 4305.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1412.0,
+     "price": 1435.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4237.0,
+     "price": 4305.0,
      "available": true
     }
    ]
@@ -3122,22 +3121,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1678.0,
+     "price": 1696.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5033.0,
+     "price": 5088.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1678.0,
+     "price": 1696.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5033.0,
+     "price": 5088.0,
      "available": true
     }
    ]
@@ -3161,12 +3160,17 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1593.0,
+     "price": 1612.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1569.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4779.0,
+     "price": 4708.0,
      "available": true
     }
    ]
@@ -3191,22 +3195,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1480.0,
+     "price": 1501.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4440.0,
+     "price": 4504.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1480.0,
+     "price": 1501.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4440.0,
+     "price": 4504.0,
      "available": true
     }
    ]
@@ -3231,22 +3235,62 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1458.0,
+     "price": 1437.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4373.0,
+     "price": 4311.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1458.0,
+     "price": 1437.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4373.0,
+     "price": 4311.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_lalisa2/",
+   "name": "Эфиопия Лалиса",
+   "description": "Кофе Эфиопия Лалиса",
+   "image": "https://theweldercatherine.ru/upload/iblock/7f4/uknlz0p9p4hck9ym3eg0burn6hbrok9q/Efiopiya-Lalisa-sayt-250g-_1_-_2_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "specs": {
+    "Разновидность": "местные разновидности типики",
+    "Регион": "Иргачифф",
+    "Сбор урожая": "Январь 2025",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "\"Lalesa\"",
+    "Обжарка": "фильтр, эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1281.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3842.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1238.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3715.0,
      "available": true
     }
    ]
@@ -3271,22 +3315,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1277.0,
+     "price": 1303.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3831.0,
+     "price": 3908.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1277.0,
+     "price": 1303.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3831.0,
+     "price": 3908.0,
      "available": true
     }
    ]
@@ -3311,22 +3355,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4102.0,
+     "price": 4173.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1367.0,
+     "price": 1391.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4102.0,
+     "price": 4173.0,
      "available": true
     }
    ]
@@ -3350,22 +3394,22 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1390.0,
+     "price": 1413.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4169.0,
+     "price": 4239.0,
      "available": true
     },
     {
      "weight_g": 250,
-     "price": 1390.0,
+     "price": 1413.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4169.0,
+     "price": 4239.0,
      "available": true
     }
    ]
