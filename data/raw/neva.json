@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 93,
-  "seconds": 1672.1,
+  "seconds": 871.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-01T16:38:09+00:00"
+  "at": "2026-12-02T21:53:00+00:00"
  },
  "items": [
   {
@@ -2122,7 +2122,7 @@
    "url": "https://nevacoffee.ru/catalog/coffee/glintveyn-blend/",
    "name": "Глинтвейн Бленд",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/211/viaqax4gzvvut26707w90xce1qvxblgj.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/65b/r6e0lxjyag4f35en0ywc6ntu0f5j9j7c.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2306,10 +2306,10 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
-   "name": "Амазонас 250 гр",
+   "url": "https://nevacoffee.ru/catalog/coffee/guatemala-ayaraza/",
+   "name": "Гватемала Аяраза 250 гр",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6ee/2000_2000_140cd750bba9870f18aada2478b24840a/zl5zmy0jk5dotyshebgq0elq7x73rw2q.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5c3/2000_2000_140cd750bba9870f18aada2478b24840a/vt0mk57voyjh7x4ng1u8z7v3v7hmba42.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2323,10 +2323,10 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/guatemala-ayaraza/",
-   "name": "Гватемала Аяраза 250 гр",
+   "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
+   "name": "Амазонас 250 гр",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5c3/2000_2000_140cd750bba9870f18aada2478b24840a/vt0mk57voyjh7x4ng1u8z7v3v7hmba42.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6ee/2000_2000_140cd750bba9870f18aada2478b24840a/zl5zmy0jk5dotyshebgq0elq7x73rw2q.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2697,18 +2697,18 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/smes-aktualnaya/",
-   "name": "Смесь Актуальная 250",
+   "url": "https://nevacoffee.ru/catalog/coffee/african-safari/",
+   "name": "Африканское Сафари 200гр",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/ffe/2000_2000_140cd750bba9870f18aada2478b24840a/yk826pdzc54bxocn0oz7bz9j14f0hywe.webp",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/cf1/2000_2000_140cd750bba9870f18aada2478b24840a/rj2wmzbqq9z2rhcmipi2mhrysdsusay0.webp",
    "category": "",
    "specs": {},
    "gallery": [],
    "available": true,
    "variants": [
     {
-     "weight_g": null,
-     "price": 560.0,
+     "weight_g": 200,
+     "price": 528.0,
      "available": true
     }
    ]
@@ -2731,18 +2731,18 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/african-safari/",
-   "name": "Африканское Сафари 200гр",
+   "url": "https://nevacoffee.ru/catalog/coffee/smes-aktualnaya/",
+   "name": "Смесь Актуальная 250",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/cf1/2000_2000_140cd750bba9870f18aada2478b24840a/rj2wmzbqq9z2rhcmipi2mhrysdsusay0.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/ffe/2000_2000_140cd750bba9870f18aada2478b24840a/yk826pdzc54bxocn0oz7bz9j14f0hywe.webp",
    "category": "",
    "specs": {},
    "gallery": [],
    "available": true,
    "variants": [
     {
-     "weight_g": 200,
-     "price": 528.0,
+     "weight_g": null,
+     "price": 560.0,
      "available": true
     }
    ]
@@ -2850,18 +2850,18 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/vietnam-tay-nguen/",
-   "name": "Тай Нгуен 200 гр.",
+   "url": "https://nevacoffee.ru/catalog/coffee/efiopiya-gudzhi-gr-2-filtr/",
+   "name": "Дрип Эфиопия Гуджи (фильтр) 1 дрип",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/7a2/2000_2000_140cd750bba9870f18aada2478b24840a/297xdzq7fboqsx1kuok7e91uv7opbcp8.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/1c2/2000_2000_140cd750bba9870f18aada2478b24840a/jrzu2tf120kbjn3kqb196dsyycm7c083.webp",
    "category": "",
    "specs": {},
    "gallery": [],
    "available": true,
    "variants": [
     {
-     "weight_g": 200,
-     "price": 568.0,
+     "weight_g": null,
+     "price": 67.0,
      "available": true
     }
    ]
@@ -2901,6 +2901,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/vietnam-tay-nguen/",
+   "name": "Тай Нгуен 200 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/7a2/2000_2000_140cd750bba9870f18aada2478b24840a/297xdzq7fboqsx1kuok7e91uv7opbcp8.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 568.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/arabika/ethiopia-guji-gr-2/",
    "name": "Гуджи, 200 гр.",
    "description": "",
@@ -2913,23 +2930,6 @@
     {
      "weight_g": 200,
      "price": 596.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/efiopiya-gudzhi-gr-2-filtr/",
-   "name": "Дрип Эфиопия Гуджи (фильтр) 1 дрип",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/1c2/2000_2000_140cd750bba9870f18aada2478b24840a/jrzu2tf120kbjn3kqb196dsyycm7c083.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 67.0,
      "available": true
     }
    ]
