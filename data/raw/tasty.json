@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 462,
-  "seconds": 680.4,
+  "seconds": 1167.1,
   "ok": true,
   "error": null,
-  "at": "2026-12-02T21:48:03+00:00"
+  "at": "2026-12-04T01:26:34+00:00"
  },
  "items": [
   {
@@ -5988,9 +5988,9 @@
   },
   {
    "url": "https://shop.tastycoffee.ru/coffee/cold_coffee_martini",
-   "name": "Эспрессо мартини",
-   "description": "Кофе в банках Эспрессо мартини Tasty Coffee, банки кофе",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/Coffee_Martini.png",
+   "name": "ESPRESSO MARTINI",
+   "description": "Кофе в банках ESPRESSO MARTINI мартини",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/coffee_espresso-martini-4.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -5998,7 +5998,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1.0,
+     "price": 1099.0,
      "available": false
     }
    ]

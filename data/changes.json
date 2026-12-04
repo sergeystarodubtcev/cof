@@ -22732,5 +22732,236 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-04T01:41:05+00:00",
+  "added": [
+   {
+    "id": "ecd7286be2bd",
+    "roaster": "h2o",
+    "name": "Антонио Кустодио де Фария фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_esmeril_antonio_custodio_de_faria_filter_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "000185548bf5",
+    "roaster": "h2o",
+    "name": "Декаф Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_guatemala_arabica_l_b_decaf_blend_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "694b7d54a96c",
+    "roaster": "h2o",
+    "name": "Колибри Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colibri_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "58d1aaee0824",
+    "roaster": "h2o",
+    "name": "Киоко Ren English Breakfast Английский завтрак, 150 шт",
+    "url": "https://h2ocompany.ru/catalog/kioko_ren_english_breakfast_angliyskiy_zavtrak_150sht_2_2gr_/",
+    "back": true
+   },
+   {
+    "id": "50aaabf8227f",
+    "roaster": "h2o",
+    "name": "Чайный набор Классический",
+    "url": "https://h2ocompany.ru/catalog/nabor_chernyy_sample_box_8_kubov_sht/",
+    "back": true
+   },
+   {
+    "id": "e694c7d705b0",
+    "roaster": "fauno",
+    "name": "Colombia Lulo Bourbon",
+    "url": "https://fauno.coffee/catalog/colombia-lulo-bourbon",
+    "back": true
+   },
+   {
+    "id": "e7d4d7430d8f",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Архангел",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_arkhangel/",
+    "back": true
+   },
+   {
+    "id": "f3523e078044",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Аласитас",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_alasitas/",
+    "back": true
+   },
+   {
+    "id": "2dc51aa4da8b",
+    "roaster": "neva",
+    "name": "Гватемала Пампохила (фильтр)",
+    "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+    "back": false
+   },
+   {
+    "id": "2fa2fc7f09b9",
+    "roaster": "neva",
+    "name": "Кения С 250гр",
+    "url": "https://nevacoffee.ru/catalog/coffee/kenya-c/",
+    "back": true
+   },
+   {
+    "id": "66000280766e",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/dlya-espresso/espresso-efiopiya-gudji-uraga",
+    "back": false
+   },
+   {
+    "id": "322db490a6f2",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/batch-bryu/efiopiya-gudji-uraga-batch-bryu",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "63f667049bea",
+    "roaster": "bolshe",
+    "name": "Колумбия Эль Дивизо Сидра",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-634449326923-kolumbiya-el-divizo-sidra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "524954c857c7",
+    "roaster": "botanica",
+    "name": "Колумбия Уайт Спайс",
+    "url": "https://botanicacoffee.ru/whitespice",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c15de5773713",
+    "roaster": "h2o",
+    "name": "Амбелла Дери фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_n2o_ethiopia_ambella_deri_filter_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b921b0a9b045",
+    "roaster": "h2o",
+    "name": "Гуджи фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_filter_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "21d174e911c7",
+    "roaster": "h2o",
+    "name": "Дарк Моро Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_moro_espresso_svezheobzharennyy_1kg/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "7588cf61a856",
+    "roaster": "h2o",
+    "name": "Джамбо Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_jumbo_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "f88bb55d271d",
+    "roaster": "h2o",
+    "name": "Нео Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_neo_blend_svezheobzharennyy_1kg/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "9bcfb63c7d5a",
+    "roaster": "h2o",
+    "name": "Основа Matcha Latte Зеленая солёная фисташка",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_zelenaya_solyenaya_fistashka_0_5kg/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "4bdbc5263b5b",
+    "roaster": "h2o",
+    "name": "Рувензори фильтр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_uganda_ruvenzori_filtr_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "d2a3919e734f",
+    "roaster": "h2o",
+    "name": "Эрнандо Арсилья фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colombia_hernando_arcila_filter_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "6602fb968756",
+    "roaster": "lebo",
+    "name": "Танзания АА",
+    "url": "https://pro.lebo.ru/coffee/tproduct/659498281652-tanzaniya-aa",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2302ffff0add",
+    "roaster": "neva",
+    "name": "Авторская смесь 0,25",
+    "url": "https://nevacoffee.ru/catalog/coffee/srednyaya/?PAGEN_2=2",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8984becb1650",
+    "roaster": "neva",
+    "name": "Бразилия Фазенда Санта Клара (фильтр)",
+    "url": "https://nevacoffee.ru/catalog/coffee/brazil-fazenda-santa-clara-filtr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "99652b3cf723",
+    "roaster": "neva",
+    "name": "Кения АБ 200 гр",
+    "url": "https://nevacoffee.ru/catalog/coffee/yarkaya/?PAGEN_2=2",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "efbf4e28352d",
+    "roaster": "welder",
+    "name": "Галараствор Коста-Рика Дон Эли",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kosta_rika_don_eli/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "242bd9bd6d73",
+    "roaster": "welder",
+    "name": "Колумбия Ла Фортуна гейша",
+    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/kolumbiya_la_fortuna_geysha/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "165275f991e1",
+    "roaster": "welder",
+    "name": "Перу Valle Sagrado из бочки",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/peru_valle_sagrado_iz_bochki/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5b1fbba35777",
+    "roaster": "welder",
+    "name": "Руанда Сову из бочки",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_sovu_iz_bochki/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "fc89a877fc3d",
+    "roaster": "welder",
+    "name": "Руанда Суса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_susa/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "65391032046c",
+    "roaster": "welder",
+    "name": "Руанда Суса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_susa/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

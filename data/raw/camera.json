@@ -3,10 +3,10 @@
   "id": "camera",
   "platform": "tilda",
   "items": 16,
-  "seconds": 30.8,
+  "seconds": 34.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-02T21:37:14+00:00"
+  "at": "2026-12-04T01:07:41+00:00"
  },
  "items": [
   {
@@ -773,6 +773,20 @@
    ]
   },
   {
+   "url": "https://camcoffee.ru/drip_mix_12",
+   "name": "Ассорти дрип-пакетов, 12 шт.",
+   "description": "12 дрип-пакетов с фильтр-кофе Camera Obscura",
+   "image": "https://static.tildacdn.com/stor3461-6537-4636-a337-663632633662/19057023.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1395.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://camcoffee.ru/filter/mixtura",
    "name": "Mixtura: Бразилия + Уганда",
    "description": "Бразилия 50% + Уганда 40% + Бразилия 10%\nВо вкусе: жёлтое яблоко, курага, ореховая паста",
@@ -1427,34 +1441,6 @@
    ]
   },
   {
-   "url": "https://camcoffee.ru/accessories/cafec_filters02",
-   "name": "Фильтры CAFEC V60-02 T83, 100 шт",
-   "description": "Фильтры CAFEC для воронки",
-   "image": "https://static.tildacdn.com/stor3839-6565-4335-b535-366538373561/44016072.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 830.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://camcoffee.ru/drip_mix_12",
-   "name": "Ассорти дрип-пакетов, 12 шт.",
-   "description": "12 дрип-пакетов с фильтр-кофе Camera Obscura",
-   "image": "https://static.tildacdn.com/stor3461-6537-4636-a337-663632633662/19057023.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1395.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://camcoffee.ru/accessories/cup",
    "name": "Фирменная чашка",
    "description": "Фирменная чашка для кофе от Камеры Обскуры",
@@ -1464,6 +1450,20 @@
     {
      "weight_g": null,
      "price": 1800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://camcoffee.ru/accessories/cafec_filters02",
+   "name": "Фильтры CAFEC V60-02 T83, 100 шт",
+   "description": "Фильтры CAFEC для воронки",
+   "image": "https://static.tildacdn.com/stor3839-6565-4335-b535-366538373561/44016072.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 830.0,
      "available": true
     }
    ]

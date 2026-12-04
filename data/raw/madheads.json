@@ -3,10 +3,10 @@
   "id": "madheads",
   "platform": "generic",
   "items": 240,
-  "seconds": 181.9,
+  "seconds": 308.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-02T21:43:20+00:00"
+  "at": "2026-12-04T01:18:47+00:00"
  },
  "items": [
   {
@@ -690,7 +690,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/VBXJLRTvzSA-c6550d3f",
+   "url": "https://madheadscoffee.com/p/0aERvhXNWKU-6bf64f82",
    "name": "Худі жіночий чорний «Who Satan vol.3»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/435194/0/large.3» shu x mh 1",
@@ -1211,7 +1211,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 349.0,
+     "price": 378.0,
      "available": true
     }
    ]
@@ -1228,7 +1228,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 5120.0,
+     "price": 3995.0,
      "available": true
     }
    ]
@@ -4067,7 +4067,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2163.0,
+     "price": 2254.0,
      "available": true
     }
    ]

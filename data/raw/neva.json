@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 93,
-  "seconds": 871.0,
+  "seconds": 1816.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-02T21:53:00+00:00"
+  "at": "2026-12-04T01:38:52+00:00"
  },
  "items": [
   {
@@ -1889,28 +1889,8 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/srednyaya/?PAGEN_2=2",
-   "name": "Авторская смесь 0,25",
-   "description": "Кофе со средней кислотностью — отличный выбор для тех, кто ищет ровный, сбалансированный вкус без резкой кислинки. Подходит как кофе в зернах и для помола дома: для эспрессо, фильтра, френч-пресса и турки.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе средней кислотности",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 617.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/yarkaya/?PAGEN_2=2",
-   "name": "Кения АБ 200 гр",
+   "name": "Дрип Колумбия Супремо",
    "description": "Кофе с яркой кислотностью и выразительным вкусом: фруктовые и ягодные оттенки, свежий аромат и чистое, долгое послевкусие. Подходит для фильтра, пуровера и эспрессо.",
    "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
    "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе с яркой кислотностью",
@@ -1922,7 +1902,12 @@
    "available": true,
    "variants": [
     {
-     "weight_g": 200,
+     "weight_g": null,
+     "price": 62.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
      "price": 600.0,
      "available": true
     }
@@ -2114,6 +2099,23 @@
     {
      "weight_g": null,
      "price": 560.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
      "available": true
     }
    ]
@@ -2391,23 +2393,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/laos-gr-1/",
-   "name": "Лаос 250 гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/189/w8m1sxh47yl5vtolx1zfvek3wvw73js2.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 625.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/colombia-pink-bourbon-mr-smith-filtr/",
    "name": "Pink Bourbon Mr.Smith (фильтр)",
    "description": "",
@@ -2437,6 +2422,23 @@
     {
      "weight_g": 250,
      "price": 750.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/brazil-fazenda-santa-clara-filtr/",
+   "name": "Бразилия Фазенда Санта Клара (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/b2f/2000_2000_140cd750bba9870f18aada2478b24840a/wud6nrmbnsbvrhh217xmdnlepzj0gl7p.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 545.0,
      "available": false
     }
    ]
@@ -2510,19 +2512,19 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/kenya-c/",
-   "name": "Кения С 250гр",
+   "url": "https://nevacoffee.ru/catalog/coffee/laos-gr-1/",
+   "name": "Лаос 250 гр",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/00e/2000_2000_140cd750bba9870f18aada2478b24840a/6d0kh4fej1tk83c9m2k26auvrcgwvmsi.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/189/w8m1sxh47yl5vtolx1zfvek3wvw73js2.webp",
    "category": "",
    "specs": {},
    "gallery": [],
-   "available": false,
+   "available": true,
    "variants": [
     {
      "weight_g": 250,
-     "price": 623.0,
-     "available": false
+     "price": 625.0,
+     "available": true
     }
    ]
   },
@@ -2556,23 +2558,6 @@
     {
      "weight_g": 250,
      "price": 698.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/brazil-fazenda-santa-clara-filtr/",
-   "name": "Бразилия Фазенда Санта Клара (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/b2f/2000_2000_140cd750bba9870f18aada2478b24840a/wud6nrmbnsbvrhh217xmdnlepzj0gl7p.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 545.0,
      "available": true
     }
    ]
@@ -2624,6 +2609,23 @@
     {
      "weight_g": 250,
      "price": 573.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/african-safari/",
+   "name": "Африканское Сафари 200гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/cf1/2000_2000_140cd750bba9870f18aada2478b24840a/rj2wmzbqq9z2rhcmipi2mhrysdsusay0.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 528.0,
      "available": true
     }
    ]
@@ -2692,23 +2694,6 @@
     {
      "weight_g": null,
      "price": 580.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/african-safari/",
-   "name": "Африканское Сафари 200гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/cf1/2000_2000_140cd750bba9870f18aada2478b24840a/rj2wmzbqq9z2rhcmipi2mhrysdsusay0.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 528.0,
      "available": true
     }
    ]
@@ -2947,6 +2932,23 @@
     {
      "weight_g": 250,
      "price": 1025.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/kenya-c/",
+   "name": "Кения С 250гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/00e/6d0kh4fej1tk83c9m2k26auvrcgwvmsi.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 623.0,
      "available": true
     }
    ]
