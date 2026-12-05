@@ -2,13 +2,59 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 118,
-  "seconds": 1320.1,
+  "items": 131,
+  "seconds": 1659.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-04T01:30:07+00:00"
+  "at": "2026-12-05T08:18:58+00:00"
  },
  "items": [
+  {
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_pervaya/",
+   "name": "Ассорти «Цыганское приданое: часть первая»",
+   "description": "Ассорти «Цыганское приданое: часть первая»",
+   "image": "https://theweldercatherine.ru/upload/iblock/64f/36gq4gshuobpwwxx94ful0bu5irmboqm/Assorti-_TSyganskoe-pridanoe_-chast-pervaya_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
+   "specs": {
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Рецепты",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 90,
+     "price": 3435.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/boliviya_alasitas_geysha_1/",
+   "name": "Боливия Аласитас гейша",
+   "description": "Боливия Аласитас гейша",
+   "image": "https://theweldercatherine.ru/upload/iblock/cdc/i97yyod7bwj3jg8834e0v3yslq9j0cmu/Boliviya-Alasitas-gei_sha_korobka-_2_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
+   "specs": {
+    "Разновидность": "гейша",
+    "Регион": "Каранави",
+    "Сбор урожая": "Сентябрь 2025",
+    "Способ обработки": "натуральный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Agricafe",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 90,
+     "price": 1815.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskaya_svadba_ekvador_1/",
    "name": "Ассорти «Цыганская свадьба» Эквадор",
@@ -196,6 +242,36 @@
     {
      "weight_g": 1000,
      "price": 3763.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_vorka/",
+   "name": "Эфиопия Ворка",
+   "description": "Кофе Эфиопия Ворка",
+   "image": "https://theweldercatherine.ru/upload/iblock/5a0/9yv1ndovbtkfgpee7gyyvrw3h3r5jyf2/Efiopiya-Vorka-250g-_1_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "specs": {
+    "Разновидность": "местные разновидности типики",
+    "Регион": "Иргачифф",
+    "Сбор урожая": "Январь 2026",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Оценщик",
+    "Обжарка": "эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1262.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3787.0,
      "available": true
     }
    ]
@@ -471,6 +547,36 @@
     {
      "weight_g": 1000,
      "price": 4296.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_kabue_/",
+   "name": "Руанда Кабуе",
+   "description": "Кофе Руанда Кабуе",
+   "image": "https://theweldercatherine.ru/upload/iblock/105/ysg1fu3adxom7t7mjtyys9gzlge5qfcs/250g-_1_-_29_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "specs": {
+    "Разновидность": "Красный бурбон",
+    "Регион": "Уйе",
+    "Сбор урожая": "Апрель 2025",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Кооператив Кабуе",
+    "Обжарка": "фильтр, эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1251.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3754.0,
      "available": true
     }
    ]
@@ -834,6 +940,36 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/panama_kharold_sabin/",
+   "name": "Панама Харольд Сабин",
+   "description": "Кофе Панама Харольд Сабин",
+   "image": "https://theweldercatherine.ru/upload/iblock/4af/vhqcq9cdvjwimdt0xnnpazwqz1pztgwd/Panama-KHarold-Sabin-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "specs": {
+    "Разновидность": "катуаи",
+    "Регион": "Чирики",
+    "Сбор урожая": "Апрель 2026",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Don Eduardo Estate",
+    "Обжарка": "эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1450.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4350.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/pod_molochko_1/efiopiya_pod_molochko/",
    "name": "Эфиопия под молочко",
    "description": "Кофе Эфиопия под молочко",
@@ -1042,6 +1178,36 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/pod_molochko_1/panama_pod_molochko/",
+   "name": "Панама под молочко",
+   "description": "Кофе Панама под молочко",
+   "image": "https://theweldercatherine.ru/upload/iblock/545/hdxj4xm8wk143hi4n68igzdzu2z2m9d0/Panama-pod-molochko-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Под молочко / Под молочко",
+   "specs": {
+    "Разновидность": "катуаи",
+    "Регион": "Чирики",
+    "Сбор урожая": "Апрель 2026",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Don Eduardo Estate",
+    "Обжарка": "под молочко"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 1000,
+     "price": 4350.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1450.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_kennet_madrigal/",
    "name": "Коста-Рика Кеннет Мадригаль",
    "description": "Кофе Коста-Рика Кеннет Мадригаль",
@@ -1161,6 +1327,35 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/",
+   "name": "Коста-Рика Уильям Мора",
+   "description": "Кофе Коста-Рика Уильям Мора",
+   "image": "https://theweldercatherine.ru/upload/iblock/80f/163u44802cycupemcf7r676d57ml3k7s/250g-_1_-_76_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "катурра",
+    "Регион": "Лос Сантос, Паритийя",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "натуральный, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1545.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4635.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/indoneziya_khani_rizopus_1/",
    "name": "Индонезия Хани Ризопус",
    "description": "Кофе Индонезия Хани Ризопус",
@@ -1238,11 +1433,6 @@
    "available": true,
    "variants": [
     {
-     "weight_g": 250,
-     "price": 1522.0,
-     "available": true
-    },
-    {
      "weight_g": 1000,
      "price": 4567.0,
      "available": true
@@ -1305,6 +1495,54 @@
     {
      "weight_g": 1000,
      "price": 5159.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_sl_28/",
+   "name": "Боливия Самайпата SL-28",
+   "description": "Кофе Боливия Самайпата SL-28",
+   "image": "https://theweldercatherine.ru/upload/iblock/eea/azapxw6142ggr48fetpxf6e8jhokj07r/250g-_1_-_65_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "Sl-28",
+    "Регион": "Каранави",
+    "Сбор урожая": "Сентябрь 2025",
+    "Способ обработки": "натуральный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 2671.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_pakamara/",
+   "name": "Боливия Самайпата пакамара",
+   "description": "Кофе Боливия Самайпата пакамара",
+   "image": "https://theweldercatherine.ru/upload/iblock/13a/fkwm0pp2rpj7flq7a7e5xubvuxbpkhkw/250g-_1_-_67_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "пакамара",
+    "Регион": "Каранави",
+    "Сбор урожая": "Сентябрь 2025",
+    "Способ обработки": "натуральный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 2185.0,
      "available": true
     }
    ]
@@ -1699,6 +1937,120 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_mytyy/",
+   "name": "Панама Хуан Эдуардо мытый",
+   "description": "Кофе Панама Хуан Эдуардо мытый",
+   "image": "https://theweldercatherine.ru/upload/iblock/2a9/b2axp41837y4ip1d9ltogh5w2oup1z6z/Panama-KHuan-Eduardo-mytyy-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "Типика",
+    "Регион": "Чирики",
+    "Сбор урожая": "Апрель 2026",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Don Eduardo Estate",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1857.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5570.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_anaerob/",
+   "name": "Панама Хуан Эдуардо анаэроб",
+   "description": "Кофе Панама Хуан Эдуардо анаэроб",
+   "image": "https://theweldercatherine.ru/upload/iblock/67c/zo6c29cjj7e0g2h3srvx1axci65kvsf0/Panama-KHuan-Eduardo-anaerob-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "катуаи",
+    "Регион": "Чирики",
+    "Сбор урожая": "Апрель 2026",
+    "Способ обработки": "натуральный, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Дон Эдуардо",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 2146.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 6437.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_naturalnyy/",
+   "name": "Панама Хуан Эдуардо натуральный",
+   "description": "Кофе Панама Хуан Эдуардо натуральный",
+   "image": "https://theweldercatherine.ru/upload/iblock/21d/1y1d3zosadt334f9a2m7bwvgaasvr8wu/Panama-KHuan-Eduardo-naturalnyy-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "катуаи",
+    "Регион": "Чирики",
+    "Сбор урожая": "Апрель 2026",
+    "Способ обработки": "натуральный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Don Eduardo Estate",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1947.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5841.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/",
+   "name": "Колумбия Рафаэль Айя из бочки",
+   "description": "Кофе Колумбия Рафаэль Айя из бочки",
+   "image": "https://theweldercatherine.ru/upload/iblock/a2f/ieiy8xqrzjj0iexoxuu0vpcors0efzm6/Kolumbiya-Rafael-Ayya-iz-bochki-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "бурбон",
+    "Регион": "Уила, Тимана",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "мытый, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1646.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_rafael_ayya_anaerob_2/",
    "name": "Галараствор Колумбия Рафаэль Айя анаэроб",
    "description": "Кофе растворимый порошкообразный \"Галараствор Колумбия Рафаэль Айя анаэроб\", 5x3,2 г",
@@ -1953,6 +2305,26 @@
     {
      "weight_g": null,
      "price": 3625.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/galarastvor/assorti_galarastvora_latinskaya_amerika_30_sht/",
+   "name": "Ассорти галараствора \"Латинская Америка\", 30 шт",
+   "description": "Ассорти галараствора \"Латинская Америка\", 30 шт",
+   "image": "https://theweldercatherine.ru/upload/iblock/219/94dmz414c3i6lr3n0qywnazd63rqb4q1/galarastvor_maks_2-_7_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
+   "specs": {
+    "Разновидность": "mix",
+    "Способ обработки": "mix"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 4025.0,
      "available": true
     }
    ]
@@ -2618,30 +2990,6 @@
      "weight_g": null,
      "price": 775.0,
      "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/",
-   "name": "Коста-Рика Уильям Мора",
-   "description": "Кофе Коста-Рика Уильям Мора",
-   "image": "https://theweldercatherine.ru/upload/iblock/80f/163u44802cycupemcf7r676d57ml3k7s/250g-_1_-_76_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Архив кофе / Архив кофе",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Лос Сантос, Паритийя",
-    "Сбор урожая": "Март 2026",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 1000,
-     "price": 4635.0,
-     "available": false
     }
    ]
   },

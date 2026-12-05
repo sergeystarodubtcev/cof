@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 93,
-  "seconds": 1816.9,
+  "seconds": 2158.6,
   "ok": true,
   "error": null,
-  "at": "2026-12-04T01:38:52+00:00"
+  "at": "2026-12-05T08:27:52+00:00"
  },
  "items": [
   {
@@ -741,7 +741,7 @@
     {
      "weight_g": null,
      "price": 60.0,
-     "available": false
+     "available": true
     },
     {
      "weight_g": null,
@@ -2104,23 +2104,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
-   "name": "Гватемала Пампохила (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/glintveyn-blend/",
    "name": "Глинтвейн Бленд",
    "description": "",
@@ -2133,23 +2116,6 @@
     {
      "weight_g": null,
      "price": 620.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
-   "name": "Колумбия Асокафе",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 590.0,
      "available": true
     }
    ]
@@ -2172,6 +2138,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/avtorskaya-smes/",
    "name": "Авторская смесь 0,25",
    "description": "",
@@ -2184,6 +2167,23 @@
     {
      "weight_g": null,
      "price": 617.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
+   "name": "Колумбия Асокафе",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 590.0,
      "available": true
     }
    ]
@@ -2631,23 +2631,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/keniya-maunt-ab-filtr/",
-   "name": "Кения Маунт АБ (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/8ad/2000_2000_140cd750bba9870f18aada2478b24840a/0hr8gee50v3uzmafvir68zq855d0qese.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 585.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/uganda-sironko-filtr/",
    "name": "Уганда Сиронко",
    "description": "",
@@ -2660,6 +2643,23 @@
     {
      "weight_g": null,
      "price": 809.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/keniya-maunt-ab-filtr/",
+   "name": "Кения Маунт АБ (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/8ad/2000_2000_140cd750bba9870f18aada2478b24840a/0hr8gee50v3uzmafvir68zq855d0qese.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 585.0,
      "available": true
     }
    ]
