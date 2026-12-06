@@ -2,11 +2,11 @@
  "status": {
   "id": "caffeinelab",
   "platform": "tilda",
-  "items": 382,
-  "seconds": 231.0,
+  "items": 383,
+  "seconds": 193.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-05T07:53:41+00:00"
+  "at": "2026-12-06T07:40:23+00:00"
  },
  "items": [
   {
@@ -7631,6 +7631,46 @@
     {
      "weight_g": null,
      "price": 4880.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra",
+   "name": "Колумбия Л4 Эль Вергель для фильтра",
+   "description": "География: Америка\nУрожай: 2025/26\nОценка SCA: 87+\nОбработка: анаэробная\nКлассификация: specialty\nОбжарка: для фильтра\nПриготовление: пуровер\nПриготовление: аэропресс\nПриготовление: турка\nПриготовление: капельная\nПриготовление: френч-пресс",
+   "image": "https://static.tildacdn.com/stor3737-3934-4030-b633-343034636133/9e8473e1b05b6b14150ec1ce5d3f8cf9.jpg",
+   "category": "",
+   "specs": {
+    "Урожай": "2025/26",
+    "Оценка SCA": "87+",
+    "Обработка": "анаэробная",
+    "Обжарка": "для фильтра",
+    "Производитель": "фермеры Элиас и Шейди Бейтер",
+    "Высота произрастания": "1450 метров",
+    "Способ обработки": "полуанаэробная"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1205.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 4820.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 1205.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 4820.0,
      "available": true
     }
    ]

@@ -23439,5 +23439,61 @@
     "reason": "нет в наличии"
    }
   ]
+ },
+ {
+  "at": "2026-12-06T08:08:34+00:00",
+  "added": [
+   {
+    "id": "40899fdce770",
+    "roaster": "tasty",
+    "name": "Кения Найроби",
+    "url": "https://shop.tastycoffee.ru/coffee/v-zernah-1kg?page=7",
+    "back": false
+   },
+   {
+    "id": "3ab71c6d2d04",
+    "roaster": "caffeinelab",
+    "name": "Колумбия Л4 Эль Вергель для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "46b2ee829a82",
+    "roaster": "fauno",
+    "name": "Ecuador Finca La Noria",
+    "url": "https://fauno.coffee/catalog/ecuador-finca-la-noria",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "1ae460a06fbe",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Руанда Мутетели, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-ruanda-muteteli-filtr-200-g/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "0db80ab56e72",
+    "roaster": "tasty",
+    "name": "Колумбия Ява Лас-Флорес",
+    "url": "https://shop.tastycoffee.ru/coffee/colombia-java-las-flores",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8cc1e3e8a3ae",
+    "roaster": "torrefacto",
+    "name": "Юбилейная смесь\nСвежеобжаренный кофе",
+    "url": "https://www.torrefacto.ru/catalog/roasted/anniversary-blend/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e246d2865f47",
+    "roaster": "welder",
+    "name": "Боливия Самайпата SL-28",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_sl_28/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

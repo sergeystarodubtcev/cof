@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 93,
-  "seconds": 2158.6,
+  "seconds": 1681.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-05T08:27:52+00:00"
+  "at": "2026-12-06T08:07:05+00:00"
  },
  "items": [
   {
@@ -2138,23 +2138,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
-   "name": "Гватемала Пампохила (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/avtorskaya-smes/",
    "name": "Авторская смесь 0,25",
    "description": "",
@@ -2184,6 +2167,23 @@
     {
      "weight_g": null,
      "price": 590.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
      "available": true
     }
    ]
@@ -2325,23 +2325,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
-   "name": "Амазонас 250 гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6ee/2000_2000_140cd750bba9870f18aada2478b24840a/zl5zmy0jk5dotyshebgq0elq7x73rw2q.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 688.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/indoneziya-sumatra/",
    "name": "Индонезия Суматра 200 гр (фильтр)",
    "description": "",
@@ -2354,6 +2337,23 @@
     {
      "weight_g": 200,
      "price": 544.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
+   "name": "Амазонас 250 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6ee/2000_2000_140cd750bba9870f18aada2478b24840a/zl5zmy0jk5dotyshebgq0elq7x73rw2q.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 688.0,
      "available": true
     }
    ]
@@ -2733,23 +2733,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/intense/",
-   "name": "Intense 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/c80/3g7hggnfq0i9rzuhat7tyvb5z43yd35g.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 608.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/aziatskoe-nikhao/",
    "name": "Азиатское Нихао 200гр",
    "description": "",
@@ -2762,6 +2745,23 @@
     {
      "weight_g": 200,
      "price": 528.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/intense/",
+   "name": "Intense 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/c80/3g7hggnfq0i9rzuhat7tyvb5z43yd35g.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 608.0,
      "available": true
     }
    ]

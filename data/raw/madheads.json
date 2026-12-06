@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 242,
-  "seconds": 522.8,
+  "items": 241,
+  "seconds": 208.6,
   "ok": true,
   "error": null,
-  "at": "2026-12-05T08:06:33+00:00"
+  "at": "2026-12-06T07:47:07+00:00"
  },
  "items": [
   {
@@ -1030,23 +1030,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/Km8xsMT8wMI-1ba41bc7",
-   "name": "Кавомолка ручна Comandante C40 Nitro Blade",
-   "description": "Кавомолка ручна Comandante C40 Nitro Blade|Comandante C40 Nitro Blade",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/324574/0/large.jpg",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Кавомолка ручна Comandante C40 Nitro Blade / Кавомолка ручна Comandante C40 Nitro Blade",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 14106.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/Q0NV4r37Y5a-68019bc1",
    "name": "Пуровер з харчового пластику Hario V60-02",
    "description": "Пуровер з харчового пластику Hario V60-02|Hario V60-02 plastic pourover",
@@ -1246,6 +1229,23 @@
     {
      "weight_g": null,
      "price": 447.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/QWQKuKMOIe",
+   "name": "Пуровер з харчового пластику Hario PEGASUS 01",
+   "description": "Пуровер з харчового пластику Hario PEGASUS 01|Hario PEGASUS 01 plastic pourover",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/534/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario PEGASUS 01 / Пуровер з харчового пластику Hario PEGASUS 01",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 378.0,
      "available": true
     }
    ]
@@ -4017,23 +4017,6 @@
     {
      "weight_g": null,
      "price": 421.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/QWQKuKMOIe",
-   "name": "Пуровер з харчового пластику Hario PEGASUS 01",
-   "description": "Пуровер з харчового пластику Hario PEGASUS 01|Hario PEGASUS 01 plastic pourover",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/534/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario PEGASUS 01 / Пуровер з харчового пластику Hario PEGASUS 01",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 378.0,
      "available": true
     }
    ]

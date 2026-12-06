@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 460,
-  "seconds": 1322.7,
+  "items": 461,
+  "seconds": 1229.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-05T08:11:53+00:00"
+  "at": "2026-12-06T07:57:40+00:00"
  },
  "items": [
   {
@@ -919,35 +919,6 @@
     {
      "weight_g": 1000,
      "price": 3569.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-java-las-flores",
-   "name": "Колумбия Ява Лас-Флорес",
-   "description": "Колумбия Ява Лас-Флорес, инфьюзд — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/colombia-java-las-flores-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Уила, Асеведо",
-    "Способ обработки": "инфьюзд",
-    "Высота произрастания": "1700–1780 м",
-    "Урожай": "2026",
-    "Разновидность": "ява"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1519.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5159.0,
      "available": true
     }
    ]
@@ -2041,29 +2012,21 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-kenya-nairobi",
+   "url": "https://shop.tastycoffee.ru/coffee/v-zernah-1kg?page=7",
    "name": "Кения Найроби",
-   "description": "Кения Найроби купить в интернет-магазине Tasty Coffee",
+   "description": "Сочный кофе с нотами \nджема из смородины\n,\nчёрного чая\n и \nпудры какао",
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack10/espresso_mono/espresso-kenya-nairobi-250.png",
    "category": "",
    "specs": {
-    "Степень обжарки": "эспрессо",
-    "Регион": "Центральное высокогорье",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1400–1800 м",
-    "Разновидность": "SL28, SL34"
+    "Степень обжарки": "Светлая (для фильтра)",
+    "Способ обработки": "Мытый"
    },
    "gallery": [],
    "available": true,
    "variants": [
     {
-     "weight_g": 250,
-     "price": 869.0,
-     "available": true
-    },
-    {
      "weight_g": 1000,
-     "price": 2949.0,
+     "price": 869.0,
      "available": true
     }
    ]
@@ -2318,6 +2281,34 @@
    ]
   },
   {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-kenya-nairobi",
+   "name": "Кения Найроби",
+   "description": "Кения Найроби купить в интернет-магазине Tasty Coffee",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack10/espresso_mono/espresso-kenya-nairobi-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Центральное высокогорье",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1400–1800 м",
+    "Разновидность": "SL28, SL34"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 869.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2949.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://shop.tastycoffee.ru/coffee/balanced-espresso-mono",
    "name": "Сбалансированный кофе для эспрессо",
    "description": "Кофе случайный сбалансированный для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
@@ -2466,26 +2457,6 @@
     {
      "weight_g": null,
      "price": 1749.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/dlia-caski?page=10",
-   "name": "Яркий микролот в дрип-пакетах",
-   "description": "Кофе для фильтра. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-drip.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 689.0,
      "available": true
     }
    ]
@@ -12648,6 +12619,64 @@
     {
      "weight_g": 1000,
      "price": 3749.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-los-madrigal",
+   "name": "Коста-Рика Лос Мадригаль",
+   "description": "Кофе Коста-Рика Лос Мадригаль в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Коста-Рика Лос Мадригаль",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/costa-rica-los-madrigal-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Дота",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "1600–1800 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1109.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3749.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/kenya-rianyagi",
+   "name": "Кения Рианьяги",
+   "description": "Купить кофе Кения Рианьяги в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-rianyagi-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Эмбу",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1700–1900 м",
+    "Урожай": "2025",
+    "Разновидность": "SL28, SL34"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 969.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3289.0,
      "available": false
     }
    ]

@@ -1,6 +1,6 @@
-# Обновление каталога 2026-12-05T08:30:05+00:00
+# Обновление каталога 2026-12-06T08:08:34+00:00
 
-Товаров: 1788, лотов у ≥2 обжарщиков: 138
+Товаров: 1785, лотов у ≥2 обжарщиков: 138
 
 ## Обжарщики
 
@@ -10,28 +10,28 @@
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
 | СОК — студия обжарки кофе | bitrix+generic | 46 | ok |
 | Триптих | tilda | 40 | ok |
-| Caffeine Lab | tilda | 35 | ok |
+| Caffeine Lab | tilda | 36 | ok |
 | HQ! coffee | woocommerce+generic | 0 | нет данных |
 | KOF | unreachable | 0 | нет данных |
 | Roastberry | generic | 0 | нет данных |
 | Silky Drum | tilda | 46 | ok |
 | Submarine | unreachable | 0 | нет данных |
 | Atlas Coffee | unreachable | 0 | нет данных |
-| Torrefacto | bitrix+generic | 529 | ok |
+| Torrefacto | bitrix+generic | 528 | ok |
 | Rockets Coffee Roasters | generic | 0 | нет данных |
 | Camera Obscura | tilda | 13 | ok |
 | Sibaristica | unreachable | 0 | нет данных |
 | Yankee Sierra | tilda | 39 | ok |
 | Double B | tilda+generic | 0 | нет данных |
 | KANGA | generic | 39 | ok |
-| H2O | bitrix+generic | 110 | ok |
-| Fauno Coffee | tilda | 38 | ok |
+| H2O | unreachable | 110 | старые данные |
+| Fauno Coffee | tilda | 37 | ok |
 | Stereo Coffee | tilda | 46 | ok |
-| Specialty.ru (собственная обжарка) | bitrix+generic | 215 | ok |
+| Specialty.ru (собственная обжарка) | bitrix+generic | 214 | ok |
 | Bolshe Coffee Roasters | tilda | 61 | ok |
 | Zerno Coffee Roasters | tilda | 44 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
-| The Welder Catherine | bitrix+generic | 103 | ok |
+| The Welder Catherine | bitrix+generic | 102 | ok |
 | Neva Coffee Roasters | bitrix+generic | 65 | ok |
 | Choose Coffee | tilda | 30 | ok |
 | West 4 Coffee | generic | 35 | ok |
@@ -47,7 +47,7 @@
 | Mad Heads | generic | 10 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (135)
+## Новые лоты (137)
 
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №1](https://bittersweet.coffee/tproduct/1704440891-940354688492-novogodnii-set-1) — от 750 ₽
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №2](https://bittersweet.coffee/tproduct/1704440891-523572901472-novogodnii-set-2) — от 750 ₽
@@ -65,6 +65,7 @@
 - **Caffeine Lab** — [Гватемала Л15 Пампохила для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-908509695883-gvatemala-l15-pampohila-dlya-filtra) — от 1130 ₽
 - **Caffeine Lab** — [Индонезия Бенер Мерия для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-191576595753-indoneziya-bener-meriya-dlya-filtra) — от 1220 ₽
 - **Caffeine Lab** — [Кения АА Гичерори под фильтр](https://caffeinelab.ru/coffee/filter/tproduct/835664773-634806168333-keniya-aa-gicherori-pod-filtr) — от 1130 ₽
+- **Caffeine Lab** — [Колумбия Л4 Эль Вергель для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra) — от 1205 ₽
 - **Caffeine Lab** — [Эфиопия Сидамо для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-318000958371-efiopiya-sidamo-dlya-filtra) — от 850 ₽
 - **Caffeine Lab** — [Эфиопия Сидамо для эспрессо](https://caffeinelab.ru/coffee/espresso/tproduct/834531917-197534986902-efiopiya-sidamo-dlya-espresso) — от 850 ₽
 - **Choose Coffee** — [Кения / Муранга](https://www.choosecoffee.ru/main/tproduct/739043735-691293084273-keniya-muranga) — от 1150 ₽
@@ -145,6 +146,7 @@
 - **Tasty Coffee** — [Гватемала Аматильо](https://shop.tastycoffee.ru/coffee/espresso-guatemala-amatillo) — от 869 ₽
 - **Tasty Coffee** — [Гватемала Пакамара Куксиналес](https://shop.tastycoffee.ru/coffee/guatemala-cuxinales-pacamara) — от 1069 ₽
 - **Tasty Coffee** — [Кения Киримири](https://shop.tastycoffee.ru/coffee/kenya-kirimiri-2026) — от 1129 ₽
+- **Tasty Coffee** — [Кения Найроби](https://shop.tastycoffee.ru/coffee/v-zernah-1kg?page=7) — от 869 ₽
 - **Tasty Coffee** — [Колумбия Импрувд Типика Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-improved-typica-quebraditas) — от 1619 ₽
 - **Tasty Coffee** — [Колумбия Розовая Гейша Монтеверде](https://shop.tastycoffee.ru/coffee/colombia-pink-geisha-monteverde) — от 869 ₽
 - **Tasty Coffee** — [Колумбия Сидра Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-sidra-quebraditas) — от 739 ₽
@@ -186,72 +188,13 @@
 - **Zerno Coffee Roasters** — [СНЕЖНО и НЕЖНО](https://zerno.spb.ru/coffee/339712732963-snezhno-i-nezhno) — от 805 ₽
 - **Zerno Coffee Roasters** — [СЭТ Время чудес](https://zerno.spb.ru/coffee/848436390703-set-vremya-chudes) — от 2700 ₽
 
-## Изменения этой проверки: +57 / −10
+## Изменения этой проверки: +2 / −5
 
-- ➕ **Tasty Coffee** — [Гватемала Пакамара Куксиналес](https://shop.tastycoffee.ru/coffee/guatemala-cuxinales-pacamara)
-- ➕ **Tasty Coffee** — [Гватемала Аматильо](https://shop.tastycoffee.ru/coffee/espresso-guatemala-amatillo)
-- ➕ **Tasty Coffee** — [Колумбия Импрувд Типика Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-improved-typica-quebraditas)
-- ➕ **Tasty Coffee** — [Бурунди Матситси Анаэробный](https://shop.tastycoffee.ru/coffee/burundi-matsitsi-anaerobic)
-- ➕ **Tasty Coffee** — [Бурунди Рувубу Анаэробный](https://shop.tastycoffee.ru/coffee/espresso-burundi-ruvubu-anaerobic)
-- ➕ **Tasty Coffee** — [Колумбия Сидра Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-sidra-quebraditas)
-- ➕ **Tasty Coffee** — [Эфиопия Мукера 200 часов](https://shop.tastycoffee.ru/coffee/fermentirovannyi-kofe?page=3) (снова в продаже)
-- ➕ **Caffeine Lab** — [Индонезия Бенер Мерия для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-191576595753-indoneziya-bener-meriya-dlya-filtra)
-- ➕ **KANGA** — [Кения Маунт 250г](https://www.kanga.ru/catalog/espresso/keniya-maunt-250g/)
-- ➕ **KANGA** — [Руанда Кабуе эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-kabue-espresso-250g/)
-- ➕ **KANGA** — [Колумбия Эль Плэйсер Корица](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-korica-100g/)
-- ➕ **H2O** — [Новогодний кофе Гондурас Валерио Диас эспрессо, 250гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_ng_gonduras_valerio_dias_espresso_250gr/)
-- ➕ **H2O** — [Чайный набор 2027](https://h2ocompany.ru/catalog/nabor_ng_2024_sempl_8_kubov_sezonnyy_sht/)
-- ➕ **H2O** — [Адвент-календарь H2O](https://h2ocompany.ru/catalog/advent_kalendar_ng_2025_upak/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Кения Кессуп Таймел, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-keniya-kessup-taymel-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Кения Эмбу Гичерори, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-keniya-embu-gicherori-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Кения Кириньяга Тейлор Винч, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-keniya-kirinyaga-teylor-vinch-espresso-200-gr/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бразилия Минас-Жерайс Де Бом Госто, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-minas-zherays-de-bom-gosto-espresso-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Руанда Западная провинция Нгома Перископ, фильтр 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-ruanda-zapadnaya-provintsiya-ngoma-periskop-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Эфиопия Гедеб Ворка Вури, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-efiopiya-gedeb-vorka-vuri-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Эфиопия Гуджи Анасора, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-efiopiya-gudzhi-anasora-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Колумбия Толима Эль Вергель Пинк Панч, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-kolumbiya-tolima-el-vergel-pink-panch-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Эфиопия Гуджи Арича Фанки, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-efiopiya-gudzhi-aricha-fanki-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Колумбия Толима Эль Вергель, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-kolumbiya-tolima-el-vergel-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бурунди Нгози Нямахити Перископ, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-burundi-ngozi-nyamakhiti-periskop-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Эфиопия Гуджи Оромия Воллага Анфило, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-efiopiya-gudzhi-oromiya-vollaga-anfilo-espresso-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Kof Колумбия Уила Лас Брисас Папайя, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kof-kolumbiya-uila-las-brisas-papayya-filtr-250-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Колумбия Каука Папаян, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-kolumbiya-kauka-papayan-espresso-200-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бразилия Минас-Жерайс Осмар Нунес, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-minas-zherays-nunes-filtr-200-gr/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Колумбия Нариньо Рокет Флауэр, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-kolumbiya-narino-roket-flauer-filtr-200-gr/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бразилия Минас-Жерайс Флавио Рейс, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-minas-zherays-flavio-reys-filtr-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бразилия Альта-Моджиана Феникс, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-alta-modzhiana-feniks-espresso-200-g/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бразилия Минас-Жерайс Кастанья, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-minas-zherays-kastanya-espresso-200-gr/)
-- ➕ **Specialty.ru (собственная обжарка)** — [Сок Бразилия Серрадо Минейро Данило Барбоса, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-serrado-mineyro-danilo-barbosa-filtr-200-gr/)
-- ➕ **Bolshe Coffee Roasters** — [Колумбия Джоан Вергара Ява](https://bolshecoffee.ru/coffee/tproduct/527451314-601959692493-kolumbiya-dzhoan-vergara-yava)
-- ➕ **Bolshe Coffee Roasters** — [Бразилия конилон от семьи Маликошь](https://bolshecoffee.ru/coffee/tproduct/721156284-231363143563-braziliya-konilon-ot-semi-malikosh) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Бразилия конилон от семьи Пессин](https://bolshecoffee.ru/coffee/tproduct/721156284-287282228962-braziliya-konilon-ot-semi-pessin) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Гватемала Эль Арко](https://bolshecoffee.ru/coffee/tproduct/721156284-557587575973-gvatemala-el-arko) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Кения Гатомбоя](https://bolshecoffee.ru/coffee/tproduct/721156284-964738369113-keniya-gatomboya) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Кения Ичанги](https://bolshecoffee.ru/coffee/tproduct/721156284-933899376513-keniya-ichangi) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Кения Ичанги](https://bolshecoffee.ru/coffee/tproduct/721156284-615747917153-keniya-ichangi) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Эфиопия от Нафкот Амасу и женщин Гедичо](https://bolshecoffee.ru/coffee/tproduct/721156284-838573685973-efiopiya-ot-nafkot-amasu-i-zhenschin-ged) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Эфиопия от Нафкот Амасу и женщин Гедичо](https://bolshecoffee.ru/coffee/tproduct/721156284-868743992763-efiopiya-ot-nafkot-amasu-i-zhenschin-ged) (снова в продаже)
-- ➕ **The Welder Catherine** — [Боливия Аласитас гейша](https://theweldercatherine.ru/catalog/dorogoy_kofe/boliviya_alasitas_geysha_1/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Эфиопия Ворка](https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_vorka/)
-- ➕ **The Welder Catherine** — [Руанда Кабуе](https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_kabue_/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Панама Харольд Сабин](https://theweldercatherine.ru/catalog/dlya_espresso/panama_kharold_sabin/)
-- ➕ **The Welder Catherine** — [Панама под молочко](https://theweldercatherine.ru/catalog/pod_molochko_1/panama_pod_molochko/)
-- ➕ **The Welder Catherine** — [Коста-Рика Уильям Мора](https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Боливия Самайпата SL-28](https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_sl_28/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Боливия Самайпата пакамара](https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_pakamara/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Панама Хуан Эдуардо мытый](https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_mytyy/)
-- ➕ **The Welder Catherine** — [Панама Хуан Эдуардо анаэроб](https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_anaerob/)
-- ➕ **The Welder Catherine** — [Панама Хуан Эдуардо натуральный](https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_naturalnyy/)
-- ➕ **The Welder Catherine** — [Колумбия Рафаэль Айя из бочки](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/)
-- ➕ **Botanica Coffee** — [Блокнот бариста](https://botanicacoffee.ru/kenyapages/tproduct/1231299451-215351527122-bloknot-barista)
-- ➕ **Mad Heads** — [Cкляний сервер ORIGAMI Glass Coffee Server with HARIO](https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5)
-- ➖ **Bolshe Coffee Roasters** — Перу Андрес Торрес Гейша (пропал с сайта)
-- ➖ **Botanica Coffee** — Блокнот бариста (пропал с сайта)
-- ➖ **H2O** — Муремуре фильтр (нет в наличии)
-- ➖ **H2O** — Основа Cream Latte Канноли с персиком (пропал с сайта)
-- ➖ **KANGA** — Бленд Персик эспрессо 250г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Канга Ростерс Колумбия Киндио Де Ла Тьеррита Катурра Декаф, фильтр, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Сварщица Екатерина Колумбия Уила Мартинес розовый бурбон, фильтр, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Сварщица Екатерина Эфиопия Йиргачефф Лалиса, фильтр, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Китай Юньнань Хуангуан, фильтр, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе, Гватемала Декаф, эспрессо, 250 гр (нет в наличии)
+- ➕ **Tasty Coffee** — [Кения Найроби](https://shop.tastycoffee.ru/coffee/v-zernah-1kg?page=7)
+- ➕ **Caffeine Lab** — [Колумбия Л4 Эль Вергель для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra)
+- ➖ **Fauno Coffee** — Ecuador Finca La Noria (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Нева Кофе Ростерс Руанда Мутетели, фильтр, 200 г (нет в наличии)
+- ➖ **Tasty Coffee** — Колумбия Ява Лас-Флорес (пропал с сайта)
+- ➖ **Torrefacto** — Юбилейная смесь
+Свежеобжаренный кофе (пропал с сайта)
+- ➖ **The Welder Catherine** — Боливия Самайпата SL-28 (пропал с сайта)
