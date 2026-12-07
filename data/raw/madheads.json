@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 241,
-  "seconds": 208.6,
+  "items": 236,
+  "seconds": 233.1,
   "ok": true,
   "error": null,
-  "at": "2026-12-06T07:47:07+00:00"
+  "at": "2026-12-07T08:26:12+00:00"
  },
  "items": [
   {
@@ -979,11 +979,11 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/71PwwFhv8VC-5157daec",
-   "name": "Паперові фільтри Hario для пуровера 01, 100 шт",
-   "description": "Паперові фільтри Hario для пуровера 01, 100 шт|Hario paper filters for pourover 01, 100 pcs",
+   "url": "https://madheadscoffee.com/p/71PwwFhv8VC-5e3c36fd",
+   "name": "Паперові фільтри Hario для пуровера, 100 шт",
+   "description": "Паперові фільтри Hario для пуровера, 100 шт|Hario paper filters for pourover, 100 pcs",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/452649/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера 01, 100 шт / Паперові фільтри Hario для пуровера 01, 100 шт",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера, 100 шт / Паперові фільтри Hario для пуровера, 100 шт",
    "specs": {},
    "gallery": [],
    "available": true,
@@ -991,23 +991,6 @@
     {
      "weight_g": null,
      "price": 250.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/YrygZDHVqTW-2f0c27aa",
-   "name": "Пуровер HARIO V60 Dripper NEO 02",
-   "description": "Пуровер HARIO V60 Dripper NEO 02|Pourover HARIO V60 Dripper NEO 02",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/431446/0/large.jpg",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер HARIO V60 Dripper NEO 02 / Пуровер HARIO V60 Dripper NEO 02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1272.0,
      "available": true
     }
    ]
@@ -1115,23 +1098,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/W0isC8Siku6",
-   "name": "Паперові фільтри Hario для пуровера 02",
-   "description": "Паперові фільтри Hario для пуровера 02|Hario paper filters for pourover 02",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/671/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера 02 / Паперові фільтри Hario для пуровера 02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 304.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/S66AGaCWMq4",
    "name": "Фільтри паперові Bravilor Bonamat",
    "description": "Фільтри паперові Bravilor Bonamat|Paper filters Bravilor Bonamat",
@@ -1149,11 +1115,11 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/sqYksEK0og2",
-   "name": "Пуровер з харчового пластику Hario V60-01",
-   "description": "Пуровер з харчового пластику Hario V60-01|Hario V60-01 plastic pourover",
+   "url": "https://madheadscoffee.com/p/rLjaUUjOqdS-2d05c778",
+   "name": "Пуровер з харчового пластику Hario V60",
+   "description": "Пуровер з харчового пластику Hario V60|Hario V60 plastic pourover",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/549/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario V60-01 / Пуровер з харчового пластику Hario V60-01",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario V60 / Пуровер з харчового пластику Hario V60",
    "specs": {},
    "gallery": [],
    "available": true,
@@ -1183,28 +1149,11 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/eecUYUsYy6",
-   "name": "Паперові фільтри Hario для пуровера PEGASUS 02",
-   "description": "Паперові фільтри Hario для пуровера PEGASUS 02|Hario paper filters for PEGASUS 02 pourover",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/537/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера PEGASUS 02 / Паперові фільтри Hario для пуровера PEGASUS 02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 219.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/Wy8CsgsGog4",
-   "name": "Паперові фільтри Hario для пуровера PEGASUS 01",
-   "description": "Паперові фільтри Hario для пуровера PEGASUS 01|Hario paper filters for PEGASUS 01 pourover",
+   "url": "https://madheadscoffee.com/p/AINs2EJ3gfm-fd24b57a",
+   "name": "Паперові фільтри Hario для пуровера PEGASUS",
+   "description": "Паперові фільтри Hario для пуровера PEGASUS|Hario paper filters for PEGASUS pourover",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/536/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера PEGASUS 01 / Паперові фільтри Hario для пуровера PEGASUS 01",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Hario для пуровера PEGASUS / Паперові фільтри Hario для пуровера PEGASUS",
    "specs": {},
    "gallery": [],
    "available": true,
@@ -1217,28 +1166,11 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/8iuKgMguUuq",
-   "name": "Пуровер з харчового пластику Hario PEGASUS 02",
-   "description": "Пуровер з харчового пластику Hario PEGASUS 02|Hario PEGASUS 02 plastic pourover",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/535/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario PEGASUS 02 / Пуровер з харчового пластику Hario PEGASUS 02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 447.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/QWQKuKMOIe",
-   "name": "Пуровер з харчового пластику Hario PEGASUS 01",
-   "description": "Пуровер з харчового пластику Hario PEGASUS 01|Hario PEGASUS 01 plastic pourover",
+   "url": "https://madheadscoffee.com/p/pbCk2fFCifW-4d2cb687",
+   "name": "Пуровер з харчового пластику Hario PEGASUS",
+   "description": "Пуровер з харчового пластику Hario PEGASUS|Hario PEGASUS plastic pourover",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/534/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario PEGASUS 01 / Пуровер з харчового пластику Hario PEGASUS 01",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario PEGASUS / Пуровер з харчового пластику Hario PEGASUS",
    "specs": {},
    "gallery": [],
    "available": true,
@@ -1246,6 +1178,74 @@
     {
      "weight_g": null,
      "price": 378.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/mY2c2ikweGs",
+   "name": "Електронні ваги Hario Polaris",
+   "description": "Електронні ваги Hario Polaris|Hario Polaris electronic scales",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/525/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Електронні ваги Hario Polaris / Електронні ваги Hario Polaris",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3995.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/gWywou4Saak",
+   "name": "AeroPress Clear",
+   "description": "Ручна кавоварка для швидкого приготування кави.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/456/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / AeroPress Clear / AeroPress Clear",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2395.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/CyU8wKuqSG6",
+   "name": "Фільтри Moccamaster №4",
+   "description": "Фільтри Moccamaster №4|Filters Moccamaster №4",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/345/0/large.jpeg",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Фільтри Moccamaster №4 / Фільтри Moccamaster №4",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 339.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/SugOyCiaSWg",
+   "name": "AeroPress",
+   "description": "Ручна кавоварка для швидкого приготування кави.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/308/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / AeroPress / AeroPress",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1920.0,
      "available": true
     }
    ]
@@ -2934,7 +2934,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/f8kwg7ziK2E-4b21d16f",
+   "url": "https://madheadscoffee.com/p/YYu2etgMedC-8c530be1",
    "name": "Худі чорний «Mad cat»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/21115/0/large.jpg",
@@ -2951,7 +2951,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/d448eOoJo7e",
+   "url": "https://madheadscoffee.com/p/xzbHbHxmB4s",
    "name": "Лонгслів чорний «Eagle»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/689/0/large.jpg",
@@ -3937,23 +3937,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/gWywou4Saak",
-   "name": "AeroPress Clear",
-   "description": "Ручна кавоварка для швидкого приготування кави.",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/456/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / AeroPress Clear / AeroPress Clear",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2395.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/UEgQ2EgU2eM",
    "name": "Пуровер Clever Dripper",
    "description": "Пуровер Clever Dripper|Purover Clever Dripper",
@@ -3966,57 +3949,6 @@
     {
      "weight_g": null,
      "price": 1328.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/CyU8wKuqSG6",
-   "name": "Фільтри Moccamaster №4",
-   "description": "Фільтри Moccamaster №4|Filters Moccamaster №4",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/345/0/large.jpeg",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Фільтри Moccamaster №4 / Фільтри Moccamaster №4",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 339.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/mY2c2ikweGs",
-   "name": "Електронні ваги Hario Polaris",
-   "description": "Електронні ваги Hario Polaris|Hario Polaris electronic scales",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/525/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Електронні ваги Hario Polaris / Електронні ваги Hario Polaris",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3995.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/y26I6jzitxu-8d63ac0e",
-   "name": "Пуровер з харчового пластику Hario V60-02",
-   "description": "Пуровер з харчового пластику Hario V60-02|Hario V60-02 plastic pourover",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/115/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер з харчового пластику Hario V60-02 / Пуровер з харчового пластику Hario V60-02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 421.0,
      "available": true
     }
    ]
@@ -4085,23 +4017,6 @@
     {
      "weight_g": null,
      "price": 2254.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/SugOyCiaSWg",
-   "name": "AeroPress",
-   "description": "Ручна кавоварка для швидкого приготування кави.",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/308/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / AeroPress / AeroPress",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1920.0,
      "available": true
     }
    ]

@@ -3,17 +3,17 @@
   "id": "kofeop",
   "platform": "bitrix+generic",
   "items": 39,
-  "seconds": 808.9,
+  "seconds": 492.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-06T07:55:38+00:00"
+  "at": "2026-12-07T08:30:20+00:00"
  },
  "items": [
   {
-   "url": "https://kofeop.ru/catalog/coffee/c_paez/",
-   "name": "Паез",
+   "url": "https://kofeop.ru/catalog/coffee/chebusta/",
+   "name": "Чебуста",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/164/chdznys7hfi3kk01z50to5pymhbko68e.png",
+   "image": "https://kofeop.ru/upload/iblock/c6d/3wf23vd9atdpnsdc9wv876j85zq50qzt.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -21,75 +21,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 850.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/meykers-blend/",
-   "name": "Мейкерс Бленд",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/22f/2vw39x1rm0a83dfgu4v2e8d2dao4xmga.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2580.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/dekaf_Columbian/",
-   "name": "Декаф",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/eab/ujmpky6cclq31pef9vwhl8uqmh6bd95n.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3620.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/pirakha/",
-   "name": "Пираха",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/7f4/0ssn77d4n9rz0tplg7rbweo1i394tjlm.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2560.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/nikaragua/",
-   "name": "Никарагуа",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/53c/qiskkzbyed7a2jlppeo6zyhb5bmorh8h.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2680.0,
+     "price": 2380.0,
      "available": true
     }
    ]
@@ -112,10 +44,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/lilu/",
-   "name": "Лилу",
+   "url": "https://kofeop.ru/catalog/coffee/saturado/",
+   "name": "Сатурадо",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/b58/6v7ynk9cs34tj2x5yh2gvpzjd3w9yf1e.png",
+   "image": "https://kofeop.ru/upload/iblock/0fd/41l1x0sj4esixfevqe2opqi35507hpvj.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -123,16 +55,16 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2790.0,
+     "price": 2510.0,
      "available": true
     }
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/veludo/",
-   "name": "Велудо",
+   "url": "https://kofeop.ru/catalog/coffee/pirakha/",
+   "name": "Пираха",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/cc4/y3xae42oaumnhan5ozbfzkieqvrv7pcp.png",
+   "image": "https://kofeop.ru/upload/iblock/7f4/0ssn77d4n9rz0tplg7rbweo1i394tjlm.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -140,7 +72,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2620.0,
+     "price": 2560.0,
      "available": true
     }
    ]
@@ -163,10 +95,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/furla/",
-   "name": "Фурла",
+   "url": "https://kofeop.ru/catalog/coffee/meykers-blend/",
+   "name": "Мейкерс Бленд",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/05f/3z1an5wykhd90jzryt19qflsod2s8vi9.png",
+   "image": "https://kofeop.ru/upload/iblock/22f/2vw39x1rm0a83dfgu4v2e8d2dao4xmga.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -174,16 +106,16 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 800.0,
+     "price": 2580.0,
      "available": true
     }
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/saturado/",
-   "name": "Сатурадо",
+   "url": "https://kofeop.ru/catalog/coffee/veludo/",
+   "name": "Велудо",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/0fd/41l1x0sj4esixfevqe2opqi35507hpvj.png",
+   "image": "https://kofeop.ru/upload/iblock/cc4/y3xae42oaumnhan5ozbfzkieqvrv7pcp.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -191,7 +123,24 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2510.0,
+     "price": 2620.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/nikaragua/",
+   "name": "Никарагуа",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/53c/qiskkzbyed7a2jlppeo6zyhb5bmorh8h.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2680.0,
      "available": true
     }
    ]
@@ -214,10 +163,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/chebusta/",
-   "name": "Чебуста",
+   "url": "https://kofeop.ru/catalog/coffee/lilu/",
+   "name": "Лилу",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/c6d/3wf23vd9atdpnsdc9wv876j85zq50qzt.png",
+   "image": "https://kofeop.ru/upload/iblock/b58/6v7ynk9cs34tj2x5yh2gvpzjd3w9yf1e.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -225,7 +174,75 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2380.0,
+     "price": 2790.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/furla/",
+   "name": "Фурла",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/05f/3z1an5wykhd90jzryt19qflsod2s8vi9.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/c_paez/",
+   "name": "Паез",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/164/chdznys7hfi3kk01z50to5pymhbko68e.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 850.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/dekaf_Columbian/",
+   "name": "Декаф",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/eab/ujmpky6cclq31pef9vwhl8uqmh6bd95n.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3620.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/matunda/",
+   "name": "Матунда",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/ffa/wqo5164qcehqj8c1lv2lgao46fw6s9dv.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 890.0,
      "available": true
     }
    ]
@@ -265,40 +282,6 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/bakho/",
-   "name": "Бахо",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/61b/7f6ybsv66b9qj0g326s953rfaenp14v4.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1230.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/matunda/",
-   "name": "Матунда",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/ffa/wqo5164qcehqj8c1lv2lgao46fw6s9dv.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 890.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://kofeop.ru/catalog/coffee/el-deskanso/",
    "name": "Эль Дескансо",
    "description": "",
@@ -311,6 +294,23 @@
     {
      "weight_g": null,
      "price": 1160.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/bakho/",
+   "name": "Бахо",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/61b/7f6ybsv66b9qj0g326s953rfaenp14v4.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1230.0,
      "available": true
     }
    ]

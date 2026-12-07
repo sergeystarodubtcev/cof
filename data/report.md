@@ -1,6 +1,6 @@
-# Обновление каталога 2026-12-06T08:08:34+00:00
+# Обновление каталога 2026-12-07T08:41:22+00:00
 
-Товаров: 1785, лотов у ≥2 обжарщиков: 138
+Товаров: 1758, лотов у ≥2 обжарщиков: 133
 
 ## Обжарщики
 
@@ -14,10 +14,10 @@
 | HQ! coffee | woocommerce+generic | 0 | нет данных |
 | KOF | unreachable | 0 | нет данных |
 | Roastberry | generic | 0 | нет данных |
-| Silky Drum | tilda | 46 | ok |
+| Silky Drum | tilda | 45 | ok |
 | Submarine | unreachable | 0 | нет данных |
 | Atlas Coffee | unreachable | 0 | нет данных |
-| Torrefacto | bitrix+generic | 528 | ok |
+| Torrefacto | bitrix+generic | 521 | ok |
 | Rockets Coffee Roasters | generic | 0 | нет данных |
 | Camera Obscura | tilda | 13 | ok |
 | Sibaristica | unreachable | 0 | нет данных |
@@ -27,17 +27,17 @@
 | H2O | unreachable | 110 | старые данные |
 | Fauno Coffee | tilda | 37 | ok |
 | Stereo Coffee | tilda | 46 | ok |
-| Specialty.ru (собственная обжарка) | bitrix+generic | 214 | ok |
+| Specialty.ru (собственная обжарка) | bitrix+generic | 209 | ok |
 | Bolshe Coffee Roasters | tilda | 61 | ok |
 | Zerno Coffee Roasters | tilda | 44 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
-| The Welder Catherine | bitrix+generic | 102 | ok |
+| The Welder Catherine | bitrix+generic | 89 | ok |
 | Neva Coffee Roasters | bitrix+generic | 65 | ok |
 | Choose Coffee | tilda | 30 | ok |
 | West 4 Coffee | generic | 35 | ok |
 | Lebo | tilda | 35 | ok |
 | QQ Coffee | generic | 0 | скрыт: данные устарели |
-| Botanica Coffee | tilda | 57 | ok |
+| Botanica Coffee | tilda | 56 | ok |
 | Знак Кофе | generic | 0 | нет данных |
 | Bernin | generic | 0 | нет данных |
 | Bittersweet | tilda | 4 | ok |
@@ -47,21 +47,17 @@
 | Mad Heads | generic | 10 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (137)
+## Новые лоты (133)
 
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №1](https://bittersweet.coffee/tproduct/1704440891-940354688492-novogodnii-set-1) — от 750 ₽
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №2](https://bittersweet.coffee/tproduct/1704440891-523572901472-novogodnii-set-2) — от 750 ₽
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №3](https://bittersweet.coffee/tproduct/1704440891-553498170543-novogodnii-set-3) — от 750 ₽
-- **Bolshe Coffee Roasters** — [Бразилия амазонская робуста от Хуана Травейна](https://bolshecoffee.ru/coffee/tproduct/512406604-276930318343-braziliya-amazonskaya-robusta-ot-huana-t) — от 887 ₽
 - **Bolshe Coffee Roasters** — [Кения Гатомбоя](https://bolshecoffee.ru/coffee/tproduct/721156284-964738369113-keniya-gatomboya) — от 1021 ₽
 - **Bolshe Coffee Roasters** — [Кения Гатомбоя](https://bolshecoffee.ru/coffee/tproduct/512406604-927686838633-keniya-gatomboya) — от 1021 ₽
 - **Bolshe Coffee Roasters** — [Колумбия Джоан Вергара Ява](https://bolshecoffee.ru/coffee/tproduct/527451314-601959692493-kolumbiya-dzhoan-vergara-yava) — от 2800 ₽
-- **Bolshe Coffee Roasters** — [Колумбия декаф](https://bolshecoffee.ru/coffee/tproduct/512384010-423776597393-kolumbiya-dekaf) — от 642 ₽
 - **Bolshe Coffee Roasters** — [Эфиопия Эфтах Лалиса](https://bolshecoffee.ru/coffee/tproduct/721156284-279876341313-efiopiya-eftah-lalisa) — от 1022 ₽
 - **Botanica Coffee** — [Блокнот бариста](https://botanicacoffee.ru/kenyapages/tproduct/1231299451-215351527122-bloknot-barista) — от 1500 ₽
-- **Botanica Coffee** — [Индонезия Джераман Гинтинг](https://botanicacoffee.ru/indonesia-djeraman-ginting-filter) — от 1265 ₽
 - **Botanica Coffee** — [Кения Маунт](https://botanicacoffee.ru/kenya-maunt-filter) — от 820 ₽
-- **Botanica Coffee** — [Кения Нгаи](https://botanicacoffee.ru/ngaiespresso) — от 1400 ₽
 - **Caffeine Lab** — [Гватемала Л15 Пампохила для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-908509695883-gvatemala-l15-pampohila-dlya-filtra) — от 1130 ₽
 - **Caffeine Lab** — [Индонезия Бенер Мерия для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-191576595753-indoneziya-bener-meriya-dlya-filtra) — от 1220 ₽
 - **Caffeine Lab** — [Кения АА Гичерори под фильтр](https://caffeinelab.ru/coffee/filter/tproduct/835664773-634806168333-keniya-aa-gicherori-pod-filtr) — от 1130 ₽
@@ -161,11 +157,11 @@
 - **Триптих** — [Гондурас Ла Валентина](https://triptychcoffee.com/espresso/tproduct/573559783633-gonduras-la-valentina) — от 927 ₽
 - **Триптих** — [Индонезия Ату Линтанг](https://triptychcoffee.com/filter/tproduct/908732026093-indoneziya-atu-lintang) — от 1120 ₽
 - **Триптих** — [Колумбия Эксельсо Декаф](https://triptychcoffee.com/espresso/tproduct/394221281433-kolumbiya-ekselso-dekaf) — от 944 ₽
-- **Триптих** — [Коста-Рика Ансоу](https://triptychcoffee.com/filter/tproduct/915586074803-kosta-rika-ansou) — от 1052 ₽
+- **Триптих** — [Коста-Рика Ансоу](https://triptychcoffee.com/filter/tproduct/915586074803-kosta-rika-ansou) — от 894 ₽
 - **Триптих** — [Пик ТРИПТИХ](https://triptychcoffee.com/pik/tproduct/376264121223-pik-triptih) — от 1600 ₽
-- **Триптих** — [Танзания Мбилиндино](https://triptychcoffee.com/filter/tproduct/452735452403-tanzaniya-mbilindino) — от 934 ₽
+- **Триптих** — [Танзания Мбилиндино](https://triptychcoffee.com/filter/tproduct/452735452403-tanzaniya-mbilindino) — от 794 ₽
 - **Триптих** — [Танзания Нсога](https://triptychcoffee.com/filter/tproduct/496543182063-tanzaniya-nsoga) — от 934 ₽
-- **Триптих** — [Триптих недели](https://triptychcoffee.com/triptych-week/tproduct/165147049203-triptih-nedeli) — от 2295 ₽
+- **Триптих** — [Триптих недели](https://triptychcoffee.com/triptych-week/tproduct/165147049203-triptih-nedeli) — от 2358 ₽
 - **Триптих** — [Эфиопия Идидо](https://triptychcoffee.com/filter/tproduct/385842597583-efiopiya-idido) — от 1154 ₽
 - **Триптих** — [Эфиопия Конга](https://triptychcoffee.com/filter/tproduct/698976829733-efiopiya-konga) — от 958 ₽
 - **The Welder Catherine** — [Колумбия Рафаэль Айя из бочки](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/) — от 1646 ₽
@@ -188,13 +184,43 @@
 - **Zerno Coffee Roasters** — [СНЕЖНО и НЕЖНО](https://zerno.spb.ru/coffee/339712732963-snezhno-i-nezhno) — от 805 ₽
 - **Zerno Coffee Roasters** — [СЭТ Время чудес](https://zerno.spb.ru/coffee/848436390703-set-vremya-chudes) — от 2700 ₽
 
-## Изменения этой проверки: +2 / −5
+## Изменения этой проверки: +1 / −28
 
-- ➕ **Tasty Coffee** — [Кения Найроби](https://shop.tastycoffee.ru/coffee/v-zernah-1kg?page=7)
-- ➕ **Caffeine Lab** — [Колумбия Л4 Эль Вергель для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra)
-- ➖ **Fauno Coffee** — Ecuador Finca La Noria (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Нева Кофе Ростерс Руанда Мутетели, фильтр, 200 г (нет в наличии)
-- ➖ **Tasty Coffee** — Колумбия Ява Лас-Флорес (пропал с сайта)
-- ➖ **Torrefacto** — Юбилейная смесь
-Свежеобжаренный кофе (пропал с сайта)
-- ➖ **The Welder Catherine** — Боливия Самайпата SL-28 (пропал с сайта)
+- ➕ **Torrefacto** — [Юбилейная смесь
+Свежеобжаренный кофе](https://www.torrefacto.ru/catalog/roasted/anniversary-blend/) (снова в продаже)
+- ➖ **Botanica Coffee** — Индонезия Джераман Гинтинг (пропал с сайта)
+- ➖ **Silky Drum** — Индонезия Каро Аро (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Коджо Эфиопия Гуджи Харо Мода, эспрессо, 250 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Эфиопия Гуджи Керча, эспрессо, 200 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Нефть Кения Киамбу, эспрессо, 250 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Триптих Йемен Аль Харази, фильтр, 100 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Колумбия Уила Магдалена, фильтр 250 г (пропал с сайта)
+- ➖ **Torrefacto** — Бразилия Фазенда Симпре Фирме
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **Torrefacto** — Вьетнам Донгнай
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **Torrefacto** — Доминиканская Республика Таино Лос Мармолехос
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **Torrefacto** — Колумбия Антьокия
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **Torrefacto** — Кофейно-ореховая паста
+Шоколадно-ореховые пасты (пропал с сайта)
+- ➖ **Torrefacto** — Перу Мадре де Диос 
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **Torrefacto** — Таиланд Чантхабури
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **Torrefacto** — Танзания Кокоа Камили
+Горький, темный и молочный шоколад. Какао-бобы (пропал с сайта)
+- ➖ **The Welder Catherine** — Боливия Самайпата пакамара (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Боливия Архангел (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Боливия Дон Карлос (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Боливия Соль Де Маньяна натурал (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Брутальный Батч Бленд (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Кения Барагви Кианьяга АА (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Кения Кабаре Карани ПБ (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Колумбия Vecinos: Фредди Ромеро (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Колумбия Компанья Либертад розовый бурбон (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Коста-Рика Эстебан Замора (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Перу Лас Миелес (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Перу Чиринос (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Танзания Твалима АВ (пропал с сайта)

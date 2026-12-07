@@ -23495,5 +23495,215 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-07T08:41:22+00:00",
+  "added": [
+   {
+    "id": "8cc1e3e8a3ae",
+    "roaster": "torrefacto",
+    "name": "Юбилейная смесь\nСвежеобжаренный кофе",
+    "url": "https://www.torrefacto.ru/catalog/roasted/anniversary-blend/",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "476ef4ed1488",
+    "roaster": "botanica",
+    "name": "Индонезия Джераман Гинтинг",
+    "url": "https://botanicacoffee.ru/indonesia-djeraman-ginting-filter",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3e09edfb5e5c",
+    "roaster": "silkydrum",
+    "name": "Индонезия Каро Аро",
+    "url": "https://www.silkydrum.ru/catalog/indonesia-karo-aro-natural",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "da7eb7270525",
+    "roaster": "specialtyru",
+    "name": "Коджо Эфиопия Гуджи Харо Мода, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kodzho-efiopiya-gudzhi-kharo-moda-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "aaeb29d2eceb",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Гуджи Керча, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gudzhi-kercha-espresso-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b515bc306fb4",
+    "roaster": "specialtyru",
+    "name": "Нефть Кения Киамбу, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-keniya-kiambu-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "0d27ce88b06a",
+    "roaster": "specialtyru",
+    "name": "Триптих Йемен Аль Харази, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-yemen-al-kharazi-filtr-100-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "7dae18387291",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Уила Магдалена, фильтр 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-uila-magdalena-filtr-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0c97d2ca1681",
+    "roaster": "torrefacto",
+    "name": "Бразилия Фазенда Симпре Фирме\nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/brazil-fazenda-simpre-firme/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "59c665f2181d",
+    "roaster": "torrefacto",
+    "name": "Вьетнам Донгнай\nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/vietnam-dong-nai/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "94530648f46c",
+    "roaster": "torrefacto",
+    "name": "Доминиканская Республика Таино Лос Мармолехос\nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/dominikanskaya-respublika-tain/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a686f8163321",
+    "roaster": "torrefacto",
+    "name": "Колумбия Антьокия\nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/colombia-antioquia/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7c10134d0098",
+    "roaster": "torrefacto",
+    "name": "Кофейно-ореховая паста\nШоколадно-ореховые пасты",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/kofeyno-orekhovaya-pasta/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9a20da71867d",
+    "roaster": "torrefacto",
+    "name": "Перу Мадре де Диос \nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/peru-madre-de-dios/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "fb6c6d67245b",
+    "roaster": "torrefacto",
+    "name": "Таиланд Чантхабури\nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/thailand-chanthaburi/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e176ff292057",
+    "roaster": "torrefacto",
+    "name": "Танзания Кокоа Камили\nГорький, темный и молочный шоколад. Какао-бобы",
+    "url": "https://www.torrefacto.ru/catalog/cocoa/tanzania-kokoa-kamili/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "bf963b7c7c97",
+    "roaster": "welder",
+    "name": "Боливия Самайпата пакамара",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_pakamara/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e7d4d7430d8f",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Архангел",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_arkhangel/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "33ec89484d6d",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Дон Карлос",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_don_karlos/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "aae0c4d7b5f5",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Соль Де Маньяна натурал",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_sol_de_manyana_natural/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7a8b6d803398",
+    "roaster": "welder",
+    "name": "Галараствор Брутальный Батч Бленд",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_brutalnyy_batch_blend/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "07dca50f0b49",
+    "roaster": "welder",
+    "name": "Галараствор Кения Барагви Кианьяга АА",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_baragvi_kianyaga_aa/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a94e20a90914",
+    "roaster": "welder",
+    "name": "Галараствор Кения Кабаре Карани ПБ",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_kabare_karani_pb/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ce13f2a6e3f9",
+    "roaster": "welder",
+    "name": "Галараствор Колумбия Vecinos: Фредди Ромеро",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_vecinos_freddi_romero/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "46bb04eaf8f3",
+    "roaster": "welder",
+    "name": "Галараствор Колумбия Компанья Либертад розовый бурбон",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_kompanya_libertad_rozovyy_burbon/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3cb943de706d",
+    "roaster": "welder",
+    "name": "Галараствор Коста-Рика Эстебан Замора",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kosta_rika_esteban_zamora/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7d5aa4962c87",
+    "roaster": "welder",
+    "name": "Галараствор Перу Лас Миелес",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_las_mieles/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "56056387c7eb",
+    "roaster": "welder",
+    "name": "Галараствор Перу Чиринос",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_chirinos/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "17fbd713d763",
+    "roaster": "welder",
+    "name": "Галараствор Танзания Твалима АВ",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_tanzaniya_tvalima_av/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

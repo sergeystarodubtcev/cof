@@ -3,10 +3,10 @@
   "id": "caffeinelab",
   "platform": "tilda",
   "items": 383,
-  "seconds": 193.0,
+  "seconds": 133.8,
   "ok": true,
   "error": null,
-  "at": "2026-12-06T07:40:23+00:00"
+  "at": "2026-12-07T08:20:05+00:00"
  },
  "items": [
   {
@@ -7639,7 +7639,7 @@
    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra",
    "name": "Колумбия Л4 Эль Вергель для фильтра",
    "description": "География: Америка\nУрожай: 2025/26\nОценка SCA: 87+\nОбработка: анаэробная\nКлассификация: specialty\nОбжарка: для фильтра\nПриготовление: пуровер\nПриготовление: аэропресс\nПриготовление: турка\nПриготовление: капельная\nПриготовление: френч-пресс",
-   "image": "https://static.tildacdn.com/stor3737-3934-4030-b633-343034636133/9e8473e1b05b6b14150ec1ce5d3f8cf9.jpg",
+   "image": "https://static.tildacdn.com/stor6535-3932-4362-b065-646466626265/75323c7054e890e8e689f9483f7f358d.jpg",
    "category": "",
    "specs": {
     "Урожай": "2025/26",
