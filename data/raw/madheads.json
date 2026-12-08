@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 236,
-  "seconds": 233.1,
+  "items": 235,
+  "seconds": 247.1,
   "ok": true,
   "error": null,
-  "at": "2026-12-07T08:26:12+00:00"
+  "at": "2026-12-08T11:08:54+00:00"
  },
  "items": [
   {
@@ -39,23 +39,6 @@
     {
      "weight_g": null,
      "price": 644.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/NO4Vxj2X1M8-d33b4ef5",
-   "name": "Huila Timana",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/437076/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Huila Timana / Huila Timana",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 426.0,
      "available": true
     }
    ]
@@ -311,6 +294,23 @@
     {
      "weight_g": null,
      "price": 414.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/wW6JuN863cM-bedcfbae",
+   "name": "Banko Chelchele",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/350192/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Banko Chelchele / Banko Chelchele",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 566.0,
      "available": true
     }
    ]
@@ -1438,23 +1438,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/wW6JuN863cM-bedcfbae",
-   "name": "Banko Chelchele",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/350192/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Banko Chelchele / Banko Chelchele",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 566.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/d7MBqv8QaRa-decb9081",
    "name": "Ndogo Kirinyaga",
    "description": "Перейдіть до каталога щоб обрати товар",
@@ -1676,7 +1659,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/iNezqzAaOYo-7af2a671",
+   "url": "https://madheadscoffee.com/p/Y9ViaHL4bhG-f82a139d",
    "name": "Kiambu AB *GUR COLLAB",
    "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/115510/0/large.png",

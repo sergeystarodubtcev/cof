@@ -2,57 +2,13 @@
  "status": {
   "id": "choose",
   "platform": "tilda",
-  "items": 34,
-  "seconds": 43.3,
+  "items": 32,
+  "seconds": 56.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-07T08:20:27+00:00"
+  "at": "2026-12-08T11:00:54+00:00"
  },
  "items": [
-  {
-   "url": "https://www.choosecoffee.ru/tproduct/1-956026369733-kruzhka-krasnaya",
-   "name": "Кружка / красная",
-   "description": "объем 350мл\nизготовлена из высококачественной стали с эмалевым покрытием\nможно использовать для горячих и холодных напитков\nне подходит для мытья в посудомоечной машине \nРаздел: аксессуары\nСкрывать характеристики: 1\nСкрывать помол и фасовку: 1",
-   "image": "https://static.tildacdn.com/stor3564-3566-4662-b534-326637663834/c2e4991e89a31eee56946059c04104bc.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 650.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 650.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://www.choosecoffee.ru/tproduct/1-743140692793-kruzhka-zheltaya",
-   "name": "Кружка / желтая",
-   "description": "объем 350мл\nизготовлена из высококачественной стали с эмалевым покрытием\nможно использовать для горячих и холодных напитков\nне подходит для мытья в посудомоечной машине \nРаздел: аксессуары\nСкрывать характеристики: 1\nСкрывать помол и фасовку: 1",
-   "image": "https://static.tildacdn.com/stor3262-6337-4466-b762-666430636333/5fb1f58f7efe1ee143d14ab181319408.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 650.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 650.0,
-     "available": true
-    }
-   ]
-  },
   {
    "url": "https://www.choosecoffee.ru/tproduct/1-647468552613-stikeri",
    "name": "Стикеры",
