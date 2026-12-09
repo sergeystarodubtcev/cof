@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 93,
-  "seconds": 2062.5,
+  "seconds": 1792.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-08T11:33:46+00:00"
+  "at": "2026-12-09T11:59:10+00:00"
  },
  "items": [
   {
@@ -801,6 +801,81 @@
     {
      "weight_g": null,
      "price": 60.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/brazil-decaf/",
+   "name": "Кофе без кофеина Бразилия (декаф)",
+   "description": "Нежная кислинка. Во вкусе присутствуют нотки шоколада и легкая сладость.",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/620/n7v69efu92slf1p77jx2focq2v0ve25y.webp",
+   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе без кофеина Бразилия (декаф)",
+   "specs": {
+    "Высота произрастания": "1000 м",
+    "Степень обжарки": "Средняя"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 723.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 723.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 723.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 1360.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2590.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 723.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 1360.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2590.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 723.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 1360.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2590.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 748.0,
      "available": true
     }
    ]
@@ -1708,81 +1783,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/brazil-decaf/",
-   "name": "Кофе без кофеина Бразилия (декаф)",
-   "description": "Нежная кислинка. Во вкусе присутствуют нотки шоколада и легкая сладость.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/620/n7v69efu92slf1p77jx2focq2v0ve25y.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе без кофеина Бразилия (декаф)",
-   "specs": {
-    "Высота произрастания": "1000 м",
-    "Степень обжарки": "Средняя"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 723.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 723.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 723.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 1360.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2590.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 723.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 1360.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2590.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 723.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 1360.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2590.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 748.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/indoneziya-frinsa/",
    "name": "Кофе Индонезия Фринса (фильтр)",
    "description": "Сочные, яркие, многогранные ноты тропических фруктов и свежего ароматного апельсина изящно переплетаются с благородным, насыщенным глубоким оттенком тёмного шоколада.",
@@ -1844,31 +1844,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/keniya/",
-   "name": "Кения Маунт АБ (фильтр)",
-   "description": "Натуральный кофе Кении - закажите в Санкт-Петербурге. Бесплатная доставка по СПб и МСК до дома от 2800. Помол под любой способ: турка, френч-пресс, эспрессо. Зерно здравого смысла — не сомNEVAйтесь. Постоянным клиентам накопительные скидки с каждого заказа.",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
-   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе  Кении",
-   "specs": {
-    "Способ обработки": "Гилинг басах",
-    "Степень обжарки": "Темная"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 585.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 600.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/meksika/",
    "name": "Мексика Чьяпас 250 гр",
    "description": "Натуральный кофе Мексики - закажите в Санкт-Петербурге. Бесплатная доставка по СПб и МСК до дома от 2800. Помол под любой способ: турка, френч-пресс, эспрессо. Зерно здравого смысла — не сомNEVAйтесь. Постоянным клиентам накопительные скидки с каждого заказа.",
@@ -1909,6 +1884,31 @@
     {
      "weight_g": null,
      "price": 600.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/naturalnaya-anaerobnaya-obrabotka/",
+   "name": "Колумбия Вуш Вуш",
+   "description": "Кофе натуральной анаэробной обработки - яркий аромат и сложный вкус с фруктовыми и сладкими оттенками. Подходит для фильтра и эспрессо: в зернах и молотый, свежая обжарка, заказ онлайн и доставка.",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
+   "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе натуральной анаэробной обработки",
+   "specs": {
+    "Способ обработки": "Гилинг басах",
+    "Степень обжарки": "Темная"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1262.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 120.0,
      "available": true
     }
    ]
@@ -2257,23 +2257,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-ombligon/",
-   "name": "Колумбия Омблигон",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5b4/2000_2000_140cd750bba9870f18aada2478b24840a/g7wlx22ulvs4q25kppxiqt0zftol9ldt.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1000.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/ethiopia-guji-gr-4/",
    "name": "Гуджи Гр. 4 250гр",
    "description": "",
@@ -2345,7 +2328,7 @@
    "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
    "name": "Амазонас 250 гр",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6ee/2000_2000_140cd750bba9870f18aada2478b24840a/zl5zmy0jk5dotyshebgq0elq7x73rw2q.webp",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/710/2000_2000_140cd750bba9870f18aada2478b24840a/h73j27qt04w7id98orerml5hekpusgdi.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2389,6 +2372,40 @@
      "weight_g": 250,
      "price": 648.0,
      "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/laos-gr-1/",
+   "name": "Лаос 250 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/189/w8m1sxh47yl5vtolx1zfvek3wvw73js2.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 625.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-ombligon/",
+   "name": "Колумбия Омблигон",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5b4/2000_2000_140cd750bba9870f18aada2478b24840a/g7wlx22ulvs4q25kppxiqt0zftol9ldt.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1000.0,
+     "available": false
     }
    ]
   },
@@ -2508,23 +2525,6 @@
      "weight_g": 250,
      "price": 718.0,
      "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/laos-gr-1/",
-   "name": "Лаос 250 гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/189/w8m1sxh47yl5vtolx1zfvek3wvw73js2.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 625.0,
-     "available": true
     }
    ]
   },
@@ -2852,6 +2852,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/vietnam-tay-nguen/",
+   "name": "Тай Нгуен 200 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/7a2/2000_2000_140cd750bba9870f18aada2478b24840a/297xdzq7fboqsx1kuok7e91uv7opbcp8.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 568.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/aroma/",
    "name": "Aroma 250 гр.",
    "description": "",
@@ -2882,23 +2899,6 @@
      "weight_g": 250,
      "price": 650.0,
      "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/vietnam-tay-nguen/",
-   "name": "Тай Нгуен 200 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/7a2/2000_2000_140cd750bba9870f18aada2478b24840a/297xdzq7fboqsx1kuok7e91uv7opbcp8.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 568.0,
-     "available": true
     }
    ]
   },

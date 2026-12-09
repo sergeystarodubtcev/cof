@@ -24349,5 +24349,201 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-09T11:59:10+00:00",
+  "added": [
+   {
+    "id": "943d47bcbb1d",
+    "roaster": "yankeesierra",
+    "name": "Кофе в стальной банке Kenya Gichathaini",
+    "url": "https://yankeesierra.ru/catalog/coffee-tin/kenya-gichathaini",
+    "back": false
+   },
+   {
+    "id": "bd490403094b",
+    "roaster": "yankeesierra",
+    "name": "Кофе в стальной банке Brazil Santuario Sul",
+    "url": "https://yankeesierra.ru/catalog/coffee-tin/brazil-santuario-sul",
+    "back": false
+   },
+   {
+    "id": "58f0f6064122",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Кения Маунт, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-keniya-maunt-filtr-250-gr/",
+    "back": false
+   },
+   {
+    "id": "f237e800f929",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Колумбия Толима Эксельсо Декаф, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-kolumbiya-risaralda-pachamama-dekaf-espresso-250-gr/",
+    "back": false
+   },
+   {
+    "id": "8dd444bb7b7e",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Индонезия Суматра Порто, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-indoneziya-sumatra-porto-filtr-200-gr/",
+    "back": false
+   },
+   {
+    "id": "5510f17de1bd",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Эфиопия Лиму, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-efiopiya-limu-espresso-250-gr/",
+    "back": true
+   },
+   {
+    "id": "3fd86b0e9561",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Сальвадор Аучапан SHG, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-salvador-auchapan-espresso-250-gr/",
+    "back": true
+   },
+   {
+    "id": "ea08418eb891",
+    "roaster": "neva",
+    "name": "Колумбия Вуш Вуш",
+    "url": "https://nevacoffee.ru/catalog/coffee/naturalnaya-anaerobnaya-obrabotka/",
+    "back": true
+   },
+   {
+    "id": "721dcb8a8070",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/dlya-espresso/kolumbiya-hayro-viegas",
+    "back": false
+   },
+   {
+    "id": "58059a628c72",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/batch-bryu/kolumbiya-hayro-viegas-batch-bryu",
+    "back": false
+   },
+   {
+    "id": "c868b4317a1c",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/keniya-kiumugumo",
+    "back": false
+   },
+   {
+    "id": "5848babe3897",
+    "roaster": "botanica",
+    "name": "Колумбия Питалио",
+    "url": "https://botanicacoffee.ru/colombia-pitalio",
+    "back": false
+   },
+   {
+    "id": "d6d1a1300530",
+    "roaster": "botanica",
+    "name": "Кения Гичерори",
+    "url": "https://botanicacoffee.ru/kenya-gicherori",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "ebe5b8c57a72",
+    "roaster": "bolshe",
+    "name": "Азия Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-373557395262-aziya-miks",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "0c9acc15127a",
+    "roaster": "bolshe",
+    "name": "Америка Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-440270454312-amerika-miks",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ec86047b7b38",
+    "roaster": "bolshe",
+    "name": "Атлантик Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-821201303972-atlantik-miks",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b6ac7b64ad86",
+    "roaster": "bolshe",
+    "name": "Африка Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-740610362202-afrika-miks",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "28c4bb6d0da5",
+    "roaster": "botanica",
+    "name": "Уганда Мвези",
+    "url": "https://botanicacoffee.ru/uganda-mwezi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "70822f8e3e70",
+    "roaster": "fauno",
+    "name": "Yemen Udaini",
+    "url": "https://fauno.coffee/catalog/yemen-udaini",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "8811336e8b4d",
+    "roaster": "madheads",
+    "name": "Kiambu AB *GUR COLLAB",
+    "url": "https://madheadscoffee.com/p/Y9ViaHL4bhG-f82a139d",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "4030846e968b",
+    "roaster": "neva",
+    "name": "Кения Маунт АБ (фильтр)",
+    "url": "https://nevacoffee.ru/catalog/coffee/keniya/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2e2f2c74d946",
+    "roaster": "neva",
+    "name": "Колумбия Омблигон",
+    "url": "https://nevacoffee.ru/catalog/coffee/colombia-ombligon/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "f89ba4d32758",
+    "roaster": "specialtyru",
+    "name": "Коджо Руанда Ньямашеке Муремуре, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kodzho-ruanda-nyamasheke-muremure-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "a9204e66ee2e",
+    "roaster": "specialtyru",
+    "name": "Сварщица Екатерина Эфиопия Татату 120 часов, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-svarshchitsa-ekaterina-efiopiya-tatatu-120-chasov-filtr-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b9344c92d470",
+    "roaster": "specialtyru",
+    "name": "Юнат Уганда Рувензори, эспрессо 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-uganda-ruvenzori-espresso-250-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "1dac98ceb13d",
+    "roaster": "tasty",
+    "name": "Пиво Coffee Stout 0%",
+    "url": "https://shop.tastycoffee.ru/coffee/coffee-beer",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ef1fcb701eb6",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/keniya-rungeto",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

@@ -3,10 +3,10 @@
   "id": "sok",
   "platform": "bitrix+generic",
   "items": 46,
-  "seconds": 2305.7,
+  "seconds": 1858.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-08T11:35:39+00:00"
+  "at": "2026-12-09T11:58:25+00:00"
  },
  "items": [
   {
@@ -111,12 +111,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 894.24,
+     "price": 972.0,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 2139.0,
+     "price": 2325.0,
      "available": true
     }
    ]
@@ -346,12 +346,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 759.92,
+     "price": 826.0,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 1798.6,
+     "price": 1955.0,
      "available": true
     }
    ]
@@ -483,12 +483,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 860.0,
+     "price": 713.8,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 2045.0,
+     "price": 1697.35,
      "available": true
     }
    ]
@@ -620,12 +620,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 831.68,
+     "price": 904.0,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 1978.0,
+     "price": 2150.0,
      "available": true
     }
    ]
@@ -731,12 +731,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 859.28,
+     "price": 934.0,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 2051.6,
+     "price": 2230.0,
      "available": true
     }
    ]

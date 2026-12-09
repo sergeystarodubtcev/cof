@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 460,
-  "seconds": 1202.0,
+  "items": 461,
+  "seconds": 1057.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-08T11:17:15+00:00"
+  "at": "2026-12-09T11:45:04+00:00"
  },
  "items": [
   {
@@ -2759,12 +2759,12 @@
    "category": "",
    "specs": {},
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": null,
      "price": 859.0,
-     "available": true
+     "available": false
     }
    ]
   },
@@ -12666,6 +12666,35 @@
     {
      "weight_g": 1000,
      "price": 4039.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-don-eli-funky-2025",
+   "name": "Коста-Рика Дон Эли Фанки",
+   "description": "Кофе Коста-Рика Дон Эли Фанки в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Коста-Рика Дон Эли Фанки",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/costa-rica-don-eli-funky-2025-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Ла Пастора",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "1900 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1159.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3939.0,
      "available": false
     }
    ]

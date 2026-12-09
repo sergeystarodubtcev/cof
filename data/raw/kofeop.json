@@ -3,10 +3,10 @@
   "id": "kofeop",
   "platform": "bitrix+generic",
   "items": 38,
-  "seconds": 964.5,
+  "seconds": 806.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-08T11:19:42+00:00"
+  "at": "2026-12-09T11:45:31+00:00"
  },
  "items": [
   {
@@ -22,40 +22,6 @@
     {
      "weight_g": null,
      "price": 850.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/dekaf_Columbian/",
-   "name": "Декаф",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/eab/ujmpky6cclq31pef9vwhl8uqmh6bd95n.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3620.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/nikaragua/",
-   "name": "Никарагуа",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/53c/qiskkzbyed7a2jlppeo6zyhb5bmorh8h.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2680.0,
      "available": true
     }
    ]
@@ -78,6 +44,23 @@
    ]
   },
   {
+   "url": "https://kofeop.ru/catalog/coffee/dekaf_Columbian/",
+   "name": "Декаф",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/eab/ujmpky6cclq31pef9vwhl8uqmh6bd95n.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3620.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://kofeop.ru/catalog/coffee/pirakha/",
    "name": "Пираха",
    "description": "",
@@ -95,10 +78,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/bogota/",
-   "name": "Богота",
+   "url": "https://kofeop.ru/catalog/coffee/nikaragua/",
+   "name": "Никарагуа",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/1bd/cic3zw2o18tpmz495u8m1ah26clokx9j.png",
+   "image": "https://kofeop.ru/upload/iblock/53c/qiskkzbyed7a2jlppeo6zyhb5bmorh8h.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -106,7 +89,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2570.0,
+     "price": 2680.0,
      "available": true
     }
    ]
@@ -129,23 +112,6 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/chebusta/",
-   "name": "Чебуста",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/c6d/3wf23vd9atdpnsdc9wv876j85zq50qzt.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2380.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://kofeop.ru/catalog/coffee/lilu/",
    "name": "Лилу",
    "description": "",
@@ -163,10 +129,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/kataleya/",
-   "name": "Каталея",
+   "url": "https://kofeop.ru/catalog/coffee/bogota/",
+   "name": "Богота",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/21d/033dgj5akmrbvpql5pqug565dczwzxx7.png",
+   "image": "https://kofeop.ru/upload/iblock/1bd/cic3zw2o18tpmz495u8m1ah26clokx9j.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -174,7 +140,24 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2700.0,
+     "price": 2570.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/veludo/",
+   "name": "Велудо",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/cc4/y3xae42oaumnhan5ozbfzkieqvrv7pcp.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2620.0,
      "available": true
     }
    ]
@@ -197,10 +180,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/veludo/",
-   "name": "Велудо",
+   "url": "https://kofeop.ru/catalog/coffee/chebusta/",
+   "name": "Чебуста",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/cc4/y3xae42oaumnhan5ozbfzkieqvrv7pcp.png",
+   "image": "https://kofeop.ru/upload/iblock/c6d/3wf23vd9atdpnsdc9wv876j85zq50qzt.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -208,7 +191,41 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2620.0,
+     "price": 2380.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/kataleya/",
+   "name": "Каталея",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/21d/033dgj5akmrbvpql5pqug565dczwzxx7.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2700.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/salaverriya/",
+   "name": "Салаверрия",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/69c/eae07ihnnn5lpac6px5s5ogxpausb9re.jpg",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 901.0,
      "available": true
     }
    ]
@@ -248,23 +265,6 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/el-deskanso/",
-   "name": "Эль Дескансо",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/912/685kcgf0unaghjjbreg2bxzrui6gtx0r.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1160.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://kofeop.ru/catalog/coffee/matunda/",
    "name": "Матунда",
    "description": "",
@@ -282,10 +282,10 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/salaverriya/",
-   "name": "Салаверрия",
+   "url": "https://kofeop.ru/catalog/coffee/el-deskanso/",
+   "name": "Эль Дескансо",
    "description": "",
-   "image": "https://kofeop.ru/upload/iblock/69c/eae07ihnnn5lpac6px5s5ogxpausb9re.jpg",
+   "image": "https://kofeop.ru/upload/iblock/912/685kcgf0unaghjjbreg2bxzrui6gtx0r.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -293,7 +293,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 901.0,
+     "price": 1160.0,
      "available": true
     }
    ]

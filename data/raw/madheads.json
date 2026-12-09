@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 235,
-  "seconds": 247.1,
+  "items": 237,
+  "seconds": 298.1,
   "ok": true,
   "error": null,
-  "at": "2026-12-08T11:08:54+00:00"
+  "at": "2026-12-09T11:38:30+00:00"
  },
  "items": [
   {
@@ -639,6 +639,57 @@
    ]
   },
   {
+   "url": "https://madheadscoffee.com/p/53bw6k3hH7y-318d98e2",
+   "name": "Худі чорний «Who Satan vol.3»",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/494431/0/large.3» shu x mh claude 2",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Худі чорний «Who Satan vol.3» / Худі чорний «Who Satan vol.3»",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3900.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/F0wBp8lclDC-792ba0a3",
+   "name": "Худі чорний «Worldwide»",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/494430/0/large.худі чорний «worldwide» shu x mh  claude 2",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Худі чорний «Worldwide» / Худі чорний «Worldwide»",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3900.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/f3npr3tTqXu-73bd9660",
+   "name": "Худі чорний «Take it easy»",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/494429/0/large.худі чорний «take it easy» shu x mh  claude 2",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Худі чорний «Take it easy» / Худі чорний «Take it easy»",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3900.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://madheadscoffee.com/p/2KOPAIYFoW0-7ace58bf",
    "name": "Худі жіночий чорний «Eagle»",
    "description": "Перейдіть до каталога щоб обрати товар",
@@ -882,57 +933,6 @@
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/362740/0/large.лонгслів жіночий сірий з ефектом виварювання «two rules» 5",
    "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий сірий з ефектом виварювання «Two Rules» / Лонгслів жіночий сірий з ефектом виварювання «Two Rules»",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2850.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/89eEQkmPHaw-2e41b744",
-   "name": "Лонгслів жіночий білий «Two Rules»",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/362739/0/large.лонгслів жіночий білий «two rules» 3",
-   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий білий «Two Rules» / Лонгслів жіночий білий «Two Rules»",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2350.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/0QaKlENjXAs-42157946",
-   "name": "Лонгслів жіночий сірий з ефектом виварювання «Worldwide»",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/362738/0/large.лонгслів жіночий сірий з ефектом виварювання «worldwide» 1",
-   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий сірий з ефектом виварювання «Worldwide» / Лонгслів жіночий сірий з ефектом виварювання «Worldwide»",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2850.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/bBgBcw4JLIs-5f4cc675",
-   "name": "Лонгслів жіночий рожевий з ефектом виварювання «Worldwide»",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/362737/0/large.лонгслів жіночий рожевий з ефектом виварювання «worldwide» 1",
-   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий рожевий з ефектом виварювання «Worldwide» / Лонгслів жіночий рожевий з ефектом виварювання «Worldwide»",
    "specs": {},
    "gallery": [],
    "available": true,
@@ -1659,23 +1659,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/Y9ViaHL4bhG-f82a139d",
-   "name": "Kiambu AB *GUR COLLAB",
-   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/115510/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Kiambu AB *GUR COLLAB / Kiambu AB *GUR COLLAB",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 436.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/Qn1Zn5arpYk-59918faf",
    "name": "El Mirador Catiope Cold Fermented *GUR COLLAB",
    "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
@@ -1739,6 +1722,57 @@
     {
      "weight_g": null,
      "price": 200.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/89eEQkmPHaw-2e41b744",
+   "name": "Лонгслів жіночий білий «Two Rules»",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/362739/0/large.лонгслів жіночий білий «two rules» 3",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий білий «Two Rules» / Лонгслів жіночий білий «Two Rules»",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2350.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/0QaKlENjXAs-42157946",
+   "name": "Лонгслів жіночий сірий з ефектом виварювання «Worldwide»",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/362738/0/large.лонгслів жіночий сірий з ефектом виварювання «worldwide» 1",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий сірий з ефектом виварювання «Worldwide» / Лонгслів жіночий сірий з ефектом виварювання «Worldwide»",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2850.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/bBgBcw4JLIs-5f4cc675",
+   "name": "Лонгслів жіночий рожевий з ефектом виварювання «Worldwide»",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/362737/0/large.лонгслів жіночий рожевий з ефектом виварювання «worldwide» 1",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Лонгслів жіночий рожевий з ефектом виварювання «Worldwide» / Лонгслів жіночий рожевий з ефектом виварювання «Worldwide»",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2850.0,
      "available": true
     }
    ]

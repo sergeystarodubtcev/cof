@@ -2,13 +2,34 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 127,
-  "seconds": 1550.5,
+  "items": 128,
+  "seconds": 1267.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-08T11:24:32+00:00"
+  "at": "2026-12-09T11:49:55+00:00"
  },
  "items": [
+  {
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_vtoraya_panama/",
+   "name": "Ассорти «Цыганское приданое: часть вторая» Панама",
+   "description": "Ассорти «Цыганское приданое: часть вторая»",
+   "image": "https://theweldercatherine.ru/upload/iblock/f65/h9yd9yszh9bup6q7nk5oyeojc11tx3xo/Assorti-_TSyganskoe-pridanoe_-chast-vtoraya_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
+   "specs": {
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Видео",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 90,
+     "price": 3445.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_pervaya_panama/",
    "name": "Ассорти «Цыганское приданое: часть первая» Панама",
