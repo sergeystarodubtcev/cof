@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 461,
-  "seconds": 1057.7,
+  "seconds": 1375.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-09T11:45:04+00:00"
+  "at": "2026-12-10T14:52:54+00:00"
  },
  "items": [
   {
@@ -1245,7 +1245,7 @@
    "url": "https://shop.tastycoffee.ru/coffee/espresso-indonesia-sumatra-caro-carbonic",
    "name": "Индонезия Суматра Каро Карбоник",
    "description": "Индонезия Суматра Каро Карбоник, натуральный фанки — купить свежеобжаренный кофе для эспрессо в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-indonesia-sumatra-caro-carbonic-250.png",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-indonesia-sumatra-caro-carbonic-1.png",
    "category": "",
    "specs": {
     "Степень обжарки": "эспрессо",
@@ -2218,20 +2218,25 @@
   {
    "url": "https://shop.tastycoffee.ru/coffee/batch-brew-low-caf",
    "name": "Батч-Брю Лоукаф",
-   "description": "Батч-Брю Лоукаф по выгодной цене с бесплатной и быстрой доставкой по всей России",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/6PM/6PM-lowcaf.png",
+   "description": "Смесь для фильтра Батч-Брю Лоукаф по выгодной цене с бесплатной и быстрой доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/batch-brew-lowcaf-250.png",
    "category": "",
    "specs": {
-    "Степень обжарки": "омни",
-    "Способ обработки": "50% кофеина, этилацетат + фанки"
+    "Степень обжарки": "фильтр",
+    "Способ обработки": "смесь"
    },
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": 250,
-     "price": 1099.0,
-     "available": true
+     "price": 799.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 2719.0,
+     "available": false
     }
    ]
   },
@@ -2364,6 +2369,27 @@
     {
      "weight_g": null,
      "price": 1749.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-berry",
+   "name": "Бэрри",
+   "description": "Купить растворимый спешелти кофе Бэрри Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/instant/inst-berry-new-2.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Бразилия, Эфиопия",
+    "Способ обработки": "cмесь"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 889.0,
      "available": true
     }
    ]
@@ -12067,6 +12093,29 @@
    ]
   },
   {
+   "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-kenya-maunt",
+   "name": "Кения Маунт",
+   "description": "Купить растворимый спешелти кофе Кения Маунт Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/instant/inst-maunt-new-2.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Центральное высокогорье",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1400–1800 м",
+    "Разновидность": "SL28, SL34"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 899.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://shop.tastycoffee.ru/coffee/filter-guatemala-el-chorro",
    "name": "Гватемала Эль Чорро",
    "description": "Кофе Гватемала Эль Чорро в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. Акция! При покупке 6 пачек кофе 250 г - подарок!",
@@ -12637,64 +12686,6 @@
     {
      "weight_g": 100,
      "price": 1899.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-el-salitre",
-   "name": "Коста-Рика Эль Салитре",
-   "description": "Купить зерновой кофе из Коста-Рики с быстрой и бесплатной доставкой в упаковках по 250 г/1000 г. При покупке 6 пачек кофе 250 г — подарок! Оплата при получении.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/costa-rica-el-salitre-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Брунка",
-    "Способ обработки": "натуральный фанки",
-    "Высота произрастания": "1500 м",
-    "Урожай": "2025",
-    "Разновидность": "катуаи"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1189.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 4039.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-don-eli-funky-2025",
-   "name": "Коста-Рика Дон Эли Фанки",
-   "description": "Кофе Коста-Рика Дон Эли Фанки в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Коста-Рика Дон Эли Фанки",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/costa-rica-don-eli-funky-2025-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Ла Пастора",
-    "Способ обработки": "натуральный фанки",
-    "Высота произрастания": "1900 м",
-    "Урожай": "2025",
-    "Разновидность": "катуаи"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1159.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3939.0,
      "available": false
     }
    ]

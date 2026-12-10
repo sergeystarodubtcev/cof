@@ -2,34 +2,13 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 128,
-  "seconds": 1267.4,
+  "items": 124,
+  "seconds": 1454.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-09T11:49:55+00:00"
+  "at": "2026-12-10T14:55:51+00:00"
  },
  "items": [
-  {
-   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_vtoraya_panama/",
-   "name": "Ассорти «Цыганское приданое: часть вторая» Панама",
-   "description": "Ассорти «Цыганское приданое: часть вторая»",
-   "image": "https://theweldercatherine.ru/upload/iblock/f65/h9yd9yszh9bup6q7nk5oyeojc11tx3xo/Assorti-_TSyganskoe-pridanoe_-chast-vtoraya_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
-   "specs": {
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Видео",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 90,
-     "price": 3445.0,
-     "available": true
-    }
-   ]
-  },
   {
    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_pervaya_panama/",
    "name": "Ассорти «Цыганское приданое: часть первая» Панама",
@@ -246,23 +225,8 @@
    "available": true,
    "variants": [
     {
-     "weight_g": 250,
+     "weight_g": null,
      "price": 1297.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3890.0,
-     "available": true
-    },
-    {
-     "weight_g": 250,
-     "price": 1254.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3763.0,
      "available": true
     }
    ]
@@ -590,6 +554,16 @@
    "gallery": [],
    "available": true,
    "variants": [
+    {
+     "weight_g": 250,
+     "price": 1251.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1251.0,
+     "available": true
+    },
     {
      "weight_g": 1000,
      "price": 3754.0,
@@ -1459,31 +1433,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_vecinos_leonel_guterres/",
-   "name": "Колумбия Vecinos: Леонель Гутьеррес",
-   "description": "Кофе Колумбия Vecinos: Леонель Гутьеррес",
-   "image": "https://theweldercatherine.ru/upload/iblock/c42/cg8s1mk6yl5i3n4enwg0je2ts9sp7zl2/250g-_1_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Уила",
-    "Сбор урожая": "Октябрь 2025",
-    "Способ обработки": "анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Lote Leonel",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1613.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_barichu_gotomboya_aa/",
    "name": "Кения Баричу Готомбоя АА",
    "description": "Кофе Кения Баричу Готомбоя АА",
@@ -1949,6 +1898,28 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_efiopiya_vorka/",
+   "name": "Галараствор Эфиопия Ворка",
+   "description": "Кофе растворимый порошкообразный \"Галараствор Эфиопия Ворка\", 5x3,2 г",
+   "image": "https://theweldercatherine.ru/upload/iblock/904/blac8qv5eiei0p4h4l8t0w4k2jxq71ll/Mokap-korobka-gala11.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
+   "specs": {
+    "Разновидность": "местные разновидности типики",
+    "Регион": "Иргачифф",
+    "Сбор урожая": "Январь 2025",
+    "Способ обработки": "мытый"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_kompanya_libertad_akhi/",
    "name": "Галараствор Колумбия Компанья Либертад Ахи",
    "description": "Кофе растворимый порошкообразный \"Галараствор Колумбия Компанья Либертад Ахи\", 5x3,2 г",
@@ -2125,28 +2096,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kosta_rika_bambu/",
-   "name": "Галараствор Коста-Рика Бамбу",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Коста-Рика Бамбу\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/7ea/od417dncmk1f6w591oiqvsba9cmwv94b/kosta_rika_atAF-_P.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катуаи",
-    "Регион": "Брунка, Чиррипо",
-    "Сбор урожая": "Февраль 2025",
-    "Способ обработки": "натуральный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 720.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_braziliya_sabina/",
    "name": "Галараствор Бразилия Сабина",
    "description": "Кофе растворимый порошкообразный \"Галараствор Бразилия Сабина\", 5x3,2 г",
@@ -2287,50 +2236,6 @@
     {
      "weight_g": null,
      "price": 684.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_chirinos/",
-   "name": "Галараствор Перу Чиринос",
-   "description": "Кофе растворимый порошкообразный \"Перу Чиринос\", 16 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/266/e642cb3xsjva2916aqnywks72m7lbuhn/Mokap-korobka-gala1-_-kopiya-_6_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Кахамарка",
-    "Сбор урожая": "Август 2025",
-    "Способ обработки": "натуральный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 684.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_kompanya_libertad_rozovyy_burbon/",
-   "name": "Галараствор Колумбия Компанья Либертад розовый бурбон",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Колумбия Компанья Либертад розовый бурбон\", 16 гр",
-   "image": "https://theweldercatherine.ru/upload/iblock/668/oixo5dmuf16ppmahejgok1zlv4vizc9a/Screenshot-2026_08_11-at-12.05.27-AM.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "розовый бурбон",
-    "Регион": "Уила",
-    "Сбор урожая": "Октябрь 2025",
-    "Способ обработки": "натуральный, анаэробный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 774.0,
      "available": true
     }
    ]
@@ -2860,12 +2765,12 @@
     "Способ обработки": "Натуральный, лакто ферментация"
    },
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": null,
      "price": 775.0,
-     "available": true
+     "available": false
     }
    ]
   },
@@ -2890,6 +2795,11 @@
      "weight_g": 250,
      "price": 1545.0,
      "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 4635.0,
+     "available": false
     }
    ]
   },
@@ -2906,12 +2816,12 @@
     "Способ обработки": "мытый, анаэробный"
    },
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": null,
      "price": 635.0,
-     "available": true
+     "available": false
     }
    ]
   },
@@ -2928,12 +2838,12 @@
     "Способ обработки": "натуральный, анаэробный"
    },
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": null,
      "price": 755.0,
-     "available": true
+     "available": false
     }
    ]
   },
@@ -3367,23 +3277,8 @@
    "available": true,
    "variants": [
     {
-     "weight_g": 250,
-     "price": 1297.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3890.0,
-     "available": true
-    },
-    {
-     "weight_g": 250,
+     "weight_g": null,
      "price": 1254.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3763.0,
      "available": true
     }
    ]
@@ -3519,11 +3414,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": null,
-     "price": 3595.0,
-     "available": true
-    },
     {
      "weight_g": null,
      "price": 3595.0,

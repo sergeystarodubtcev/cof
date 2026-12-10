@@ -2,11 +2,11 @@
  "status": {
   "id": "kofeop",
   "platform": "bitrix+generic",
-  "items": 38,
-  "seconds": 806.2,
+  "items": 40,
+  "seconds": 972.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-09T11:45:31+00:00"
+  "at": "2026-12-10T14:52:35+00:00"
  },
  "items": [
   {
@@ -163,6 +163,23 @@
    ]
   },
   {
+   "url": "https://kofeop.ru/catalog/coffee/furla/",
+   "name": "Фурла",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/05f/3z1an5wykhd90jzryt19qflsod2s8vi9.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 820.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://kofeop.ru/catalog/coffee/saturado/",
    "name": "Сатурадо",
    "description": "",
@@ -299,6 +316,23 @@
    ]
   },
   {
+   "url": "https://kofeop.ru/catalog/redkiy-kofe/las-brisas/",
+   "name": "Лас Брисас",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/945/mg9rablwkfaoes4x073as1rga3629o4p.jpg",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1240.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://kofeop.ru/catalog/coffee/kofe-v-zernakh-dlya-kofemashiny/",
    "name": "Кофе в зернах",
    "description": "",
@@ -310,7 +344,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 623.0,
+     "price": 820.0,
      "available": true
     }
    ]
@@ -327,7 +361,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 581.0,
+     "price": 623.0,
      "available": true
     }
    ]
@@ -361,7 +395,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 890.0,
      "available": true
     }
    ]
@@ -378,7 +412,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 553.0,
+     "price": 850.0,
      "available": true
     }
    ]
@@ -395,7 +429,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 820.0,
      "available": true
     }
    ]
@@ -429,7 +463,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 581.0,
+     "price": 560.0,
      "available": true
     }
    ]
@@ -463,7 +497,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 623.0,
+     "price": 560.0,
      "available": true
     }
    ]
@@ -480,7 +514,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 553.0,
      "available": true
     }
    ]
@@ -497,7 +531,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 581.0,
      "available": true
     }
    ]
@@ -514,7 +548,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 623.0,
      "available": true
     }
    ]
@@ -531,7 +565,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 1160.0,
      "available": true
     }
    ]
@@ -599,7 +633,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 623.0,
+     "price": 581.0,
      "available": true
     }
    ]
@@ -616,7 +650,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 553.0,
+     "price": 560.0,
      "available": true
     }
    ]
@@ -633,7 +667,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1230.0,
+     "price": 820.0,
      "available": true
     }
    ]
@@ -650,7 +684,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2380.0,
+     "price": 850.0,
      "available": true
     }
    ]
