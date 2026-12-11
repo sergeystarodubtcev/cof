@@ -2,13 +2,33 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 124,
-  "seconds": 1454.3,
+  "items": 114,
+  "seconds": 1429.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-10T14:55:51+00:00"
+  "at": "2026-12-11T15:35:51+00:00"
  },
  "items": [
+  {
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_vtoraya_panama/",
+   "name": "Ассорти «Цыганское приданое: часть вторая» Панама",
+   "description": "Ассорти «Цыганское приданое: часть вторая»",
+   "image": "https://theweldercatherine.ru/upload/iblock/f65/h9yd9yszh9bup6q7nk5oyeojc11tx3xo/Assorti-_TSyganskoe-pridanoe_-chast-vtoraya_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
+   "specs": {
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 90,
+     "price": 3445.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_pervaya_panama/",
    "name": "Ассорти «Цыганское приданое: часть первая» Панама",
@@ -26,6 +46,31 @@
     {
      "weight_g": 90,
      "price": 3435.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/kolumbiya_la_fortuna_geysha/",
+   "name": "Колумбия Ла Фортуна гейша",
+   "description": "Колумбия Ла Фортуна гейша",
+   "image": "https://theweldercatherine.ru/upload/iblock/3fe/oxunx7tixacl3gyxqt5jb2zk07e6zxyz/Kolumbiya-La-Fortuna-geysha-dzhipsi.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
+   "specs": {
+    "Разновидность": "гейша",
+    "Регион": "Уила, Тимана",
+    "Сбор урожая": "Ноябрь 2025",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Ла Фортуна",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 90,
+     "price": 3995.0,
      "available": true
     }
    ]
@@ -554,11 +599,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": 250,
-     "price": 1251.0,
-     "available": true
-    },
     {
      "weight_g": 250,
      "price": 1251.0,
@@ -1224,6 +1264,36 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/yava_zolotaya_1/",
+   "name": "Ява Золотая",
+   "description": "Кофе Ява Золотая",
+   "image": "https://theweldercatherine.ru/upload/iblock/296/gb6grmq83wynw84d92ywtcipku84yrvv/250g-_1_-_13_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "атенг супер, сигарар утанг",
+    "Регион": "Сунда",
+    "Сбор урожая": "Август 2025",
+    "Способ обработки": "Натуральный, 12 дней анаэробной ферментации",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Frinsa Estate",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1895.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5684.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/gonduras_tanairi/",
    "name": "Гондурас Танаири",
    "description": "Кофе Гондурас Танаири",
@@ -1428,35 +1498,6 @@
     {
      "weight_g": 1000,
      "price": 4379.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_barichu_gotomboya_aa/",
-   "name": "Кения Баричу Готомбоя АА",
-   "description": "Кофе Кения Баричу Готомбоя АА",
-   "image": "https://theweldercatherine.ru/upload/iblock/085/8s5mpvksp2aen95hd1hvxotx2n31wux0/250g-_1_-_75_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "Руиру-11, SL-28, Батиан",
-    "Регион": "Кириньяга",
-    "Сбор урожая": "Январь 2026",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1409.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4228.0,
      "available": true
     }
    ]
@@ -1964,28 +2005,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_faykal/",
-   "name": "Галараствор Перу Файкал",
-   "description": "Кофе растворимый порошкообразный \"Перу Файкал\", 16 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/244/4xijxuyi2cj44mypvonnfnl91l018fm1/_-_A_-_1.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катуаи",
-    "Регион": "Кахамарка",
-    "Сбор урожая": "Ноябрь 2024",
-    "Способ обработки": "натуральный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 567.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kosta_rika_san_khuanilo/",
    "name": "Галараствор Коста-Рика Сан Хуанильо",
    "description": "Кофе растворимый порошкообразный \"Коста-Рика Сан Хуанильо\", 16 г",
@@ -2150,246 +2169,6 @@
     {
      "weight_g": null,
      "price": 4025.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_efiopiya_dula_mazoriya/",
-   "name": "Галараствор Эфиопия Дула Мазория",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Эфиопия Дула Мазория\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/704/s2josxryvbs8iw1u1d2d6v994wm4bk2h/1-_13_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "местные разновидности типики",
-    "Регион": "Гедеб",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "натуральный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 675.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_brutalnyy_batch_blend/",
-   "name": "Галараствор Брутальный Батч Бленд",
-   "description": "Галараствор Брутальный Батч Бленд",
-   "image": "https://theweldercatherine.ru/upload/iblock/340/1pe6ewa5d87wnzr4hbr3if8qc9p0auhb/Mokap-korobka-gala1-_-kopiya-_1_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "mix",
-    "Способ обработки": "mix"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 742.5,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_baragvi_kianyaga_aa/",
-   "name": "Галараствор Кения Барагви Кианьяга АА",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Кения Барагви Кианьяга АА\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/c88/06jskixmfz7zv88kr0kzo53lqkzhdp9u/Mokap-korobka-gala1-_-kopiya-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "Sl-28, SL-34, Руиру 11, Батиан",
-    "Регион": "Ньери",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 684.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_kabare_karani_pb/",
-   "name": "Галараствор Кения Кабаре Карани ПБ",
-   "description": "Кофе растворимый порошкообразный \" Галараствор Кения Кабаре Карани ПБ\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/6e8/c51g7nx6551ay1866bgy10t160m4rhyg/Mokap-korobka-gala1-_-kopiya-_7_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "Sl-28, SL-34, Руиру 11, Батиан",
-    "Регион": "Кириньяга",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 684.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_vecinos_freddi_romero/",
-   "name": "Галараствор Колумбия Vecinos: Фредди Ромеро",
-   "description": "Кофе растворимый порошкообразный \"Колумбия Vecinos: Фредди Ромеро\", 16 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/4bc/uwilq29sbdnzqfcu77exmlm73ae4nwyr/Mokap-korobka-gala1-_-kopiya-_9_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Уила, Ла Флорида",
-    "Сбор урожая": "Октябрь 2025",
-    "Способ обработки": "натуральный, анаэробный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 814.5,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_las_mieles/",
-   "name": "Галараствор Перу Лас Миелес",
-   "description": "Кофе растворимый порошкообразный \"Перу Лас Миелес\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/d75/889e7xpba0l1whgluyb9hcm47r7chlq6/Mokap-korobka-gala1-_-kopiya-_11_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "бурбон",
-    "Регион": "Чиринос",
-    "Сбор урожая": "Август 2025",
-    "Способ обработки": "мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 652.5,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_arkhangel/",
-   "name": "Галараствор Боливия Архангел",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Боливия Архангел\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/08d/eilow3f4kjdvh1p0si8fks432q31bz19/Mokap-korobka-gala1-_-kopiya-_1_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Каранави",
-    "Сбор урожая": "Сентябрь 2025",
-    "Способ обработки": "мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 711.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_don_karlos/",
-   "name": "Галараствор Боливия Дон Карлос",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Боливия Дон Карлос\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/08b/meh8vuuyhu4o232grfdknl6vhsfsrelq/Mokap-korobka-gala1-_-kopiya-_14_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Каранави",
-    "Сбор урожая": "Сентябрь 2025",
-    "Способ обработки": "хани"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 729.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_sol_de_manyana_natural/",
-   "name": "Галараствор Боливия Соль Де Маньяна натурал",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Боливия Соль Де Маньяна натурал\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/6b2/mdocbqngii6cydo0mzu4k0e9lzpfvf2p/Mokap-korobka-gala1-_-kopiya-_16_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Каранави",
-    "Сбор урожая": "Сентябрь 2025",
-    "Способ обработки": "натуральный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 787.5,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_tanzaniya_tvalima_av/",
-   "name": "Галараствор Танзания Твалима АВ",
-   "description": "Кофе растворимый порошкообразный \"Танзания Твалима АВ\", 16 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/90c/ubu6m1e568wz0i0h98gepr0qp92ogefz/Mokap-korobka-gala1-_-kopiya-_15_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "бурбон",
-    "Регион": "Сонгве",
-    "Сбор урожая": "Декабрь 2025",
-    "Способ обработки": "мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 666.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kosta_rika_esteban_zamora/",
-   "name": "Галараствор Коста-Рика Эстебан Замора",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Коста-Рика Эстебан Замора\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/098/o11edt1pyojlp2pn9m0vlbflcgdy79ea/Mokap-korobka-gala1-_-kopiya-_17_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "катуаи",
-    "Регион": "Лос Сантос, Паритийя",
-    "Сбор урожая": "Март 2026",
-    "Способ обработки": "инфьюз, анаэробный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 810.0,
      "available": true
     }
    ]

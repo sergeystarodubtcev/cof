@@ -25042,5 +25042,418 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-11T15:47:46+00:00",
+  "added": [
+   {
+    "id": "f8e1efab6e05",
+    "roaster": "tasty",
+    "name": "Колумбия Таби Лас-Флорес",
+    "url": "https://shop.tastycoffee.ru/coffee/colombia-tabi-las-flores",
+    "back": false
+   },
+   {
+    "id": "5802033b9d7c",
+    "roaster": "tasty",
+    "name": "Гватемала Руиру Лос-Андес",
+    "url": "https://shop.tastycoffee.ru/coffee/guatemala-ruiru-los-andes",
+    "back": false
+   },
+   {
+    "id": "f6c68bcb9583",
+    "roaster": "tasty",
+    "name": "Кения Ирати",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-kenya-irati",
+    "back": false
+   },
+   {
+    "id": "3df12a2f1e7c",
+    "roaster": "tasty",
+    "name": "Уганда Рувензори",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-uganda-rwenzori",
+    "back": false
+   },
+   {
+    "id": "f87c2fe00f29",
+    "roaster": "tasty",
+    "name": "Кения Найроби",
+    "url": "https://shop.tastycoffee.ru/coffee/kofe-molotyy?page=4",
+    "back": false
+   },
+   {
+    "id": "e0e80c8af89e",
+    "roaster": "sok",
+    "name": "НЕ ТРОГАЙ-ЭТО НА НОВЫЙ ГОД",
+    "url": "https://sok.coffee/catalog/kofe/kofe_dlya_filtra/ne_trogay_eto_na_novyy_god/",
+    "back": false
+   },
+   {
+    "id": "b08db7b5dc05",
+    "roaster": "fauno",
+    "name": "Ethiopia Limu",
+    "url": "https://fauno.coffee/catalog/ethiopia-limu",
+    "back": false
+   },
+   {
+    "id": "70091d7f0826",
+    "roaster": "fauno",
+    "name": "Ethiopia Ayehu",
+    "url": "https://fauno.coffee/catalog/ethiopia-ayehu",
+    "back": false
+   },
+   {
+    "id": "676a5dbf8409",
+    "roaster": "fauno",
+    "name": "Colombia Nevado",
+    "url": "https://fauno.coffee/catalog/colombia-nevado",
+    "back": false
+   },
+   {
+    "id": "f6ebd63a77e9",
+    "roaster": "fauno",
+    "name": "Uganda Kasese",
+    "url": "https://fauno.coffee/catalog/uganda-kasese",
+    "back": false
+   },
+   {
+    "id": "1f0005f14361",
+    "roaster": "specialtyru",
+    "name": "Ботаника Кения Ньери Нгаи, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-keniya-neri-ngai-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "985e75311c16",
+    "roaster": "specialtyru",
+    "name": "Ботаника Руанда Мутетели, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-ruanda-muteteli-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "49896985a1cb",
+    "roaster": "specialtyru",
+    "name": "Ботаника Уганда Рувензори Мвези, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-uganda-ruvenzori-mvezi-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "0df9a7c8b621",
+    "roaster": "specialtyru",
+    "name": "Ботаника Колумбия Рисаральда Уайт Спайс, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-kolumbiya-risaralda-uayt-spays-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "a79192946c83",
+    "roaster": "specialtyru",
+    "name": "Ботаника Кения Ньери Нгаи, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-keniya-neri-ngai-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "1c33875da7c6",
+    "roaster": "specialtyru",
+    "name": "Ботаника Уганда Ибанда, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-uganda-ibanda-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "989426795635",
+    "roaster": "bolshe",
+    "name": "0% арабика",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-695076694423-0-arabika",
+    "back": false
+   },
+   {
+    "id": "ec86047b7b38",
+    "roaster": "bolshe",
+    "name": "Атлантик Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-821201303972-atlantik-miks",
+    "back": true
+   },
+   {
+    "id": "0c9acc15127a",
+    "roaster": "bolshe",
+    "name": "Америка Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-440270454312-amerika-miks",
+    "back": true
+   },
+   {
+    "id": "ebe5b8c57a72",
+    "roaster": "bolshe",
+    "name": "Азия Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-373557395262-aziya-miks",
+    "back": true
+   },
+   {
+    "id": "242bd9bd6d73",
+    "roaster": "welder",
+    "name": "Колумбия Ла Фортуна гейша",
+    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/kolumbiya_la_fortuna_geysha/",
+    "back": true
+   },
+   {
+    "id": "65fa567d125f",
+    "roaster": "welder",
+    "name": "Ява Золотая",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/yava_zolotaya_1/",
+    "back": false
+   },
+   {
+    "id": "fcfcde9077f3",
+    "roaster": "botanica",
+    "name": "Молочный улун",
+    "url": "https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-851133616931-molochnii-ulun",
+    "back": true
+   },
+   {
+    "id": "7a229188efcd",
+    "roaster": "botanica",
+    "name": "Те Гуань Инь",
+    "url": "https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-380343669361-te-guan-in",
+    "back": true
+   },
+   {
+    "id": "8d3eb6785866",
+    "roaster": "botanica",
+    "name": "Сенча",
+    "url": "https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-965628693541-sencha",
+    "back": true
+   },
+   {
+    "id": "99403a58163b",
+    "roaster": "botanica",
+    "name": "Чёрный с чабрецом",
+    "url": "https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722251001-872986038321-chyornii-s-chabretsom",
+    "back": true
+   },
+   {
+    "id": "0c1e91bce70d",
+    "roaster": "botanica",
+    "name": "Блокнот бариста",
+    "url": "https://botanicacoffee.ru/draft-instant-killenso-popup/tproduct/5722250901-215351527122-bloknot-barista",
+    "back": true
+   },
+   {
+    "id": "615d8e32feb4",
+    "roaster": "madheads",
+    "name": "Kii Kirinyaga AA *GUR COLLAB",
+    "url": "https://madheadscoffee.com/p/HwToMp24M28-97281ad5",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "e24f4f96e653",
+    "roaster": "bolshe",
+    "name": "Кения Ичанги",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-933899376513-keniya-ichangi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5bba62175933",
+    "roaster": "bolshe",
+    "name": "Лаос Болавен",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-282213515892-laos-bolaven",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a6648b560ef0",
+    "roaster": "bolshe",
+    "name": "Особый лот Колумбия Сидра",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-726905513472-osobii-lot-kolumbiya-sidra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "6f59826fc3a1",
+    "roaster": "bolshe",
+    "name": "Подставка под кофе Паллет",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/477792610-515203477022-podstavka-pod-kofe-pallet",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "abfa0cdda63f",
+    "roaster": "bolshe",
+    "name": "Эфиопия Дара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-352802187712-efiopiya-dara",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "91c8de66820b",
+    "roaster": "bolshe",
+    "name": "Эфиопия от Нафкот Амасу и женщин Гедичо",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-838573685973-efiopiya-ot-nafkot-amasu-i-zhenschin-ged",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "1eacf72f19af",
+    "roaster": "botanica",
+    "name": "Блокнот бариста",
+    "url": "https://botanicacoffee.ru/shop/tproduct/625737830-215351527122-bloknot-barista",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e5755a8b0b1d",
+    "roaster": "botanica",
+    "name": "Молочный улун",
+    "url": "https://botanicacoffee.ru/shop/tproduct/625737880-851133616931-molochnii-ulun",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a42bb1139c75",
+    "roaster": "botanica",
+    "name": "Сенча",
+    "url": "https://botanicacoffee.ru/shop/tproduct/625737880-965628693541-sencha",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "417054c398bf",
+    "roaster": "botanica",
+    "name": "Те Гуань Инь",
+    "url": "https://botanicacoffee.ru/shop/tproduct/625737880-380343669361-te-guan-in",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "6b73b225fa5b",
+    "roaster": "botanica",
+    "name": "Чёрный с чабрецом",
+    "url": "https://botanicacoffee.ru/shop/tproduct/625737880-872986038321-chyornii-s-chabretsom",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e694c7d705b0",
+    "roaster": "fauno",
+    "name": "Colombia Lulo Bourbon",
+    "url": "https://fauno.coffee/catalog/colombia-lulo-bourbon",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "4da52bc643e3",
+    "roaster": "stereo",
+    "name": "Бразилия Ипанема C14",
+    "url": "https://stereo.coffee/shop/tproduct/851209388-972953056052-braziliya-ipanema-c14",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7e5f66825df2",
+    "roaster": "stereo",
+    "name": "Бразилия Ипанема А35",
+    "url": "https://stereo.coffee/shop/tproduct/851209388-352424415091-braziliya-ipanema-a35",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a8346fd793ee",
+    "roaster": "triptych",
+    "name": "Уганда Мугиси",
+    "url": "https://triptychcoffee.com/filter/tproduct/180212344083-uganda-mugisi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e7d4d7430d8f",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Архангел",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_arkhangel/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "33ec89484d6d",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Дон Карлос",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_don_karlos/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "aae0c4d7b5f5",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Соль Де Маньяна натурал",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_sol_de_manyana_natural/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7a8b6d803398",
+    "roaster": "welder",
+    "name": "Галараствор Брутальный Батч Бленд",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_brutalnyy_batch_blend/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "07dca50f0b49",
+    "roaster": "welder",
+    "name": "Галараствор Кения Барагви Кианьяга АА",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_baragvi_kianyaga_aa/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a94e20a90914",
+    "roaster": "welder",
+    "name": "Галараствор Кения Кабаре Карани ПБ",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_kabare_karani_pb/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ce13f2a6e3f9",
+    "roaster": "welder",
+    "name": "Галараствор Колумбия Vecinos: Фредди Ромеро",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_vecinos_freddi_romero/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3cb943de706d",
+    "roaster": "welder",
+    "name": "Галараствор Коста-Рика Эстебан Замора",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kosta_rika_esteban_zamora/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7d5aa4962c87",
+    "roaster": "welder",
+    "name": "Галараствор Перу Лас Миелес",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_las_mieles/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "85b8a87b4bd5",
+    "roaster": "welder",
+    "name": "Галараствор Перу Файкал",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_peru_faykal/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "17fbd713d763",
+    "roaster": "welder",
+    "name": "Галараствор Танзания Твалима АВ",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_tanzaniya_tvalima_av/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "be7a4aa27aeb",
+    "roaster": "welder",
+    "name": "Галараствор Эфиопия Дула Мазория",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_efiopiya_dula_mazoriya/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5c1fe78c30a8",
+    "roaster": "welder",
+    "name": "Кения Баричу Готомбоя АА",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_barichu_gotomboya_aa/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "66000280766e",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/dlya-espresso/espresso-efiopiya-gudji-uraga",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "322db490a6f2",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/batch-bryu/efiopiya-gudji-uraga-batch-bryu",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 237,
-  "seconds": 441.8,
+  "items": 240,
+  "seconds": 218.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-10T14:45:20+00:00"
+  "at": "2026-12-11T15:21:51+00:00"
  },
  "items": [
   {
@@ -316,6 +316,23 @@
    ]
   },
   {
+   "url": "https://madheadscoffee.com/p/IUAHXzwHpj6-00ee3a72",
+   "name": "Gesha Guji Shakiso *GUR COLLAB Easy Drip",
+   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/504978/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / Gesha Guji Shakiso *GUR COLLAB Easy Drip / Gesha Guji Shakiso *GUR COLLAB Easy Drip",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 620.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://madheadscoffee.com/p/75EECC6Ww6E-937c1309",
    "name": "Guji Hambella Gr.2 Easy Drip",
    "description": "Перейдіть до каталога щоб обрати товар",
@@ -430,23 +447,6 @@
     {
      "weight_g": null,
      "price": 470.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/reae6gKedWI-10cf1473",
-   "name": "Quebraditas Sidra Bourbon TS *GUR COLLAB Easy Drip",
-   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/378752/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / Quebraditas Sidra Bourbon TS *GUR COLLAB Easy Drip / Quebraditas Sidra Bourbon TS *GUR COLLAB Easy Drip",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 620.0,
      "available": true
     }
    ]
@@ -1064,23 +1064,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/jl51Z9OchFm-df2f9554",
-   "name": "Набір Bialetti × The North Face Moka Express Expedition Set",
-   "description": "Набір Bialetti × The North Face Moka Express Expedition Set|Bialetti x The North Face Moka Express Expedition Set",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/21112/0/large.jpg",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Набір Bialetti × The North Face Moka Express Expedition Set / Набір Bialetti × The North Face Moka Express Expedition Set",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 8475.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/5oFO04f139W-a28cc7a7",
    "name": "Паперові фільтри HARIO V60 Drip Coffee Filters 01",
    "description": "Паперові фільтри HARIO V60 Drip Coffee Filters 01|Paper filters HARIO V60 Drip Coffee Filters 01",
@@ -1251,6 +1234,23 @@
    ]
   },
   {
+   "url": "https://madheadscoffee.com/p/UEgQ2EgU2eM",
+   "name": "Пуровер Clever Dripper",
+   "description": "Пуровер Clever Dripper|Purover Clever Dripper",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/225/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер Clever Dripper / Пуровер Clever Dripper",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1328.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://madheadscoffee.com/p/Qa68c00kgW",
    "name": "Gift Card 5",
    "description": "Перейдіть до каталога щоб обрати товар",
@@ -1314,6 +1314,74 @@
     {
      "weight_g": null,
      "price": 1000.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/scAYWIdhUek-6d18286f",
+   "name": "Eje Cafetero",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/205239/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Eje Cafetero / Eje Cafetero",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 419.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/pP0nX8oofCI-9bf671ec",
+   "name": "El Rosal *GUR COLLAB",
+   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/205234/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / El Rosal *GUR COLLAB / El Rosal *GUR COLLAB",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 636.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/HwToMp24M28-97281ad5",
+   "name": "Kii Kirinyaga AA *GUR COLLAB",
+   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/205233/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Kii Kirinyaga AA *GUR COLLAB / Kii Kirinyaga AA *GUR COLLAB",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 596.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/m8P9zZEyYT2-2ece396f",
+   "name": "Turaco",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/205236/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Turaco / Turaco",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 411.0,
      "available": true
     }
    ]
@@ -3949,23 +4017,6 @@
     {
      "weight_g": null,
      "price": 1329.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/UEgQ2EgU2eM",
-   "name": "Пуровер Clever Dripper",
-   "description": "Пуровер Clever Dripper|Purover Clever Dripper",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/225/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Пуровер Clever Dripper / Пуровер Clever Dripper",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1328.0,
      "available": true
     }
    ]
