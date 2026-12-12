@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 109,
-  "seconds": 1953.1,
+  "seconds": 1176.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-11T15:44:54+00:00"
+  "at": "2026-12-12T15:11:17+00:00"
  },
  "items": [
   {
@@ -3009,23 +3009,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/brazil-sul-de-minas-temnaya/",
-   "name": "Бразилия Суль де Минас Темная 200",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/ba4/2000_2000_140cd750bba9870f18aada2478b24840a/fwmxwfnxx52hynt3kfyt6mlr2byoaq2v.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 520.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/aziatskoe-nikhao/",
    "name": "Азиатское Нихао 200гр",
    "description": "",
@@ -3038,6 +3021,23 @@
     {
      "weight_g": 200,
      "price": 528.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/brazil-sul-de-minas-temnaya/",
+   "name": "Бразилия Суль де Минас Темная 200",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/ba4/2000_2000_140cd750bba9870f18aada2478b24840a/fwmxwfnxx52hynt3kfyt6mlr2byoaq2v.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 520.0,
      "available": true
     }
    ]

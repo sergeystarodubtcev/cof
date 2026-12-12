@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 459,
-  "seconds": 1243.4,
+  "seconds": 786.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-11T15:31:16+00:00"
+  "at": "2026-12-12T15:03:28+00:00"
  },
  "items": [
   {
@@ -3167,12 +3167,12 @@
     "Способ обработки": "без кофеина, этилацетат"
    },
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": null,
      "price": 929.0,
-     "available": true
+     "available": false
     }
    ]
   },
@@ -6232,9 +6232,9 @@
   },
   {
    "url": "https://shop.tastycoffee.ru/coffee/cold_coffee_martini",
-   "name": "Эспрессо мартини",
-   "description": "Кофе в банках Эспрессо мартини Tasty Coffee, банки кофе",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/Coffee_Martini.png",
+   "name": "ESPRESSO MARTINI",
+   "description": "Кофе в банках ESPRESSO MARTINI мартини",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/coffee_espresso-martini-4.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -6242,7 +6242,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1.0,
+     "price": 1099.0,
      "available": false
     }
    ]
@@ -7654,14 +7654,14 @@
    "url": "https://shop.tastycoffee.ru/coffee/espresso-guatemala-la-pila",
    "name": "Гватемала Ла Пила",
    "description": "Кофе Гватемала Ла Пила при покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Кофе Гватемала в зернах - Сладкий кофе со вкусом жёлтой груши, малины, изюма и молочного шоколада",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/esp-micro/guatemala-la-pila-250-2.png",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack10/espresso_micro/espresso-guatemala-lapila-025.png",
    "category": "",
    "specs": {
     "Степень обжарки": "эспрессо",
     "Регион": "Фрайжанес",
-    "Способ обработки": "натуральный фанки",
+    "Способ обработки": "хани",
     "Высота произрастания": "1700 м",
-    "Урожай": "2022",
+    "Урожай": "2023",
     "Разновидность": "бурбон"
    },
    "gallery": [],
@@ -7669,12 +7669,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 769.0,
+     "price": 939.0,
      "available": false
     },
     {
      "weight_g": 1000,
-     "price": 2609.0,
+     "price": 3189.0,
      "available": false
     }
    ]
