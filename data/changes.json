@@ -25994,5 +25994,320 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-13T14:07:35+00:00",
+  "added": [
+   {
+    "id": "9d2cf7c011f8",
+    "roaster": "triptych",
+    "name": "Колумбия Рохас",
+    "url": "https://triptychcoffee.com/perfectionism/tproduct/808267402763-kolumbiya-rohas",
+    "back": true
+   },
+   {
+    "id": "c618db01c238",
+    "roaster": "h2o",
+    "name": "Инкис Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_inki_s_blend_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "92960c4c3818",
+    "roaster": "fauno",
+    "name": "Ethiopia Balese Dinigu",
+    "url": "https://fauno.coffee/catalog/ethiopia-balese-dinigu",
+    "back": true
+   },
+   {
+    "id": "6fd2b4a2cd5a",
+    "roaster": "fauno",
+    "name": "Rwanda Nyamasheke",
+    "url": "https://fauno.coffee/catalog/rwanda-nyamasheke-washed",
+    "back": true
+   },
+   {
+    "id": "f391da0d66a1",
+    "roaster": "fauno",
+    "name": "Indonesia Jambi",
+    "url": "https://fauno.coffee/catalog/indonesia-jambi",
+    "back": true
+   },
+   {
+    "id": "2d13d6a6065d",
+    "roaster": "fauno",
+    "name": "Uganda Ruwenzori",
+    "url": "https://fauno.coffee/catalog/uganda-ruwenzori",
+    "back": true
+   },
+   {
+    "id": "ace368c68b76",
+    "roaster": "fauno",
+    "name": "Colombia Cesar Buesquillo",
+    "url": "https://fauno.coffee/catalog/colombia-cesar-buesqillo",
+    "back": true
+   },
+   {
+    "id": "3fbc4a5b4189",
+    "roaster": "fauno",
+    "name": "Costa Rica Hellen Mora",
+    "url": "https://fauno.coffee/catalog/costa-rica-hellen-mora",
+    "back": true
+   },
+   {
+    "id": "8e1b38412bc3",
+    "roaster": "fauno",
+    "name": "Colombia Lychee",
+    "url": "https://fauno.coffee/catalog/colombia-lychee",
+    "back": true
+   },
+   {
+    "id": "d253164b4c5c",
+    "roaster": "fauno",
+    "name": "Costa Rica Hacienda Sonora",
+    "url": "https://fauno.coffee/catalog/costa-rica-hacienda-sonora",
+    "back": true
+   },
+   {
+    "id": "dfc530a63a04",
+    "roaster": "fauno",
+    "name": "Ethiopia Adorsi",
+    "url": "https://fauno.coffee/catalog/ethiopia-adorsi",
+    "back": true
+   },
+   {
+    "id": "656883227838",
+    "roaster": "fauno",
+    "name": "Ethiopia Guji Frehi",
+    "url": "https://fauno.coffee/catalog/ethiopia-guji-frehi",
+    "back": true
+   },
+   {
+    "id": "b08db7b5dc05",
+    "roaster": "fauno",
+    "name": "Ethiopia Limu",
+    "url": "https://fauno.coffee/catalog/ethiopia-limu",
+    "back": true
+   },
+   {
+    "id": "21b6e6b232e5",
+    "roaster": "fauno",
+    "name": "Ethiopia Hambela",
+    "url": "https://fauno.coffee/catalog/ethiopia-hambela",
+    "back": true
+   },
+   {
+    "id": "70091d7f0826",
+    "roaster": "fauno",
+    "name": "Ethiopia Ayehu",
+    "url": "https://fauno.coffee/catalog/ethiopia-ayehu",
+    "back": true
+   },
+   {
+    "id": "676a5dbf8409",
+    "roaster": "fauno",
+    "name": "Colombia Nevado",
+    "url": "https://fauno.coffee/catalog/colombia-nevado",
+    "back": true
+   },
+   {
+    "id": "f6ebd63a77e9",
+    "roaster": "fauno",
+    "name": "Uganda Kasese",
+    "url": "https://fauno.coffee/catalog/uganda-kasese",
+    "back": true
+   },
+   {
+    "id": "936a81cc8c58",
+    "roaster": "stereo",
+    "name": "Эфиопия Готити гр.1",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-431046493643-efiopiya-gotiti-gr1",
+    "back": true
+   },
+   {
+    "id": "ef54d9df9b17",
+    "roaster": "stereo",
+    "name": "Бразилия Семья Пимента",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-925255303422-braziliya-semya-pimenta",
+    "back": true
+   },
+   {
+    "id": "89122218e3a6",
+    "roaster": "stereo",
+    "name": "Бразилия Дерио Бриош",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-478553833932-braziliya-derio-briosh",
+    "back": true
+   },
+   {
+    "id": "74a18c0df0a5",
+    "roaster": "stereo",
+    "name": "Эфиопия Гера",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-266879063912-efiopiya-gera",
+    "back": true
+   },
+   {
+    "id": "b3a4a901322e",
+    "roaster": "stereo",
+    "name": "Доминикана Барона (АА)",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-931234759132-dominikana-barona-aa",
+    "back": true
+   },
+   {
+    "id": "3e91f7bcba12",
+    "roaster": "stereo",
+    "name": "Бразилия Ипанема C14",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-972953056052-braziliya-ipanema-c14",
+    "back": true
+   },
+   {
+    "id": "4d4a9d69abb4",
+    "roaster": "stereo",
+    "name": "Гватемала Марагоджип",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-197456770532-gvatemala-maragodzhip",
+    "back": true
+   },
+   {
+    "id": "32ebc87afca5",
+    "roaster": "stereo",
+    "name": "Никарагуа Марагоджип",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-661109689222-nikaragua-maragodzhip",
+    "back": true
+   },
+   {
+    "id": "9081887b70e2",
+    "roaster": "stereo",
+    "name": "Смесь Терраса",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-180880672332-smes-terrasa",
+    "back": true
+   },
+   {
+    "id": "c31072f145d8",
+    "roaster": "stereo",
+    "name": "Индонезия Суматра Керинчи хани",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-267064586511-indoneziya-sumatra-kerinchi-hani",
+    "back": true
+   },
+   {
+    "id": "0b4f38dec0fa",
+    "roaster": "stereo",
+    "name": "Какао Бобы 100гр",
+    "url": "https://stereo.coffee/shop/tproduct/575354283-592875163533-kakao-bobi-100gr",
+    "back": true
+   },
+   {
+    "id": "71e65b0c62ad",
+    "roaster": "stereo",
+    "name": "Какао Бобы 100гр",
+    "url": "https://stereo.coffee/shop/tproduct/575354283-317726320713-kakao-bobi-100gr",
+    "back": true
+   },
+   {
+    "id": "3e15862bf969",
+    "roaster": "stereo",
+    "name": "Фильтр Кофе",
+    "url": "https://stereo.coffee/shop/tproduct/574777211-710989334272-filtr-kofe",
+    "back": true
+   },
+   {
+    "id": "62a13d75a3e0",
+    "roaster": "stereo",
+    "name": "Бразилия Камосин",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-836435711272-braziliya-camocim-biodynamic",
+    "back": true
+   },
+   {
+    "id": "a434b91f6993",
+    "roaster": "bolshe",
+    "name": "ФИЛЬТРЫ MELITTA GOURMET 1x4",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/477792449-213580714232-filtri-melitta-gourmet-1x4",
+    "back": true
+   },
+   {
+    "id": "e09d2af30bb9",
+    "roaster": "bolshe",
+    "name": "Черный плащ",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-870236268243-chernii-plasch",
+    "back": true
+   },
+   {
+    "id": "df3219251b97",
+    "roaster": "bolshe",
+    "name": "Кения Кабингара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-818618395073-keniya-kabingara",
+    "back": true
+   },
+   {
+    "id": "992d81e9188c",
+    "roaster": "bolshe",
+    "name": "Особый лот Эфиопия Демби",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-386826541173-osobii-lot-efiopiya-dembi",
+    "back": true
+   },
+   {
+    "id": "17964830f46f",
+    "roaster": "lebo",
+    "name": "Колумбия Сантандер (Фильтр)",
+    "url": "https://pro.lebo.ru/coffee/tproduct/374797454612-kolumbiya-santander-filtr",
+    "back": true
+   },
+   {
+    "id": "f51ca14a3543",
+    "roaster": "lebo",
+    "name": "Бурунди Бурасира (Фильтр)",
+    "url": "https://pro.lebo.ru/coffee/tproduct/994932584322-burundi-burasira-filtr",
+    "back": true
+   },
+   {
+    "id": "7b2f92d93fb6",
+    "roaster": "lebo",
+    "name": "Вендинг 2",
+    "url": "https://pro.lebo.ru/coffee/tproduct/336834986102-vending-2",
+    "back": true
+   },
+   {
+    "id": "cdf6e96a6039",
+    "roaster": "botanica",
+    "name": "Средство для чистки группы",
+    "url": "https://botanicacoffee.ru/shop/tproduct/231930079-496058474264-sredstvo-dlya-chistki-gruppi",
+    "back": true
+   },
+   {
+    "id": "36dece1b6d58",
+    "roaster": "botanica",
+    "name": "Щетка для чистки группы",
+    "url": "https://botanicacoffee.ru/shop/tproduct/231930079-828890659602-schetka-dlya-chistki-gruppi",
+    "back": true
+   },
+   {
+    "id": "4b53dc45f478",
+    "roaster": "botanica",
+    "name": "Слепой портафильтр",
+    "url": "https://botanicacoffee.ru/shop/tproduct/231930079-197400617832-slepoi-portafiltr",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "04f33c3588a3",
+    "roaster": "bolshe",
+    "name": "Бразилия амазонская робуста от Хуана Травейна",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-276930318343-braziliya-amazonskaya-robusta-ot-huana-t",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "db268a8c1f3d",
+    "roaster": "silkydrum",
+    "name": "Эфиопия Хоро Бетела",
+    "url": "https://www.silkydrum.ru/catalog/ethiopia-horo-betela-natural",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "fb142c99cfb8",
+    "roaster": "welder",
+    "name": "Боливия Аласитас гейша",
+    "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/boliviya_alasitas_geysha_1/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 117,
-  "seconds": 729.9,
+  "items": 116,
+  "seconds": 1378.6,
   "ok": true,
   "error": null,
-  "at": "2026-12-12T15:03:41+00:00"
+  "at": "2026-12-13T13:54:19+00:00"
  },
  "items": [
   {
@@ -72,31 +72,6 @@
     {
      "weight_g": 90,
      "price": 3995.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/boliviya_alasitas_geysha_1/",
-   "name": "Боливия Аласитас гейша",
-   "description": "Боливия Аласитас гейша",
-   "image": "https://theweldercatherine.ru/upload/iblock/cdc/i97yyod7bwj3jg8834e0v3yslq9j0cmu/Boliviya-Alasitas-gei_sha_korobka-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
-   "specs": {
-    "Разновидность": "гейша",
-    "Регион": "Каранави",
-    "Сбор урожая": "Сентябрь 2025",
-    "Способ обработки": "натуральный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Agricafe",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 90,
-     "price": 1815.0,
      "available": true
     }
    ]

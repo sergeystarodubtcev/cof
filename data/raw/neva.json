@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 109,
-  "seconds": 1176.3,
+  "seconds": 2014.8,
   "ok": true,
   "error": null,
-  "at": "2026-12-12T15:11:17+00:00"
+  "at": "2026-12-13T14:05:42+00:00"
  },
  "items": [
   {
@@ -705,21 +705,6 @@
      "weight_g": null,
      "price": 673.0,
      "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
     }
    ]
   },
@@ -733,21 +718,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
     {
      "weight_g": null,
      "price": 60.0,
@@ -2482,23 +2452,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
-   "name": "Гватемала Пампохила (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/china-simao-gr1/",
    "name": "Симао Меллоу 200 гр",
    "description": "",
@@ -2528,6 +2481,23 @@
     {
      "weight_g": null,
      "price": 568.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
      "available": true
     }
    ]
@@ -2652,23 +2622,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/espresso-classic/",
-   "name": "Espresso Classic 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/c42/8d70tlnwz671ymvul4cjy229n66stl4w.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 648.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/laos-gr-1/",
    "name": "Лаос 250 гр",
    "description": "",
@@ -2681,6 +2634,23 @@
     {
      "weight_g": 250,
      "price": 625.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/espresso-classic/",
+   "name": "Espresso Classic 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/c42/8d70tlnwz671ymvul4cjy229n66stl4w.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 648.0,
      "available": true
     }
    ]
@@ -2941,6 +2911,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/aziatskoe-nikhao/",
+   "name": "Азиатское Нихао 200гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/806/2000_2000_140cd750bba9870f18aada2478b24840a/3e2081loywsu0nlwzg0cuw5rx0zycs7n.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 528.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/uganda-sironko-filtr/",
    "name": "Уганда Сиронко",
    "description": "",
@@ -3004,23 +2991,6 @@
     {
      "weight_g": null,
      "price": 580.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/aziatskoe-nikhao/",
-   "name": "Азиатское Нихао 200гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/806/2000_2000_140cd750bba9870f18aada2478b24840a/3e2081loywsu0nlwzg0cuw5rx0zycs7n.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 528.0,
      "available": true
     }
    ]

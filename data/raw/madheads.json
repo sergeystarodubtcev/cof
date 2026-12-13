@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 240,
-  "seconds": 198.5,
+  "items": 239,
+  "seconds": 315.8,
   "ok": true,
   "error": null,
-  "at": "2026-12-12T14:57:12+00:00"
+  "at": "2026-12-13T13:43:09+00:00"
  },
  "items": [
   {
@@ -406,23 +406,6 @@
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/407190/0/large.png",
    "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / Santa Monica Decaf Easy Drip / Santa Monica Decaf Easy Drip",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 470.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/tGb7LOhr9w0-60c7dcab",
-   "name": "Kochere Gr2 Easy Drip",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/407189/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / Kochere Gr2 Easy Drip / Kochere Gr2 Easy Drip",
    "specs": {},
    "gallery": [],
    "available": true,

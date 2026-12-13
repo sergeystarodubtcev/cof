@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 459,
-  "seconds": 786.0,
+  "seconds": 1353.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-12T15:03:28+00:00"
+  "at": "2026-12-13T13:52:30+00:00"
  },
  "items": [
   {
@@ -729,7 +729,6 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-guatemala-amatillo-250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "эспрессо",
     "Регион": "Санта-Роза",
     "Способ обработки": "натуральный",
@@ -742,12 +741,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 869.0,
+     "price": 1029.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 2879.0,
+     "price": 3039.0,
      "available": true
     }
    ]
@@ -817,7 +816,6 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-burundi-ruvubu-anaerobic-250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "эспрессо",
     "Регион": "Каянза",
     "Способ обработки": "натуральный фанки",
@@ -830,12 +828,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 999.0,
+     "price": 1179.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3289.0,
+     "price": 3469.0,
      "available": true
     }
    ]
@@ -6249,9 +6247,9 @@
   },
   {
    "url": "https://shop.tastycoffee.ru/coffee/cold_coffee_negroni",
-   "name": "COFFEE NEGRONI",
-   "description": "Кофе в банках COFFEE NEGRONI, негрони",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/coffee_negroni-4.png",
+   "name": "Кофейный негрони",
+   "description": "Кофе в банках Кофейный негрони Tasty Coffee, банки кофе",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/Coffee_negroni.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -6259,7 +6257,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1099.0,
+     "price": 1.0,
      "available": false
     }
    ]
@@ -7654,14 +7652,14 @@
    "url": "https://shop.tastycoffee.ru/coffee/espresso-guatemala-la-pila",
    "name": "Гватемала Ла Пила",
    "description": "Кофе Гватемала Ла Пила при покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Кофе Гватемала в зернах - Сладкий кофе со вкусом жёлтой груши, малины, изюма и молочного шоколада",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack10/espresso_micro/espresso-guatemala-lapila-025.png",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/esp-micro/guatemala-la-pila-250-2.png",
    "category": "",
    "specs": {
     "Степень обжарки": "эспрессо",
     "Регион": "Фрайжанес",
-    "Способ обработки": "хани",
+    "Способ обработки": "натуральный фанки",
     "Высота произрастания": "1700 м",
-    "Урожай": "2023",
+    "Урожай": "2022",
     "Разновидность": "бурбон"
    },
    "gallery": [],
@@ -7669,12 +7667,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 939.0,
+     "price": 769.0,
      "available": false
     },
     {
      "weight_g": 1000,
-     "price": 3189.0,
+     "price": 2609.0,
      "available": false
     }
    ]
