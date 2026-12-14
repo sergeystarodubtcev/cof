@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 459,
-  "seconds": 1353.2,
+  "seconds": 987.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-13T13:52:30+00:00"
+  "at": "2026-12-14T14:27:18+00:00"
  },
  "items": [
   {
@@ -1146,35 +1146,6 @@
     {
      "weight_g": 1000,
      "price": 3569.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-colombia-taira-2026",
-   "name": "Колумбия Тайра",
-   "description": "Купить кофе для эспрессо Колумбия Тайра в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/espresso_micro/mockups/espresso-colombia-taira-2026-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "эспрессо",
-    "Регион": "Уила, Асеведо",
-    "Способ обработки": "инфьюзд",
-    "Высота произрастания": "1750–1950 м",
-    "Урожай": "2026",
-    "Разновидность": "смесь бурбонов"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1369.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4649.0,
      "available": true
     }
    ]
@@ -2443,6 +2414,29 @@
    ]
   },
   {
+   "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-funky",
+   "name": "Фанки",
+   "description": "Купить растворимый спешелти кофе Фанки Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/instant/inst-funky-new-2.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Каука",
+    "Способ обработки": "мытый фанки",
+    "Высота произрастания": "1930 м",
+    "Разновидность": "катурра, кастильо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1169.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://shop.tastycoffee.ru/coffee/coffee-concentrate-berri",
    "name": "Бэрри",
    "description": "Кофе концентрат Бэрри 3л. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Кофе темная обжарка. Кофе для эспрессо, кофе бэрри, кофе для кофемашины, эспрессо-смеси, кофе для эспрессо машины, лучший кофе для эспрессо, кофе для капуччино, кофе для эспрессо купить, кофе для эспрессо заказать, кофе для эспрессо в интернет магазине, кофе темная обжарка, lavazza, paulig, лавацца, лаваца, паулиг, milk coffee",
@@ -2497,6 +2491,29 @@
     {
      "weight_g": null,
      "price": 889.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-ethiopia-sidamo",
+   "name": "Эфиопия Сидамо",
+   "description": "Купить растворимый спешелти кофе Эфиопия Сидамо Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/instant/inst-siadmo-new-2.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Сидамо",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1600–1900 м",
+    "Разновидность": "местные"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1179.0,
      "available": true
     }
    ]
@@ -6247,9 +6264,9 @@
   },
   {
    "url": "https://shop.tastycoffee.ru/coffee/cold_coffee_negroni",
-   "name": "Кофейный негрони",
-   "description": "Кофе в банках Кофейный негрони Tasty Coffee, банки кофе",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/Coffee_negroni.png",
+   "name": "COFFEE NEGRONI",
+   "description": "Кофе в банках COFFEE NEGRONI, негрони",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/jars/coffee_negroni-4.png",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -6257,7 +6274,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1.0,
+     "price": 1099.0,
      "available": false
     }
    ]
@@ -12586,35 +12603,6 @@
     {
      "weight_g": 1000,
      "price": 3869.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/kenya-ndiaini",
-   "name": "Кения Ндиаини",
-   "description": "Купить кофе Кения Ндиаини в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-ndiaini-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Ньери",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1800–1900 м",
-    "Урожай": "2025",
-    "Разновидность": "Batian, Ruiru 11, SL28, SL34"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 999.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3399.0,
      "available": false
     }
    ]

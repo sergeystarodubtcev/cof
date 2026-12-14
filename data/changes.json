@@ -26309,5 +26309,173 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-14T14:42:38+00:00",
+  "added": [
+   {
+    "id": "041148960a1a",
+    "roaster": "tasty",
+    "name": "Фанки",
+    "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-funky",
+    "back": false
+   },
+   {
+    "id": "f677f41475e4",
+    "roaster": "tasty",
+    "name": "Эфиопия Сидамо",
+    "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-ethiopia-sidamo",
+    "back": false
+   },
+   {
+    "id": "8557e19331a7",
+    "roaster": "camera",
+    "name": "Йемен Supernatural, 150 г",
+    "url": "https://camcoffee.ru/yemen_supernatural",
+    "back": false
+   },
+   {
+    "id": "533fa1c54daa",
+    "roaster": "bolshe",
+    "name": "Как раньше только лучше",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe",
+    "back": false
+   },
+   {
+    "id": "99c70619419f",
+    "roaster": "bolshe",
+    "name": "Эфиопия Дара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-910426725371-efiopiya-dara",
+    "back": true
+   },
+   {
+    "id": "67ea42797bf2",
+    "roaster": "bolshe",
+    "name": "Бразилия конилон от семьи Пессин",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-287282228962-braziliya-konilon-ot-semi-pessin",
+    "back": true
+   },
+   {
+    "id": "e49b9f72d6b0",
+    "roaster": "bolshe",
+    "name": "Бразилия Суль де Минас",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-940058926032-braziliya-sul-de-minas",
+    "back": true
+   },
+   {
+    "id": "bd08dfdb0343",
+    "roaster": "bolshe",
+    "name": "Венесуэла Брисас Дель Хиль",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-312824080743-venesuela-brisas-del-hil",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "5a316333a238",
+    "roaster": "bolshe",
+    "name": "Эфиопия Дара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-711203908961-efiopiya-dara",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b41dad895128",
+    "roaster": "botanica",
+    "name": "Каппинг-набор эспрессо лотов",
+    "url": "https://botanicacoffee.ru/cuppingbagesp",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a750dbb34adc",
+    "roaster": "neva",
+    "name": "Глинтвейн Бленд",
+    "url": "https://nevacoffee.ru/catalog/coffee/?display=table&PAGEN_2=4",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2bcebbfc068a",
+    "roaster": "neva",
+    "name": "Колумбия Де Ла Тьеррита 250гр",
+    "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=CATALOG_PRICE_1&order=asc&PAGEN_2=4",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ea2e913d8d60",
+    "roaster": "silkydrum",
+    "name": "Колумбия Финка Ла Икс",
+    "url": "https://www.silkydrum.ru/catalog/colombia-finca-la-x-geisha",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "cd01460438ca",
+    "roaster": "specialtyru",
+    "name": "Kof Бразилия Моджиана Мока Амора, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kof-braziliya-modzhiana-moka-amora-espresso-250-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "56e4cf7cf483",
+    "roaster": "specialtyru",
+    "name": "Ботаника Бразилия Суль-де-Минас, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-braziliya-sul-de-minas-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ba983c2b49ef",
+    "roaster": "specialtyru",
+    "name": "Нефть Индия Чикмагалур Гири, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-indiya-chikmagalur-giri-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ae38de5aa13a",
+    "roaster": "specialtyru",
+    "name": "Триптих Колумбия Толима Эль Вергель Перископ Лот 2, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-kolumbiya-tolima-el-vergel-periskop-lot-2-filtr-200-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "d75846e1c4d7",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Бленд Хани, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-blend-khani-espresso-250-g/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "e7be649239e9",
+    "roaster": "tasty",
+    "name": "Колумбия Тайра",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-colombia-taira-2026",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9d1ede0eb60c",
+    "roaster": "welder",
+    "name": "Колумбия Ла Виолета Ф6",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_la_violeta_f6/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "4492ed3da3df",
+    "roaster": "welder",
+    "name": "Руанда Кизибере Хилл",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7fcf80902e9a",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/efiopiya-hambela",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a5325fb0e294",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/sempl-boks/kofeynyy-boks-ruanda",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

@@ -2,11 +2,11 @@
  "status": {
   "id": "kofeop",
   "platform": "bitrix+generic",
-  "items": 40,
-  "seconds": 981.2,
+  "items": 39,
+  "seconds": 563.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-13T13:52:30+00:00"
+  "at": "2026-12-14T14:25:57+00:00"
  },
  "items": [
   {
@@ -242,7 +242,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 901.0,
+     "price": 1060.0,
      "available": true
     }
    ]
@@ -260,23 +260,6 @@
     {
      "weight_g": null,
      "price": 1070.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/bakho/",
-   "name": "Бахо",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/61b/7f6ybsv66b9qj0g326s953rfaenp14v4.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1230.0,
      "available": true
     }
    ]
@@ -344,7 +327,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 820.0,
+     "price": 553.0,
      "available": true
     }
    ]
@@ -378,7 +361,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 890.0,
+     "price": 623.0,
      "available": true
     }
    ]
@@ -395,7 +378,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 890.0,
+     "price": 980.0,
      "available": true
     }
    ]
@@ -412,7 +395,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 850.0,
+     "price": 581.0,
      "available": true
     }
    ]
@@ -429,7 +412,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 820.0,
+     "price": 850.0,
      "available": true
     }
    ]
@@ -463,7 +446,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 581.0,
      "available": true
     }
    ]
@@ -531,7 +514,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 581.0,
+     "price": 850.0,
      "available": true
     }
    ]
@@ -548,7 +531,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 623.0,
+     "price": 850.0,
      "available": true
     }
    ]
@@ -565,7 +548,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1160.0,
+     "price": 553.0,
      "available": true
     }
    ]
@@ -582,7 +565,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 623.0,
      "available": true
     }
    ]
@@ -599,7 +582,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 901.0,
+     "price": 553.0,
      "available": true
     }
    ]
@@ -616,7 +599,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 553.0,
+     "price": 623.0,
      "available": true
     }
    ]
@@ -633,7 +616,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 581.0,
+     "price": 1160.0,
      "available": true
     }
    ]
@@ -650,7 +633,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 560.0,
+     "price": 820.0,
      "available": true
     }
    ]
@@ -667,7 +650,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 820.0,
+     "price": 581.0,
      "available": true
     }
    ]
@@ -684,7 +667,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 850.0,
+     "price": 820.0,
      "available": true
     }
    ]

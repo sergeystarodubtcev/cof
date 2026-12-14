@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 116,
-  "seconds": 1378.6,
+  "items": 114,
+  "seconds": 901.5,
   "ok": true,
   "error": null,
-  "at": "2026-12-13T13:54:19+00:00"
+  "at": "2026-12-14T14:27:15+00:00"
  },
  "items": [
   {
@@ -286,9 +286,11 @@
    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/svezhiy_yagodnyy/",
    "name": "Свежий Ягодный",
    "description": "Кофе Свежий Ягодный",
-   "image": "https://theweldercatherine.ru/upload/iblock/f79/12lw2m75qaa876elnfle3f50m8u0p0tq/250g-_1_-_-2026_10_30T120738.952.png",
+   "image": "https://theweldercatherine.ru/upload/iblock/503/kpg0b2euwzndcv22vdn6bhjrh4i3p51t/250g-_1_-_-2026_12_14T150432.622.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
    "specs": {
+    "Разновидность": "mix",
+    "Регион": "mix",
     "Способ обработки": "натуральный",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
     "Обжарка": "эспрессо"
@@ -312,9 +314,11 @@
    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/sladkiy_yagodnyy/",
    "name": "Сладкий Ягодный",
    "description": "Кофе Сладкий Ягодный",
-   "image": "https://theweldercatherine.ru/upload/iblock/a8d/8xvaq28i40sto8h9syrpjeyochxcr12r/250g-_1_-_-2026_10_30T121210.856.png",
+   "image": "https://theweldercatherine.ru/upload/iblock/62f/yv00d5kmayq91egrk5k5q33el6sikh61/250g-_1_-_-2026_12_14T145747.730.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
    "specs": {
+    "Разновидность": "mix",
+    "Регион": "mix",
     "Способ обработки": "натуральный",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
     "Обжарка": "эспрессо"
@@ -338,9 +342,11 @@
    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/sochnyy_fruktovyy/",
    "name": "Сочный Фруктовый",
    "description": "Кофе Сочный Фруктовый",
-   "image": "https://theweldercatherine.ru/upload/iblock/525/4bo3kk634irze7mf3iik6v1axhlvsuh3/250g-_1_-_-2026_10_30T125956.678.png",
+   "image": "https://theweldercatherine.ru/upload/iblock/037/5v4lfccw124rtg9qp5ddlmaffae271he/250g-_1_-_-2026_12_14T145608.335.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
    "specs": {
+    "Разновидность": "mix",
+    "Регион": "mix",
     "Способ обработки": "натуральный, анаэробный",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
     "Обжарка": "эспрессо"
@@ -364,11 +370,11 @@
    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/sladkaya_sladost/",
    "name": "Сладкая Сладость",
    "description": "Кофе Сладкая Сладость",
-   "image": "https://theweldercatherine.ru/upload/iblock/08c/139or8hcjrwqxjgnbdygj1wly3zm4j7q/250g-_1_-_-2026_11_24T153826.631.png",
+   "image": "https://theweldercatherine.ru/upload/iblock/ae1/gh7tz32m7eb91m35f5gg7lr3p351g202/250g-_1_-_-2026_12_14T150235.719.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
    "specs": {
-    "Разновидность": "желтый катуаи",
-    "Регион": "Маркала, Ла Пас + Минас Жирас",
+    "Разновидность": "mix",
+    "Регион": "mix",
     "Сбор урожая": "2025",
     "Способ обработки": "натуральный, анаэробный",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
@@ -759,7 +765,7 @@
    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/svezhaya_svezhest/",
    "name": "Свежая Свежесть",
    "description": "Кофе Свежая Свежесть",
-   "image": "https://theweldercatherine.ru/upload/iblock/40f/qx6u34d4wdzj4ixv042vzrfajqm9f8pi/250g-_1_-_-2026_10_30T121535.274.png",
+   "image": "https://theweldercatherine.ru/upload/iblock/c6a/khbvs3kk51r2ewzfusoofrxuerflai00/250g-_1_-_-2026_12_14T150559.226.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
    "specs": {
     "Разновидность": "катурра",
@@ -1390,36 +1396,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/",
-   "name": "Руанда Кизибере Хилл",
-   "description": "Кофе Руанда Кизибере Хилл",
-   "image": "https://theweldercatherine.ru/upload/iblock/22e/n2bcd2dcjudx1rogk2y3w49wokzc0tif/250g-_1_-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "красный бурбон",
-    "Регион": "Гизанга",
-    "Сбор урожая": "Март 2025",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Станция обработки Гизанга",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1460.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4379.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/tanzaniya_lungva_aa/",
    "name": "Танзания Лунгва АА",
    "description": "Кофе Танзания Лунгва АА",
@@ -1445,36 +1421,6 @@
     {
      "weight_g": 1000,
      "price": 3957.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_la_violeta_f6/",
-   "name": "Колумбия Ла Виолета Ф6",
-   "description": "Кофе Колумбия Ла Виолета Ф6",
-   "image": "https://theweldercatherine.ru/upload/iblock/f9a/l7cd064b8us93fuwci92xupv51bg8iuy/250g-_1_-_86_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "Ф6",
-    "Регион": "Уила, Тимана",
-    "Сбор урожая": "Октябрь 2025",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Ла Виолета",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1771.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5312.0,
      "available": true
     }
    ]
@@ -2639,11 +2585,6 @@
    "gallery": [],
    "available": false,
    "variants": [
-    {
-     "weight_g": 250,
-     "price": 1545.0,
-     "available": false
-    },
     {
      "weight_g": 1000,
      "price": 4635.0,
