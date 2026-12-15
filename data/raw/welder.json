@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 114,
-  "seconds": 901.5,
+  "items": 116,
+  "seconds": 780.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-14T14:27:15+00:00"
+  "at": "2026-12-15T19:48:26+00:00"
  },
  "items": [
   {
@@ -1396,6 +1396,84 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_pakamara/",
+   "name": "Боливия Самайпата пакамара",
+   "description": "Кофе Боливия Самайпата пакамара",
+   "image": "https://theweldercatherine.ru/upload/iblock/13a/fkwm0pp2rpj7flq7a7e5xubvuxbpkhkw/250g-_1_-_67_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "пакамара",
+    "Регион": "Каранави",
+    "Сбор урожая": "Сентябрь 2025",
+    "Способ обработки": "натуральный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 2185.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/",
+   "name": "Руанда Кизибере Хилл",
+   "description": "Кофе Руанда Кизибере Хилл",
+   "image": "https://theweldercatherine.ru/upload/iblock/22e/n2bcd2dcjudx1rogk2y3w49wokzc0tif/250g-_1_-_2_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "красный бурбон",
+    "Регион": "Гизанга",
+    "Сбор урожая": "Март 2025",
+    "Способ обработки": "натуральный, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Станция обработки Гизанга",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1460.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4379.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_barichu_gotomboya_aa/",
+   "name": "Кения Баричу Готомбоя АА",
+   "description": "Кофе Кения Баричу Готомбоя АА",
+   "image": "https://theweldercatherine.ru/upload/iblock/085/8s5mpvksp2aen95hd1hvxotx2n31wux0/250g-_1_-_75_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "Руиру-11, SL-28, Батиан",
+    "Регион": "Кириньяга",
+    "Сбор урожая": "Январь 2026",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1409.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/tanzaniya_lungva_aa/",
    "name": "Танзания Лунгва АА",
    "description": "Кофе Танзания Лунгва АА",
@@ -1951,28 +2029,6 @@
     {
      "weight_g": null,
      "price": 634.5,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_efiopiya_bombe/",
-   "name": "Галараствор Эфиопия Бомбе",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Эфиопия Бомбе\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/2a5/ck17rzsqg5jyo15ltsmgtikuo6pxc0qn/efiopia.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "местные разновидности типики",
-    "Регион": "Гуджи",
-    "Сбор урожая": "Январь 2024",
-    "Способ обработки": "натуральный"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 639.9,
      "available": true
     }
    ]
@@ -2899,46 +2955,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_martines_katurra/",
-   "name": "Колумбия Мартинес катурра",
-   "description": "Кофе Колумбия Мартинес катурра",
-   "image": "https://theweldercatherine.ru/upload/iblock/4a0/mebdmgr5523rjofk8mb4qhlucaqixt6m/250g-_1_-_90_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Уила",
-    "Сбор урожая": "Март 2026",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Ла Виргинья",
-    "Обжарка": "фильтр, эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1455.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4364.0,
-     "available": true
-    },
-    {
-     "weight_g": 250,
-     "price": 1455.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4364.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_rafael_ayya_3/",
    "name": "Колумбия Рафаэль Айя",
    "description": "Кофе Колумбия Рафаэль Айя",
@@ -2974,6 +2990,46 @@
     {
      "weight_g": 1000,
      "price": 5159.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_martines_katurra/",
+   "name": "Колумбия Мартинес катурра",
+   "description": "Кофе Колумбия Мартинес катурра",
+   "image": "https://theweldercatherine.ru/upload/iblock/4a0/mebdmgr5523rjofk8mb4qhlucaqixt6m/250g-_1_-_90_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "specs": {
+    "Разновидность": "катурра",
+    "Регион": "Уила",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "натуральный, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Ла Виргинья",
+    "Обжарка": "фильтр, эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1455.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4364.0,
+     "available": true
+    },
+    {
+     "weight_g": 250,
+     "price": 1455.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4364.0,
      "available": true
     }
    ]

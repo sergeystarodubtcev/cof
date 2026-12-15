@@ -3,10 +3,10 @@
   "id": "sok",
   "platform": "bitrix+generic",
   "items": 47,
-  "seconds": 1616.7,
+  "seconds": 1432.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-14T14:37:47+00:00"
+  "at": "2026-12-15T19:57:56+00:00"
  },
  "items": [
   {
@@ -166,7 +166,7 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 927.38,
+     "price": 1042.0,
      "available": true
     }
    ]
@@ -284,12 +284,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 564.16,
+     "price": 656.0,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 1320.1,
+     "price": 1535.0,
      "available": true
     }
    ]
@@ -1026,12 +1026,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 610.0,
+     "price": 573.4,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 2660.0,
+     "price": 2500.4,
      "available": true
     }
    ]

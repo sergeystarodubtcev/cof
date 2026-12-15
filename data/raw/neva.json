@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 100,
-  "seconds": 1452.1,
+  "seconds": 1290.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-14T14:36:40+00:00"
+  "at": "2026-12-15T19:57:17+00:00"
  },
  "items": [
   {
@@ -2355,23 +2355,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/brazil-rancho-grande-periscope-filtr/",
-   "name": "Бразилия Ранчо Гранде Перископ 200гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/4b9/2000_2000_140cd750bba9870f18aada2478b24840a/u7qhljct9bc9lvqntrp324q78kwwfj6c.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 675.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/ethiopia-guji-gr-4/",
    "name": "Гуджи Гр. 4 250гр",
    "description": "",
@@ -2389,10 +2372,44 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/brazil-rancho-grande-periscope-filtr/",
+   "name": "Бразилия Ранчо Гранде Перископ 200гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/4b9/2000_2000_140cd750bba9870f18aada2478b24840a/u7qhljct9bc9lvqntrp324q78kwwfj6c.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 675.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/guatemala-ayaraza/",
    "name": "Гватемала Аяраза 250 гр",
    "description": "",
    "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5c3/2000_2000_140cd750bba9870f18aada2478b24840a/vt0mk57voyjh7x4ng1u8z7v3v7hmba42.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 688.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
+   "name": "Амазонас 250 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/710/2000_2000_140cd750bba9870f18aada2478b24840a/h73j27qt04w7id98orerml5hekpusgdi.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2423,23 +2440,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/arabika/peru-amazonas-gr-1/",
-   "name": "Амазонас 250 гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/710/2000_2000_140cd750bba9870f18aada2478b24840a/h73j27qt04w7id98orerml5hekpusgdi.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 688.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/ethiopia-yirgacheffe-gr-2-chichu/",
    "name": "Эфиопия Иргачефф Чичу 250 гр",
    "description": "",
@@ -2457,23 +2457,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/espresso-classic/",
-   "name": "Espresso Classic 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/c42/8d70tlnwz671ymvul4cjy229n66stl4w.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 648.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/laos-gr-1/",
    "name": "Лаос 250 гр",
    "description": "",
@@ -2486,6 +2469,23 @@
     {
      "weight_g": 250,
      "price": 625.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/espresso-classic/",
+   "name": "Espresso Classic 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/c42/8d70tlnwz671ymvul4cjy229n66stl4w.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 648.0,
      "available": true
     }
    ]
@@ -2953,7 +2953,7 @@
    "url": "https://nevacoffee.ru/catalog/coffee/efiopiya-gudzhi-gr-2-filtr/",
    "name": "Дрип Эфиопия Гуджи (фильтр) 6 штук",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/4bb/e967q1dz65atx27g4ia71n51jwuwwn2i.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/f7e/v79iqoat1vlk0rf4tlhtswkwnhzqu2n9.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2961,7 +2961,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 452.0,
+     "price": 462.0,
      "available": true
     }
    ]

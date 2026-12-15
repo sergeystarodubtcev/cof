@@ -3,10 +3,10 @@
   "id": "madheads",
   "platform": "generic",
   "items": 239,
-  "seconds": 386.2,
+  "seconds": 200.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-14T14:23:42+00:00"
+  "at": "2026-12-15T19:43:18+00:00"
  },
  "items": [
   {
@@ -1064,23 +1064,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/S66AGaCWMq4",
-   "name": "Фільтри паперові Bravilor Bonamat",
-   "description": "Фільтри паперові Bravilor Bonamat|Paper filters Bravilor Bonamat",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/563/0/large.jpg",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Фільтри паперові Bravilor Bonamat / Фільтри паперові Bravilor Bonamat",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1547.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/rLjaUUjOqdS-2d05c778",
    "name": "Пуровер з харчового пластику Hario V60",
    "description": "Пуровер з харчового пластику Hario V60|Hario V60 plastic pourover",
@@ -1229,6 +1212,23 @@
     {
      "weight_g": null,
      "price": 1328.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/uieEYC8GeaE",
+   "name": "Керамічний пуровер Hario V60-02",
+   "description": "Керамічний пуровер Hario V60-02|Ceramic purover Hario V60-02",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/131/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Керамічний пуровер Hario V60-02 / Керамічний пуровер Hario V60-02",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1329.0,
      "available": true
     }
    ]
@@ -1773,6 +1773,23 @@
     {
      "weight_g": null,
      "price": 200.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/TeQdFIOwdvK-f4541f35",
+   "name": "Футболка чорна «Спецпідрозділ Тимура» ГУР МОУ Х MH *GUR COLLAB",
+   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цей мерч ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/44291/0/large.jpg",
+   "category": "Головна / Головна / Категорії / Категорії / Мерч / Мерч / Футболка чорна «Спецпідрозділ Тимура» ГУР МОУ Х MH *GUR COLLAB / Футболка чорна «Спецпідрозділ Тимура» ГУР МОУ Х MH *GUR COLLAB",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2100.0,
      "available": true
     }
    ]
@@ -3983,23 +4000,6 @@
     {
      "weight_g": null,
      "price": 400.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/uieEYC8GeaE",
-   "name": "Керамічний пуровер Hario V60-02",
-   "description": "Керамічний пуровер Hario V60-02|Ceramic purover Hario V60-02",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/131/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Керамічний пуровер Hario V60-02 / Керамічний пуровер Hario V60-02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1329.0,
      "available": true
     }
    ]
