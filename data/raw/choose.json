@@ -1,12 +1,12 @@
 {
  "status": {
   "id": "choose",
-  "platform": "tilda+generic",
-  "items": 35,
-  "seconds": 80.0,
+  "platform": "tilda",
+  "items": 34,
+  "seconds": 59.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-15T19:37:17+00:00"
+  "at": "2026-12-16T11:48:49+00:00"
  },
  "items": [
   {
@@ -875,164 +875,6 @@
     {
      "weight_g": null,
      "price": 2400.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://www.choosecoffee.ru/main/tproduct/739043735-296572363313-keniya-gituara-aa",
-   "name": "Кения/ Гитуара АА",
-   "description": "Описание\nКофе из региона Муранга, Кения, выращенный на высоте 1600–1800 метров над уровнем моря и обработанный мытым способом.\nСтанция обработки Gitura входит в состав кооператива Iyego FCS, который был основан в конце 1950-х годов и сегодня объединяет 12 станций обработки кофе. Сам завод Gitura был построен в 1980 году. Кооператив считается одним из крупнейших в регионе и сотрудничает с компанией NKG более 14 лет.\nОсобое внимание здесь уделяют подготовке кофейных ягод ещё до начала обработки. Фермеры самостоятельно сортируют урожай перед доставкой на станцию, а также промывают ягоды. Эта дополнительная процедура была внедрена относительно недавно и уже позволила добиться заметного улучшения качества сырья.\nПосле удаления мякоти кофейные зёрна проходят ферментацию в течение 12–24 часов, после чего их сортируют по категориям P1, P2, P3 и P Light. Завершающий этап — сушка на африканских кроватях, которая занимает от 9 до 15 дней.\nВнимание к качеству на каждом этапе — от сбора урожая до сушки — позволяет станции Gitura поддерживать высокий уровень обработки и получать качественный кенийский кофе. \nПлотность: 3\nКислотность: 4\nОбработка: мытая\nРаздел: для фильтра\nСладость: 4\nQ-грейд: 88\nФермент: 1\nРазновидность: SL 28, SL 34, Руиру–11, Батиан\nРегион: Муранга\nВысота: 1600-1800\nДескрипторы: чернослив, тёмный виноград, апельсиновый джем, цветочный мёд",
-   "image": "https://static.tildacdn.com/stor6639-6633-4631-b234-623637303531/d26f1a832cbdc6f665e0d643ae42e74d.png",
-   "category": "",
-   "specs": {
-    "Обработка": "мытая",
-    "Разновидность": "SL 28, SL 34, Руиру–11, Батиан",
-    "Регион": "Муранга",
-    "Высота": "1600-1800",
-    "Дескрипторы": "чернослив, тёмный виноград, апельсиновый джем, цветочный мёд"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 1150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3500.0,
      "available": true
     }
    ]

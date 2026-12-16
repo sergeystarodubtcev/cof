@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 100,
-  "seconds": 1290.9,
+  "seconds": 2089.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-15T19:57:17+00:00"
+  "at": "2026-12-16T12:22:05+00:00"
  },
  "items": [
   {
@@ -2270,23 +2270,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
-   "name": "Колумбия Асокафе",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 590.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/china-simao-gr1/",
    "name": "Симао Меллоу 200 гр",
    "description": "",
@@ -2316,6 +2299,23 @@
     {
      "weight_g": null,
      "price": 568.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
+   "name": "Колумбия Асокафе",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 590.0,
      "available": true
     }
    ]

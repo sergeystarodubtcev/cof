@@ -26715,5 +26715,222 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-16T12:23:58+00:00",
+  "added": [
+   {
+    "id": "99373c722e6a",
+    "roaster": "caffeinelab",
+    "name": "Китай Тяньюй для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-647475887753-kitai-tyanyui-dlya-filtra",
+    "back": false
+   },
+   {
+    "id": "9ef2c24fb618",
+    "roaster": "caffeinelab",
+    "name": "Эфиопия Бенч Маджи для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-842299371903-efiopiya-bench-madzhi-dlya-filtra",
+    "back": false
+   },
+   {
+    "id": "25f26a142bbb",
+    "roaster": "silkydrum",
+    "name": "Колумбия Гранха Ла Эсперанца, ферма Серро Асуль, гейша хани",
+    "url": "https://www.silkydrum.ru/catalog/colombia-cgle-farm-cerro-azul-geisha-honey",
+    "back": true
+   },
+   {
+    "id": "fbd9b718f723",
+    "roaster": "yankeesierra",
+    "name": "Mexica Ki-Saya",
+    "url": "https://yankeesierra.ru/catalog/espresso/Mexica-Ki-Saya",
+    "back": true
+   },
+   {
+    "id": "7f4f8a1dca7e",
+    "roaster": "fauno",
+    "name": "Costa Rica Cinnamon",
+    "url": "https://fauno.coffee/catalog/costa-rica-cinnamon",
+    "back": false
+   },
+   {
+    "id": "a0da89556469",
+    "roaster": "fauno",
+    "name": "Uganda Mwezi",
+    "url": "https://fauno.coffee/catalog/uganda-mwezi",
+    "back": false
+   },
+   {
+    "id": "4bc14635640f",
+    "roaster": "fauno",
+    "name": "Kenya Eaagads C",
+    "url": "https://fauno.coffee/catalog/kenya-eaagads-c",
+    "back": false
+   },
+   {
+    "id": "b6ac7b64ad86",
+    "roaster": "bolshe",
+    "name": "Африка Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-740610362202-afrika-miks",
+    "back": true
+   },
+   {
+    "id": "ebe5b8c57a72",
+    "roaster": "bolshe",
+    "name": "Азия Микс",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-373557395262-aziya-miks",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "bc1d47551010",
+    "roaster": "bolshe",
+    "name": "Декаф",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-750635329783-dekaf",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "84ba6929868d",
+    "roaster": "bolshe",
+    "name": "Особый лот Колумбия Сидра",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-142012696872-osobii-lot-kolumbiya-sidra",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "8b25982b45c3",
+    "roaster": "bolshe",
+    "name": "Эфиопия Эфтах Лалиса",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-279876341313-efiopiya-eftah-lalisa",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8d2a41d076d5",
+    "roaster": "choose",
+    "name": "Кения/ Гитуара АА",
+    "url": "https://www.choosecoffee.ru/main/tproduct/739043735-296572363313-keniya-gituara-aa",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ace368c68b76",
+    "roaster": "fauno",
+    "name": "Colombia Cesar Buesquillo",
+    "url": "https://fauno.coffee/catalog/colombia-cesar-buesqillo",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8e1b38412bc3",
+    "roaster": "fauno",
+    "name": "Colombia Lychee",
+    "url": "https://fauno.coffee/catalog/colombia-lychee",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "d253164b4c5c",
+    "roaster": "fauno",
+    "name": "Costa Rica Hacienda Sonora",
+    "url": "https://fauno.coffee/catalog/costa-rica-hacienda-sonora",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "dfc530a63a04",
+    "roaster": "fauno",
+    "name": "Ethiopia Adorsi",
+    "url": "https://fauno.coffee/catalog/ethiopia-adorsi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "92960c4c3818",
+    "roaster": "fauno",
+    "name": "Ethiopia Balese Dinigu",
+    "url": "https://fauno.coffee/catalog/ethiopia-balese-dinigu",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "656883227838",
+    "roaster": "fauno",
+    "name": "Ethiopia Guji Frehi",
+    "url": "https://fauno.coffee/catalog/ethiopia-guji-frehi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "21b6e6b232e5",
+    "roaster": "fauno",
+    "name": "Ethiopia Hambela",
+    "url": "https://fauno.coffee/catalog/ethiopia-hambela",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f391da0d66a1",
+    "roaster": "fauno",
+    "name": "Indonesia Jambi",
+    "url": "https://fauno.coffee/catalog/indonesia-jambi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "6fd2b4a2cd5a",
+    "roaster": "fauno",
+    "name": "Rwanda Nyamasheke",
+    "url": "https://fauno.coffee/catalog/rwanda-nyamasheke-washed",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2d13d6a6065d",
+    "roaster": "fauno",
+    "name": "Uganda Ruwenzori",
+    "url": "https://fauno.coffee/catalog/uganda-ruwenzori",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ecd7286be2bd",
+    "roaster": "h2o",
+    "name": "Антонио Кустодио де Фария Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_esmeril_antonio_custodio_de_faria_filter_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b921b0a9b045",
+    "roaster": "h2o",
+    "name": "Гуджи Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_filter_svezheobzharennyy_250gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "3dc41300c9bb",
+    "roaster": "madheads",
+    "name": "Cкляний сервер ORIGAMI Glass Coffee Server with HARIO",
+    "url": "https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b82feaaba345",
+    "roaster": "torrefacto",
+    "name": "Бразилия фазенда Эсмериль\nСвежеобжаренный кофе",
+    "url": "https://www.torrefacto.ru/catalog/roasted/brazil-fazenda-esmeril/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "527ddfb38ee7",
+    "roaster": "welder",
+    "name": "Галараствор Кения Тиририка Ндунду АВ",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_tiririka_ndundu_av/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "721dcb8a8070",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/dlya-espresso/kolumbiya-hayro-viegas",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8a10fba2b8b6",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/ruanda-ngoma",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 239,
-  "seconds": 200.2,
+  "items": 238,
+  "seconds": 271.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-15T19:43:18+00:00"
+  "at": "2026-12-16T11:58:20+00:00"
  },
  "items": [
   {
@@ -928,23 +928,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5",
-   "name": "Cкляний сервер ORIGAMI Glass Coffee Server with HARIO",
-   "description": "Cкляний сервер ORIGAMI Glass Coffee Server with HARIO|ORIGAMI Glass Coffee Server by HARIO",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/484870/0/large.cкляний сервер origami glass coffee server with hario 1",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Cкляний сервер ORIGAMI Glass Coffee Server with HARIO / Cкляний сервер ORIGAMI Glass Coffee Server with HARIO",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1393.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/22JiUtCZXUU-4f8e8dd0",
    "name": "Ваги для еспресо Felicita ARC",
    "description": "Ваги для еспресо Felicita ARC|Felicita ARC Espresso Scale",
@@ -1229,6 +1212,23 @@
     {
      "weight_g": null,
      "price": 1329.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/Oy2Kg0soaQ",
+   "name": "Декантер Hario V60",
+   "description": "Скляний декантер з воронкою для приготування кави Hario V60",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/117/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Декантер Hario V60 / Декантер Hario V60",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1216.0,
      "available": true
     }
    ]
@@ -4000,23 +4000,6 @@
     {
      "weight_g": null,
      "price": 400.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/Oy2Kg0soaQ",
-   "name": "Декантер Hario V60",
-   "description": "Скляний декантер з воронкою для приготування кави Hario V60",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/117/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Декантер Hario V60 / Декантер Hario V60",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1216.0,
      "available": true
     }
    ]

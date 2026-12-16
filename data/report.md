@@ -1,6 +1,6 @@
-# Обновление каталога 2026-12-15T19:57:56+00:00
+# Обновление каталога 2026-12-16T12:23:58+00:00
 
-Товаров: 1822, лотов у ≥2 обжарщиков: 142
+Товаров: 1810, лотов у ≥2 обжарщиков: 142
 
 ## Обжарщики
 
@@ -10,31 +10,31 @@
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
 | СОК — студия обжарки кофе | bitrix+generic | 47 | ok |
 | Триптих | tilda | 38 | ok |
-| Caffeine Lab | tilda | 34 | ok |
+| Caffeine Lab | tilda | 36 | ok |
 | HQ! coffee | woocommerce+generic | 0 | нет данных |
 | KOF | unreachable | 0 | нет данных |
 | Roastberry | generic | 0 | нет данных |
-| Silky Drum | tilda | 44 | ok |
+| Silky Drum | tilda | 45 | ok |
 | Submarine | unreachable | 0 | нет данных |
 | Atlas Coffee | unreachable | 0 | нет данных |
-| Torrefacto | bitrix+generic | 529 | ok |
+| Torrefacto | bitrix+generic | 528 | ok |
 | Rockets Coffee Roasters | generic | 0 | нет данных |
 | Camera Obscura | tilda | 14 | ok |
 | Sibaristica | unreachable | 0 | нет данных |
-| Yankee Sierra | tilda | 41 | ok |
+| Yankee Sierra | tilda | 42 | ok |
 | Double B | tilda+generic | 0 | нет данных |
 | KANGA | generic | 39 | ok |
-| H2O | unreachable | 118 | старые данные |
-| Fauno Coffee | tilda | 40 | ok |
+| H2O | bitrix+generic | 116 | ok |
+| Fauno Coffee | tilda | 33 | ok |
 | Stereo Coffee | tilda | 47 | ok |
 | Specialty.ru (собственная обжарка) | bitrix+generic | 249 | ok |
-| Bolshe Coffee Roasters | tilda | 69 | ok |
+| Bolshe Coffee Roasters | tilda | 68 | ok |
 | Zerno Coffee Roasters | tilda | 45 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
-| The Welder Catherine | bitrix+generic | 84 | ok |
+| The Welder Catherine | bitrix+generic | 83 | ok |
 | Neva Coffee Roasters | bitrix+generic | 63 | ok |
-| Choose Coffee | tilda+generic | 31 | ok |
-| West 4 Coffee | generic | 32 | ok |
+| Choose Coffee | tilda | 30 | ok |
+| West 4 Coffee | generic | 30 | ok |
 | Lebo | tilda | 35 | ok |
 | QQ Coffee | generic | 0 | скрыт: данные устарели |
 | Botanica Coffee | tilda | 60 | ok |
@@ -44,10 +44,10 @@
 | Kofeop Roastery | bitrix+generic | 23 | ok |
 | Нотик Кофе | bitrix+generic | 0 | нет данных |
 | Solo Coffee | woocommerce | 31 | ok |
-| Mad Heads | generic | 9 | ok |
+| Mad Heads | generic | 8 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (152)
+## Новые лоты (155)
 
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №1](https://bittersweet.coffee/nabori/tproduct/841063217-940354688492-novogodnii-set-1) — от 750 ₽
 - **Bittersweet** — [НОВОГОДНИЙ СЕТ №2](https://bittersweet.coffee/nabori/tproduct/841063217-523572901472-novogodnii-set-2) — от 750 ₽
@@ -58,8 +58,8 @@
 - **Bolshe Coffee Roasters** — [Гватемала Эрнандес Перископ](https://bolshecoffee.ru/coffee/tproduct/721156284-432678904863-gvatemala-ernandes-periskop) — от 986 ₽
 - **Bolshe Coffee Roasters** — [Как раньше только лучше](https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe) — от 942 ₽
 - **Bolshe Coffee Roasters** — [Колумбия Джоан Вергара Ява](https://bolshecoffee.ru/coffee/tproduct/527451314-601959692493-kolumbiya-dzhoan-vergara-yava) — от 2800 ₽
-- **Bolshe Coffee Roasters** — [Мексика Дона Дуглас](https://bolshecoffee.ru/coffee/tproduct/721156284-999081278643-meksika-dona-duglas) — от 4427 ₽
 - **Bolshe Coffee Roasters** — [Мексика Дона Дуглас](https://bolshecoffee.ru/coffee/tproduct/721156284-326737587493-meksika-dona-duglas) — от 907 ₽
+- **Bolshe Coffee Roasters** — [Мексика Дона Дуглас](https://bolshecoffee.ru/coffee/tproduct/721156284-999081278643-meksika-dona-duglas) — от 4427 ₽
 - **Bolshe Coffee Roasters** — [Руанда Ньяругенге](https://bolshecoffee.ru/coffee/tproduct/721156284-508581612563-ruanda-nyarugenge) — от 3047 ₽
 - **Bolshe Coffee Roasters** — [Руанда Ньяругенге](https://bolshecoffee.ru/coffee/tproduct/721156284-733268388203-ruanda-nyarugenge) — от 661 ₽
 - **Bolshe Coffee Roasters** — [Уганда Кигези](https://bolshecoffee.ru/coffee/tproduct/721156284-986088471013-uganda-kigezi) — от 4777 ₽
@@ -74,13 +74,18 @@
 - **Botanica Coffee** — [Эфиопия Гуджи](https://botanicacoffee.ru/ethiopiaGuji) — от 905 ₽
 - **Botanica Coffee** — [Эфиопия Иргачифф](https://botanicacoffee.ru/yirgacheffe) — от 610 ₽
 - **Caffeine Lab** — [Индонезия Бенер Мерия для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-191576595753-indoneziya-bener-meriya-dlya-filtra) — от 1245 ₽
+- **Caffeine Lab** — [Китай Тяньюй для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-647475887753-kitai-tyanyui-dlya-filtra) — от 1210 ₽
 - **Caffeine Lab** — [Колумбия Л4 Эль Вергель для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra) — от 1205 ₽
+- **Caffeine Lab** — [Эфиопия Бенч Маджи для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-842299371903-efiopiya-bench-madzhi-dlya-filtra) — от 1135 ₽
 - **Camera Obscura** — [Йемен Supernatural, 150 г](https://camcoffee.ru/yemen_supernatural) — от 3000 ₽
 - **Choose Coffee** — [Бленд / «С Новым кофейным!»](https://www.choosecoffee.ru/main/tproduct/743575945-428054584923-blend-s-novim-kofeinim) — от 1050 ₽
-- **Fauno Coffee** — [Colombia Nevado](https://fauno.coffee/catalog/colombia-nevado) — от 1157 ₽
-- **Fauno Coffee** — [Ethiopia Ayehu](https://fauno.coffee/catalog/ethiopia-ayehu) — от 1157 ₽
+- **Fauno Coffee** — [Colombia Nevado](https://fauno.coffee/catalog/colombia-nevado) — от 1092 ₽
+- **Fauno Coffee** — [Costa Rica Cinnamon](https://fauno.coffee/catalog/costa-rica-cinnamon) — от 1157 ₽
+- **Fauno Coffee** — [Ethiopia Ayehu](https://fauno.coffee/catalog/ethiopia-ayehu) — от 1092 ₽
 - **Fauno Coffee** — [Ethiopia Limu](https://fauno.coffee/catalog/ethiopia-limu) — от 1157 ₽
+- **Fauno Coffee** — [Kenya Eaagads C](https://fauno.coffee/catalog/kenya-eaagads-c) — от 1157 ₽
 - **Fauno Coffee** — [Uganda Kasese](https://fauno.coffee/catalog/uganda-kasese) — от 1352 ₽
+- **Fauno Coffee** — [Uganda Mwezi](https://fauno.coffee/catalog/uganda-mwezi) — от 1157 ₽
 - **H2O** — [CLAVIS рислинг, гранат, шалфей, 0,75 л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_risling_granat_shalfey_0_75_l/) — от 1030 ₽
 - **H2O** — [Адвент-календарь «Новогодний»](https://h2ocompany.ru/catalog/advent_kalendar_ng_2025_upak/) — от 3000 ₽
 - **H2O** — [Новогодний кофе Гондурас Валерио Диас Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_ng_gonduras_valerio_dias_espresso_250gr/) — от 1050 ₽
@@ -88,7 +93,6 @@
 - **KANGA** — [Кения Маунт 250г](https://www.kanga.ru/catalog/espresso/keniya-maunt-250g/) — от 680 ₽
 - **KANGA** — [Колумбия Эль Плэйсер Корица](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-korica-100g/) — от 627 ₽
 - **KANGA** — [Руанда Кабуе эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-kabue-espresso-250g/) — от 933 ₽
-- **Mad Heads** — [Cкляний сервер ORIGAMI Glass Coffee Server with HARIO](https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5) — от 1393 ₽
 - **Mad Heads** — [Kii Kirinyaga AA *GUR COLLAB](https://madheadscoffee.com/p/HwToMp24M28-97281ad5) — от 596 ₽
 - **Neva Coffee Roasters** — [Гватемала Пампохила (фильтр)](https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/) — от 685 ₽
 - **Silky Drum** — [Индонезия Ачех Гайо](https://www.silkydrum.ru/catalog/indonesia-aceh-gayo-natural) — от 990 ₽
@@ -186,54 +190,51 @@
 - **Tasty Coffee** — [Уганда Рувензори](https://shop.tastycoffee.ru/coffee/espresso-uganda-rwenzori) — от 789 ₽
 - **Tasty Coffee** — [Фанки](https://shop.tastycoffee.ru/coffee/instant-coffee-funky) — от 1169 ₽
 - **Tasty Coffee** — [Эфиопия Сидамо](https://shop.tastycoffee.ru/coffee/instant-coffee-ethiopia-sidamo) — от 1179 ₽
-- **Torrefacto** — [Адвент-календарь Torrefacto «Кофейный КапперЪ»](https://www.torrefacto.ru/catalog/kits/torrefacto-advent-calendar/) — от 3986 ₽
+- **Torrefacto** — [Адвент-календарь Torrefacto «Кофейный КапперЪ»](https://www.torrefacto.ru/catalog/kits/torrefacto-advent-calendar/) — от 4652 ₽
 - **The Welder Catherine** — [Колумбия Рафаэль Айя из бочки](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/) — от 1646 ₽
 - **The Welder Catherine** — [Панама Харольд Сабин](https://theweldercatherine.ru/catalog/dlya_espresso/panama_kharold_sabin/) — от 1450 ₽
 - **The Welder Catherine** — [Панама Хуан Эдуардо анаэроб](https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_anaerob/) — от 2146 ₽
 - **The Welder Catherine** — [Панама Хуан Эдуардо мытый](https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_mytyy/) — от 1857 ₽
 - **The Welder Catherine** — [Панама Хуан Эдуардо натуральный](https://theweldercatherine.ru/catalog/dlya_filtra/panama_khuan_eduardo_naturalnyy/) — от 1947 ₽
 - **The Welder Catherine** — [Панама под молочко](https://theweldercatherine.ru/catalog/pod_molochko_1/panama_pod_molochko/) — от 1450 ₽
-- **The Welder Catherine** — [Эфиопия Ворка](https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_vorka/) — от 1262 ₽
+- **The Welder Catherine** — [Эфиопия Ворка](https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_vorka/) — от 1224 ₽
 - **The Welder Catherine** — [Ява Золотая](https://theweldercatherine.ru/catalog/dlya_filtra/yava_zolotaya_1/) — от 1895 ₽
-- **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/dlya-espresso/kolumbiya-hayro-viegas) — от 1046 ₽
 - **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/batch-bryu/kolumbiya-hayro-viegas-batch-bryu) — от 1046 ₽
 - **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/mono-grade/keniya-kiumugumo) — от 1173 ₽
 - **Yankee Sierra** — [Кофе в стальной банке Brazil Santuario Sul](https://yankeesierra.ru/catalog/coffee-tin/brazil-santuario-sul) — от 1780 ₽
 - **Yankee Sierra** — [Кофе в стальной банке Kenya Gichathaini](https://yankeesierra.ru/catalog/coffee-tin/kenya-gichathaini) — от 1570 ₽
 - **Zerno Coffee Roasters** — [СЭТ №8 Без кислинки](https://zerno.spb.ru/coffee/213210389803-set-8-bez-kislinki) — от 1780 ₽
 
-## Изменения этой проверки: +17 / −16
+## Изменения этой проверки: +9 / −21
 
-- ➕ **Caffeine Lab** — [Йемен Удаини Химми](https://caffeinelab.ru/coffee/filter/tproduct/835664773-879324349813-iemen-udaini-himmi) (снова в продаже)
-- ➕ **KANGA** — [Бленд Персик эспрессо 250г](https://www.kanga.ru/catalog/espresso/blend-persik-espresso-250g/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Янки Сиерра Бразилия Кармо-ди-Минас Сантуарио Суль, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-karmo-di-minas-santuario-sul-filtr-200-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Янки Сиерра Эфиопия Иргачефф Арича, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-irgacheff-espresso-200-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Янки Сиерра Мексика Чиапас Соя Ки-Сайя, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-meksika-chiapas-soya-espresso-200-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Янки Сиерра Колумбия Уила Санта Ана, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-uila-santa-ana-filtr-100-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Янки Сиерра Бразилия Минас Жерайс Кашуэйра, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-minas-zherays-kashueyra-filtr-200-gr/) (снова в продаже)
-- ➕ **Specialty.ru (собственная обжарка)** — [Янки Сиерра Бразилия Серрадо Пиберри Мока, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-serrado-espresso-200-gr/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Боливия Самайпата пакамара](https://theweldercatherine.ru/catalog/dlya_filtra/boliviya_samaypata_pakamara/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Руанда Кизибере Хилл](https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/) (снова в продаже)
-- ➕ **The Welder Catherine** — [Кения Баричу Готомбоя АА](https://theweldercatherine.ru/catalog/dlya_filtra/keniya_barichu_gotomboya_aa/) (снова в продаже)
-- ➕ **Choose Coffee** — [Бленд / «С Новым кофейным!»](https://www.choosecoffee.ru/main/tproduct/743575945-428054584923-blend-s-novim-kofeinim)
-- ➕ **Botanica Coffee** — [Бленд Спэйс Джем](https://botanicacoffee.ru/blend-space-jam-espresso)
-- ➕ **Botanica Coffee** — [Блокнот бариста](https://botanicacoffee.ru/kenyapages/tproduct/1231299451-215351527122-bloknot-barista) (снова в продаже)
-- ➕ **Bittersweet** — [НОВОГОДНИЙ СЕТ №1](https://bittersweet.coffee/nabori/tproduct/841063217-940354688492-novogodnii-set-1)
-- ➕ **Bittersweet** — [НОВОГОДНИЙ СЕТ №2](https://bittersweet.coffee/nabori/tproduct/841063217-523572901472-novogodnii-set-2)
-- ➕ **Bittersweet** — [НОВОГОДНИЙ СЕТ №3](https://bittersweet.coffee/nabori/tproduct/841063217-553498170543-novogodnii-set-3)
-- ➖ **Bittersweet** — НОВОГОДНИЙ СЕТ №1 (пропал с сайта)
-- ➖ **Bittersweet** — НОВОГОДНИЙ СЕТ №2 (пропал с сайта)
-- ➖ **Bittersweet** — НОВОГОДНИЙ СЕТ №3 (пропал с сайта)
-- ➖ **Botanica Coffee** — Блокнот бариста (пропал с сайта)
-- ➖ **Caffeine Lab** — Бразилия Санта Эдвирхес для фильтра (нет в наличии)
-- ➖ **Fauno Coffee** — Colombia Lulo Bourbon (нет в наличии)
-- ➖ **Fauno Coffee** — Costa Rica Hellen Mora (пропал с сайта)
-- ➖ **KANGA** — Бразилия Серрадо 250 г (пропал с сайта)
-- ➖ **Silky Drum** — Колумбия Гранха Ла Эсперанца, ферма Серро Асуль, гейша хани (пропал с сайта)
-- ➖ **Silky Drum** — Панама Финка Дебора, Эйзер, гейша (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Канга Ростерс Кения Ньери Ичимара АА, фильтр, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Нева Кофе Ростерс Эфиопия Гуджи Гр. 2, фильтр, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Сок Бразилия Минас-Жерайс Де Бом Госто, эспрессо, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Юнат Индонезия Керинчи, фильтр 250 гр. (пропал с сайта)
-- ➖ **Триптих** — Эфиопия Конга (пропал с сайта)
-- ➖ **The Welder Catherine** — Галараствор Эфиопия Бомбе (пропал с сайта)
+- ➕ **Caffeine Lab** — [Китай Тяньюй для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-647475887753-kitai-tyanyui-dlya-filtra)
+- ➕ **Caffeine Lab** — [Эфиопия Бенч Маджи для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-842299371903-efiopiya-bench-madzhi-dlya-filtra)
+- ➕ **Silky Drum** — [Колумбия Гранха Ла Эсперанца, ферма Серро Асуль, гейша хани](https://www.silkydrum.ru/catalog/colombia-cgle-farm-cerro-azul-geisha-honey) (снова в продаже)
+- ➕ **Yankee Sierra** — [Mexica Ki-Saya](https://yankeesierra.ru/catalog/espresso/Mexica-Ki-Saya) (снова в продаже)
+- ➕ **Fauno Coffee** — [Costa Rica Cinnamon](https://fauno.coffee/catalog/costa-rica-cinnamon)
+- ➕ **Fauno Coffee** — [Uganda Mwezi](https://fauno.coffee/catalog/uganda-mwezi)
+- ➕ **Fauno Coffee** — [Kenya Eaagads C](https://fauno.coffee/catalog/kenya-eaagads-c)
+- ➕ **Bolshe Coffee Roasters** — [Африка Микс](https://bolshecoffee.ru/coffee/tproduct/512429115-740610362202-afrika-miks) (снова в продаже)
+- ➕ **Bolshe Coffee Roasters** — [Азия Микс](https://bolshecoffee.ru/coffee/tproduct/512429115-373557395262-aziya-miks) (снова в продаже)
+- ➖ **Bolshe Coffee Roasters** — Декаф (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Особый лот Колумбия Сидра (нет в наличии)
+- ➖ **Bolshe Coffee Roasters** — Эфиопия Эфтах Лалиса (пропал с сайта)
+- ➖ **Choose Coffee** — Кения/ Гитуара АА (пропал с сайта)
+- ➖ **Fauno Coffee** — Colombia Cesar Buesquillo (пропал с сайта)
+- ➖ **Fauno Coffee** — Colombia Lychee (пропал с сайта)
+- ➖ **Fauno Coffee** — Costa Rica Hacienda Sonora (пропал с сайта)
+- ➖ **Fauno Coffee** — Ethiopia Adorsi (пропал с сайта)
+- ➖ **Fauno Coffee** — Ethiopia Balese Dinigu (пропал с сайта)
+- ➖ **Fauno Coffee** — Ethiopia Guji Frehi (пропал с сайта)
+- ➖ **Fauno Coffee** — Ethiopia Hambela (пропал с сайта)
+- ➖ **Fauno Coffee** — Indonesia Jambi (пропал с сайта)
+- ➖ **Fauno Coffee** — Rwanda Nyamasheke (пропал с сайта)
+- ➖ **Fauno Coffee** — Uganda Ruwenzori (пропал с сайта)
+- ➖ **H2O** — Антонио Кустодио де Фария Фильтр, 250 гр (нет в наличии)
+- ➖ **H2O** — Гуджи Фильтр, 250 гр (нет в наличии)
+- ➖ **Mad Heads** — Cкляний сервер ORIGAMI Glass Coffee Server with HARIO (пропал с сайта)
+- ➖ **Torrefacto** — Бразилия фазенда Эсмериль
+Свежеобжаренный кофе (пропал с сайта)
+- ➖ **The Welder Catherine** — Галараствор Кения Тиририка Ндунду АВ (пропал с сайта)
+- ➖ **West 4 Coffee** — Каталог (пропал с сайта)
+- ➖ **West 4 Coffee** — Каталог (пропал с сайта)
