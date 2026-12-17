@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 115,
-  "seconds": 1393.8,
+  "items": 114,
+  "seconds": 1491.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-16T12:09:54+00:00"
+  "at": "2026-12-17T06:21:15+00:00"
  },
  "items": [
   {
@@ -183,46 +183,6 @@
     {
      "weight_g": 1000,
      "price": 3754.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_3/",
-   "name": "Колумбия Рафаэль Айя",
-   "description": "Кофе Колумбия Рафаэль Айя",
-   "image": "https://theweldercatherine.ru/upload/iblock/903/qelv68orl0vvvu5hl6lnnt92ndb6rnux/250g-_1_-_39_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Уила, Ла Флорида",
-    "Сбор урожая": "Март 2025",
-    "Способ обработки": "натуральный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Ла Виргиния",
-    "Обжарка": "фильтр, эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1720.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5159.0,
-     "available": true
-    },
-    {
-     "weight_g": 250,
-     "price": 1720.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5159.0,
      "available": true
     }
    ]
@@ -444,12 +404,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1213.0,
+     "price": 1382.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3639.0,
+     "price": 4146.0,
      "available": true
     }
    ]
@@ -612,12 +572,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1488.0,
+     "price": 1382.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 4464.0,
+     "price": 4146.0,
      "available": true
     }
    ]
@@ -1026,12 +986,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1157.0,
+     "price": 1213.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3470.0,
+     "price": 3639.0,
      "available": true
     }
    ]
@@ -2933,41 +2893,31 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_rafael_ayya_3/",
-   "name": "Колумбия Рафаэль Айя",
-   "description": "Кофе Колумбия Рафаэль Айя",
-   "image": "https://theweldercatherine.ru/upload/iblock/903/qelv68orl0vvvu5hl6lnnt92ndb6rnux/250g-_1_-_39_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_vorka/",
+   "name": "Эфиопия Ворка",
+   "description": "Кофе Эфиопия Ворка",
+   "image": "https://theweldercatherine.ru/upload/iblock/5a0/9yv1ndovbtkfgpee7gyyvrw3h3r5jyf2/Efiopiya-Vorka-250g-_1_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
    "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Уила, Ла Флорида",
-    "Сбор урожая": "Март 2025",
-    "Способ обработки": "натуральный",
+    "Разновидность": "местные разновидности типики",
+    "Регион": "Иргачифф",
+    "Сбор урожая": "Январь 2026",
+    "Способ обработки": "мытый",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Ла Виргиния",
-    "Обжарка": "фильтр, эспрессо"
+    "Ферма": "Оценщик",
+    "Обжарка": "эспрессо"
    },
    "gallery": [],
    "available": true,
    "variants": [
     {
      "weight_g": 250,
-     "price": 1720.0,
+     "price": 1224.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5159.0,
-     "available": true
-    },
-    {
-     "weight_g": 250,
-     "price": 1720.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5159.0,
+     "price": 3673.0,
      "available": true
     }
    ]

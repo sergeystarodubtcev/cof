@@ -3,10 +3,10 @@
   "id": "madheads",
   "platform": "generic",
   "items": 238,
-  "seconds": 271.3,
+  "seconds": 342.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-16T11:58:20+00:00"
+  "at": "2026-12-17T06:10:03+00:00"
  },
  "items": [
   {
@@ -1064,23 +1064,6 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/O068koi28S4",
-   "name": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл",
-   "description": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл|Glass serving kettle Hario BARISTA V60, Volume - 360 ml",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/544/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл / Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 950.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://madheadscoffee.com/p/AINs2EJ3gfm-fd24b57a",
    "name": "Паперові фільтри Hario для пуровера PEGASUS",
    "description": "Паперові фільтри Hario для пуровера PEGASUS|Hario paper filters for PEGASUS pourover",
@@ -1200,7 +1183,24 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/uieEYC8GeaE",
+   "url": "https://madheadscoffee.com/p/gU4sCUEIs8k",
+   "name": "Паперові фільтри Bunn",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/165/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Bunn / Паперові фільтри Bunn",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2219.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/cWy8Yq6YWMG",
    "name": "Керамічний пуровер Hario V60-02",
    "description": "Керамічний пуровер Hario V60-02|Ceramic purover Hario V60-02",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/131/0/large.webp",
@@ -2220,7 +2220,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/UBmwIYn9w0g-7a9de40c",
+   "url": "https://madheadscoffee.com/p/Ts8fLXqEdG4-edc5b5a3",
    "name": "Лонгслів капучіно «Mad cats vol.3»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/258280/0/large.jpg",
@@ -2662,7 +2662,7 @@
    ]
   },
   {
-   "url": "https://madheadscoffee.com/p/I2WDWDE1u6E-7d6ca571",
+   "url": "https://madheadscoffee.com/p/GiIAWQSbDI8-fcd9632f",
    "name": "Футболка біла «Take it easy»",
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/163779/0/large.jpg",

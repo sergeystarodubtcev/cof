@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 100,
-  "seconds": 2089.0,
+  "seconds": 2258.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-16T12:22:05+00:00"
+  "at": "2026-12-17T06:34:32+00:00"
  },
  "items": [
   {
@@ -2270,6 +2270,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/china-simao-gr1/",
    "name": "Симао Меллоу 200 гр",
    "description": "",
@@ -2316,23 +2333,6 @@
     {
      "weight_g": null,
      "price": 590.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
-   "name": "Гватемала Пампохила (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
      "available": true
     }
    ]
@@ -2661,23 +2661,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-supremo/",
-   "name": "Супремо 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/2cb/bnyw8xbrzmi2hvh9eq0h1bjwwntqkb9g.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 698.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/mexico-chyapas/",
    "name": "Мексика Чьяпас 250 гр",
    "description": "",
@@ -2690,6 +2673,23 @@
     {
      "weight_g": 250,
      "price": 675.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-supremo/",
+   "name": "Супремо 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/2cb/bnyw8xbrzmi2hvh9eq0h1bjwwntqkb9g.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 698.0,
      "available": true
     }
    ]

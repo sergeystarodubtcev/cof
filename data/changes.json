@@ -26932,5 +26932,376 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-17T06:35:41+00:00",
+  "added": [
+   {
+    "id": "ccabd7dd2f36",
+    "roaster": "caffeinelab",
+    "name": "Колумбия Пачамама для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-526769248093-kolumbiya-pachamama-dlya-espresso",
+    "back": false
+   },
+   {
+    "id": "d264c963f06c",
+    "roaster": "caffeinelab",
+    "name": "Колумбия Пачамама для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-684765227943-kolumbiya-pachamama-dlya-filtra",
+    "back": false
+   },
+   {
+    "id": "bff3a6a10146",
+    "roaster": "caffeinelab",
+    "name": "Руанда Ньякибанда для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-389184685503-ruanda-nyakibanda-dlya-espresso",
+    "back": false
+   },
+   {
+    "id": "b82feaaba345",
+    "roaster": "torrefacto",
+    "name": "Бразилия фазенда Эсмериль\nСвежеобжаренный кофе",
+    "url": "https://www.torrefacto.ru/catalog/roasted/brazil-fazenda-esmeril/",
+    "back": true
+   },
+   {
+    "id": "38c0ef268b91",
+    "roaster": "h2o",
+    "name": "Уила Кондор Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_kolumbiya_uila_kondor_filtr_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "ace368c68b76",
+    "roaster": "fauno",
+    "name": "Colombia Cesar Buesquillo",
+    "url": "https://fauno.coffee/catalog/colombia-cesar-buesqillo",
+    "back": true
+   },
+   {
+    "id": "cefcf094e6b6",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Кения Ньери Гичатаини, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-neri-gichataini-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "eed18db115ec",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Кения Киамбу Каринга, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-kiambu-karinga-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "d481421fd212",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Кения Ньери Тирику, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-neri-tiriku-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "eefa08e7a1ba",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Кения Киамбу Мтаро, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-kiambu-mtaro-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "943ad97a1529",
+    "roaster": "specialtyru",
+    "name": "Микале Кения Кириньяга Кабингара AB, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-keniya-kirinyaga-kabingara-ab-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "06cbc123ce86",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Серра-да-Мантикейра Рио-Верде, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-serra-da-mantikeyra-rio-verde-espresso-200-gr/",
+    "back": false
+   },
+   {
+    "id": "a2533084b4bc",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Колумбия Киндио Ла Дивиса, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-kindio-la-divisa-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "bf3ff7600640",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Йемен Хараз, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-yemen-kharaz-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "47d8fda54b8a",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Эфиопия Гуджи Адола, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-gudzhi-adola-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "1ea34d7c6e5a",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Колумбия Уила Санта Ана натуральная анаэробная, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-uila-santa-ana-naturalnaya-anaerobnaya-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "c22f1d6cdbab",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Эфиопия Иргачефф Акация, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-irgacheff-akatsiya-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "29d6a5e03198",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Бразилия Минас Жерайс Эспиньо, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-minas-zherays-espino-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "4c2dd0436d6a",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Руанда Карисимби, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-ruanda-karisimbi-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "e7299322c094",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Индонезия Ява Бондовосо Клунчинг, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-indoneziya-yava-bondovoso-klunching-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "1bd5fc7564ba",
+    "roaster": "specialtyru",
+    "name": "Микале Панама Чирики Джозеф Бродски Термолик, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-panama-chiriki-dzhozef-brodski-termolik-filtr-100-gr/",
+    "back": true
+   },
+   {
+    "id": "ed0127a63f35",
+    "roaster": "specialtyru",
+    "name": "Микале Панама Чирики Джозеф Бродски Криолик Фолио, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-panama-chiriki-dzhozef-brodski-kriolik-folio-filtr-100-gr/",
+    "back": true
+   },
+   {
+    "id": "4eff4b50e357",
+    "roaster": "specialtyru",
+    "name": "Микале Китай Юньнань Хуангуан, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kitay-yunnan-khuanguan-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "d19fe6cdcb2a",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму с мятой, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-s-myatoy-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "86e20a34cb0c",
+    "roaster": "specialtyru",
+    "name": "Микале Гватемала Декаф, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-gvatemala-dekaf-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "0756c1bf9a54",
+    "roaster": "specialtyru",
+    "name": "Микале Уганда Касесе Мвези, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-uganda-kasese-mvezi-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "71a6c83786f4",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Бобы тонка, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-boby-tonka-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "9c15144c6ca0",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Минас-Жерайс с кардамоном и малиной, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-minas-zherays-s-kardamonom-i-malinoy-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "0e3a038ba322",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Минас-Жерайс с соком вишни, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-minas-zherays-s-sokom-vishni-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "a1b03d9f985c",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Колумбия Уила Ла Юнион Гейша, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-uila-la-yunion-geysha-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "085f51f02e0a",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму Спайси черри, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-spaysi-cherri-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "fe7bc649e378",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Малави Чипале Ньяса, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-malavi-chipale-nyasa-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "8d792877d604",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Руанда Гатсибо Гитоки, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-ruanda-gatsibo-gitoki-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "17aa5fdf2af8",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Йемен Хараз, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-yemen-kharaz-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "70380db3445f",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Руанда Карисимби, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-ruanda-karisimbi-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "95f77d267cd3",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Малави Чипале Ньяса, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-malavi-chipale-nyasa-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "d9730566195a",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму с мятой, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-s-myatoy-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "88257ccbac66",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму с яблоком фуджи, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-s-yablokom-fudzhi-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "cbbccb980f05",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Минас-Жерайс с кардамоном и малиной, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-minas-zherays-s-kardamonom-i-malinoy-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "1fff2b0b3301",
+    "roaster": "specialtyru",
+    "name": "Микале Гватемала Декаф, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-gvatemala-dekaf-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "2cdd8866f504",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Бобы тонка, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-boby-tonka-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "bc1d47551010",
+    "roaster": "bolshe",
+    "name": "Декаф",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-750635329783-dekaf",
+    "back": true
+   },
+   {
+    "id": "bed855b4387b",
+    "roaster": "welder",
+    "name": "Эфиопия Ворка",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_vorka/",
+    "back": false
+   },
+   {
+    "id": "28c4bb6d0da5",
+    "roaster": "botanica",
+    "name": "Уганда Мвези",
+    "url": "https://botanicacoffee.ru/uganda-mwezi",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "2fcbb30fa313",
+    "roaster": "caffeinelab",
+    "name": "Кения АА Гитура под фильтр",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-153034318892-keniya-aa-gitura-pod-filtr",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "4dfc79163a2b",
+    "roaster": "specialtyru",
+    "name": "Канга Ростерс Эфиопия Иергачифф Думерсо, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kanga-rosters-efiopiya-iergachiff-dumerso-filtr-250-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "cd500d7ee2b9",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Колумбия Дулима, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-kolumbiya-dulima-filtr-200-g/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "f38666117766",
+    "roaster": "specialtyru",
+    "name": "Нефть Бразилия Карму-да-Кашуэйра Флавио Рейс, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-braziliya-karmu-da-kashueyra-flavio-reys-filtr-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "8dc0151bf85a",
+    "roaster": "triptych",
+    "name": "Пик ТРИПТИХ",
+    "url": "https://triptychcoffee.com/pik/tproduct/376264121223-pik-triptih",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "dd0122a61f96",
+    "roaster": "welder",
+    "name": "Колумбия Рафаэль Айя",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_3/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "55b150151795",
+    "roaster": "welder",
+    "name": "Колумбия Рафаэль Айя",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_rafael_ayya_3/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "010b4869bd09",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/kolumbiya-gabriel-valensiya-i-rubi-bastidas",
+    "reason": "нет в наличии"
+   }
+  ]
  }
 ]
