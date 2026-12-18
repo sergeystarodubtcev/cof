@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 100,
-  "seconds": 2258.7,
+  "seconds": 1704.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-17T06:34:32+00:00"
+  "at": "2026-12-18T05:56:41+00:00"
  },
  "items": [
   {
@@ -547,7 +547,7 @@
   {
    "url": "https://nevacoffee.ru/catalog/podarochnye-nabory/novogodniy-nabor-100-arabika/",
    "name": "Подарочный набор «100% Арабика»",
-   "description": "Колумбия Супремо ↗ — 150 г\n Африканское сафари ↗ — 150 г\n Эфиопия Гуджи 4 ↗ — 150 г\n Бразилия Суль де Минас ↗ — 150 г\n Вес набора: 600 г.\n Нажмите на название кофе, чтобы узнать о нём больше.\n Карточка откроется в новой вкладке.",
+   "description": "Колумбия Супремо ↗ — 150 г\n Африканское сафари ↗ — 150 г\n Эфиопия Гуджи ↗ — 150 г\n Бразилия Суль де Минас ↗ — 150 г\n Вес набора: 600 г.\n Нажмите на название кофе, чтобы узнать о нём больше.\n Карточка откроется в новой вкладке.",
    "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/eb9/ud72p99pmdqy8m1fty0h4dyttdaqn1uc.webp",
    "category": "Главная / Главная / Каталог / Каталог / Подарочные наборы / Подарочные наборы / Подарочный набор «100% Арабика»",
    "specs": {},
@@ -2712,23 +2712,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/regular/",
-   "name": "Regular 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/920/2000_2000_140cd750bba9870f18aada2478b24840a/xxjb6m2al4zb5e9vkmxlfozswokxgf93.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 573.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/african-safari/",
    "name": "Африканское Сафари 200гр",
    "description": "",
@@ -2741,6 +2724,23 @@
     {
      "weight_g": 200,
      "price": 528.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/regular/",
+   "name": "Regular 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/920/2000_2000_140cd750bba9870f18aada2478b24840a/xxjb6m2al4zb5e9vkmxlfozswokxgf93.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 573.0,
      "available": true
     }
    ]

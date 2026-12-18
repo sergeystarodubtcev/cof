@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 459,
-  "seconds": 1471.3,
+  "items": 460,
+  "seconds": 1255.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-17T06:19:21+00:00"
+  "at": "2026-12-18T05:47:35+00:00"
  },
  "items": [
   {
@@ -12039,14 +12039,14 @@
    "url": "https://shop.tastycoffee.ru/coffee/espresso-guatemala-lapila",
    "name": "Гватемала Ла Пила",
    "description": "Кофе Гватемала Ла Пила при покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Кофе Гватемала в зернах - Сладкий кофе со вкусом жёлтой груши, малины, изюма и молочного шоколада",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack7/esp-micro/guatemala-la-pila-250-2.png",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack10/espresso_micro/espresso-guatemala-lapila-025.png",
    "category": "",
    "specs": {
     "Степень обжарки": "эспрессо",
     "Регион": "Фрайжанес",
-    "Способ обработки": "натуральный фанки",
+    "Способ обработки": "хани",
     "Высота произрастания": "1700 м",
-    "Урожай": "2022",
+    "Урожай": "2023",
     "Разновидность": "бурбон"
    },
    "gallery": [],
@@ -12054,12 +12054,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 769.0,
+     "price": 939.0,
      "available": false
     },
     {
      "weight_g": 1000,
-     "price": 2609.0,
+     "price": 3189.0,
      "available": false
     }
    ]
@@ -12603,6 +12603,35 @@
     {
      "weight_g": 1000,
      "price": 3869.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/kenya-ndiaini",
+   "name": "Кения Ндиаини",
+   "description": "Купить кофе Кения Ндиаини в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-ndiaini-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Ньери",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1800–1900 м",
+    "Урожай": "2025",
+    "Разновидность": "Batian, Ruiru 11, SL28, SL34"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 999.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3399.0,
      "available": false
     }
    ]
