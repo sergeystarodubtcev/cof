@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 461,
-  "seconds": 1344.6,
+  "items": 460,
+  "seconds": 1173.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-19T05:38:21+00:00"
+  "at": "2026-12-20T05:24:09+00:00"
  },
  "items": [
   {
@@ -977,35 +977,6 @@
     {
      "weight_g": 1000,
      "price": 3569.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/peru-geisha-teresa-livake",
-   "name": "Перу Гейша Тереса Ливаке",
-   "description": "Перу Гейша Тереса Ливаке, мытый — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/peru-geisha-teresa-livake-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Кахамарка",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1800 м",
-    "Урожай": "2026",
-    "Разновидность": "гейша"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1899.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 6459.0,
      "available": true
     }
    ]

@@ -28388,5 +28388,89 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-20T05:39:15+00:00",
+  "added": [
+   {
+    "id": "4a90ee1b6e47",
+    "roaster": "silkydrum",
+    "name": "Тайвань Лао-К Гейша Кофе Эстейт, гейша натуральная",
+    "url": "https://silkydrum.ru/catalog/lao-k-gesha-coffee-estate",
+    "back": false
+   },
+   {
+    "id": "3448cded3bd8",
+    "roaster": "silkydrum",
+    "name": "Отличная чашечка Silky Drum",
+    "url": "https://silkydrum.ru/tproduct/573997141-962025768793-otlichnaya-chashechka-silky-drum",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "ab4281e2b880",
+    "roaster": "bolshe",
+    "name": "Бразилия конилон Сидней да Сильва",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-939425281222-braziliya-konilon-sidnei-da-silva",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "33863724e6f1",
+    "roaster": "silkydrum",
+    "name": "Отличная чашечка Silky Drum",
+    "url": "https://silkydrum.ru/catalog/silky-drum-cupping-spoon/tproduct/2323030771-962025768793-otlichnaya-chashechka-silky-drum",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "184c0d9bb60e",
+    "roaster": "specialtyru",
+    "name": "Нефть х Bugulma Premium Edition, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-kh-bugulma-premium-edition-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "0c70776f7305",
+    "roaster": "specialtyru",
+    "name": "Сок Эфиопия Гуджи Оромия Воллага Анфило, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-efiopiya-gudzhi-oromiya-vollaga-anfilo-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "55704df3af82",
+    "roaster": "specialtyru",
+    "name": "Триптих Колумбия Рохас, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-kolumbiya-rokhas-filtr-100-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b2c12b4c2090",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Бразилия Серрадо Пиберри Мока, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-serrado-espresso-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "2573fbb87015",
+    "roaster": "tasty",
+    "name": "Перу Гейша Тереса Ливаке",
+    "url": "https://shop.tastycoffee.ru/coffee/peru-geisha-teresa-livake",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5c1fe78c30a8",
+    "roaster": "welder",
+    "name": "Кения Баричу Готомбоя АА",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_barichu_gotomboya_aa/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "78acf8c093e0",
+    "roaster": "yankeesierra",
+    "name": "Kenya Gichathaini",
+    "url": "https://yankeesierra.ru/catalog/filter/Kenya-Gichathaini",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]
