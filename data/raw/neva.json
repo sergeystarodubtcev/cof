@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 92,
-  "seconds": 1983.1,
+  "seconds": 1271.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-20T05:39:15+00:00"
+  "at": "2026-12-21T06:05:59+00:00"
  },
  "items": [
   {
@@ -2096,23 +2096,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/glintveyn-blend/",
-   "name": "Глинтвейн Бленд",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/65b/r6e0lxjyag4f35en0ywc6ntu0f5j9j7c.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 620.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/avtorskaya-smes/",
    "name": "Авторская смесь 0,25",
    "description": "",
@@ -2130,6 +2113,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/glintveyn-blend/",
+   "name": "Глинтвейн Бленд",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/65b/r6e0lxjyag4f35en0ywc6ntu0f5j9j7c.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 620.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/china-simao-gr1/",
    "name": "Симао Меллоу 200 гр",
    "description": "",
@@ -2142,23 +2142,6 @@
     {
      "weight_g": 200,
      "price": 534.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
-   "name": "Гватемала Пампохила (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
      "available": true
     }
    ]
@@ -2193,6 +2176,23 @@
     {
      "weight_g": null,
      "price": 1262.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 685.0,
      "available": true
     }
    ]

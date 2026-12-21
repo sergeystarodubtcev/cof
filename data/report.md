@@ -1,20 +1,20 @@
-# Обновление каталога 2026-12-20T05:39:15+00:00
+# Обновление каталога 2026-12-21T06:05:59+00:00
 
-Товаров: 1818, лотов у ≥2 обжарщиков: 145
+Товаров: 1813, лотов у ≥2 обжарщиков: 144
 
 ## Обжарщики
 
 | Обжарщик | Платформа | Товаров | Статус |
 |---|---|---|---|
-| Tasty Coffee | generic | 100 | ok |
+| Tasty Coffee | generic | 99 | ok |
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
 | СОК — студия обжарки кофе | bitrix+generic | 47 | ok |
 | Триптих | tilda | 36 | ok |
-| Caffeine Lab | tilda | 38 | ok |
+| Caffeine Lab | tilda | 36 | ok |
 | HQ! coffee | woocommerce+generic | 0 | нет данных |
 | KOF | unreachable | 0 | нет данных |
 | Roastberry | generic | 0 | нет данных |
-| Silky Drum | tilda | 46 | ok |
+| Silky Drum | tilda | 45 | ok |
 | Submarine | unreachable | 0 | нет данных |
 | Atlas Coffee | unreachable | 0 | нет данных |
 | Torrefacto | bitrix+generic | 529 | ok |
@@ -26,15 +26,15 @@
 | KANGA | generic | 41 | ok |
 | H2O | unreachable | 120 | старые данные |
 | Fauno Coffee | tilda | 32 | ok |
-| Stereo Coffee | tilda | 47 | ok |
+| Stereo Coffee | tilda | 46 | ok |
 | Specialty.ru (собственная обжарка) | bitrix+generic | 258 | ok |
-| Bolshe Coffee Roasters | tilda | 66 | ok |
+| Bolshe Coffee Roasters | tilda | 67 | ok |
 | Zerno Coffee Roasters | tilda | 46 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
 | The Welder Catherine | bitrix+generic | 76 | ok |
 | Neva Coffee Roasters | bitrix+generic | 65 | ok |
 | Choose Coffee | tilda | 30 | ok |
-| West 4 Coffee | generic | 25 | ok |
+| West 4 Coffee | generic | 24 | ok |
 | Lebo | tilda | 35 | ok |
 | QQ Coffee | generic | 0 | скрыт: данные устарели |
 | Botanica Coffee | tilda | 61 | ok |
@@ -47,14 +47,15 @@
 | Mad Heads | generic | 8 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (166)
+## Новые лоты (163)
 
 - **Bolshe Coffee Roasters** — [0% арабика](https://bolshecoffee.ru/coffee/tproduct/512384010-695076694423-0-arabika) — от 503 ₽
 - **Bolshe Coffee Roasters** — [Гватемала Ла Лагуна Перископ](https://bolshecoffee.ru/coffee/tproduct/512406604-669282699193-gvatemala-la-laguna-periskop) — от 998 ₽
 - **Bolshe Coffee Roasters** — [Гватемала Эрнандес Перископ](https://bolshecoffee.ru/coffee/tproduct/721156284-432678904863-gvatemala-ernandes-periskop) — от 986 ₽
 - **Bolshe Coffee Roasters** — [Как раньше только лучше](https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe) — от 942 ₽
-- **Bolshe Coffee Roasters** — [Мексика Дона Дуглас](https://bolshecoffee.ru/coffee/tproduct/721156284-326737587493-meksika-dona-duglas) — от 907 ₽
 - **Bolshe Coffee Roasters** — [Мексика Дона Дуглас](https://bolshecoffee.ru/coffee/tproduct/721156284-999081278643-meksika-dona-duglas) — от 4427 ₽
+- **Bolshe Coffee Roasters** — [Мексика Дона Дуглас](https://bolshecoffee.ru/coffee/tproduct/721156284-326737587493-meksika-dona-duglas) — от 907 ₽
+- **Bolshe Coffee Roasters** — [Не трогай, это на Новый Год](https://bolshecoffee.ru/coffee/tproduct/512384010-587778863973-ne-trogai-eto-na-novii-god) — от 232 ₽
 - **Bolshe Coffee Roasters** — [Руанда Ньяругенге](https://bolshecoffee.ru/coffee/tproduct/721156284-508581612563-ruanda-nyarugenge) — от 3047 ₽
 - **Bolshe Coffee Roasters** — [Руанда Ньяругенге](https://bolshecoffee.ru/coffee/tproduct/721156284-733268388203-ruanda-nyarugenge) — от 661 ₽
 - **Bolshe Coffee Roasters** — [Уганда Кигези](https://bolshecoffee.ru/coffee/tproduct/721156284-986088471013-uganda-kigezi) — от 4777 ₽
@@ -68,9 +69,6 @@
 - **Botanica Coffee** — [Эфиопия Гуджи](https://botanicacoffee.ru/ethiopiaGuji) — от 905 ₽
 - **Botanica Coffee** — [Эфиопия Иргачифф](https://botanicacoffee.ru/yirgacheffe) — от 610 ₽
 - **Caffeine Lab** — [Китай Тяньюй для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-647475887753-kitai-tyanyui-dlya-filtra) — от 1210 ₽
-- **Caffeine Lab** — [Колумбия Л4 Эль Вергель для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-693364182203-kolumbiya-l4-el-vergel-dlya-filtra) — от 1205 ₽
-- **Caffeine Lab** — [Колумбия Пачамама для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-684765227943-kolumbiya-pachamama-dlya-filtra) — от 999 ₽
-- **Caffeine Lab** — [Колумбия Пачамама для эспрессо](https://caffeinelab.ru/coffee/espresso/tproduct/834531917-526769248093-kolumbiya-pachamama-dlya-espresso) — от 999 ₽
 - **Caffeine Lab** — [Руанда Ньякибанда для эспрессо](https://caffeinelab.ru/coffee/espresso/tproduct/834531917-389184685503-ruanda-nyakibanda-dlya-espresso) — от 780 ₽
 - **Caffeine Lab** — [Эфиопия Бенч Маджи для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-842299371903-efiopiya-bench-madzhi-dlya-filtra) — от 1135 ₽
 - **Camera Obscura** — [Йемен Supernatural, 150 г](https://camcoffee.ru/yemen_supernatural) — от 3000 ₽
@@ -94,7 +92,6 @@
 - **Mad Heads** — [Kii Kirinyaga AA *GUR COLLAB](https://madheadscoffee.com/p/HwToMp24M28-97281ad5) — от 596 ₽
 - **Silky Drum** — [Индонезия Ачех Гайо](https://www.silkydrum.ru/catalog/indonesia-aceh-gayo-natural) — от 990 ₽
 - **Silky Drum** — [Отличная чашечка Silky Drum](https://silkydrum.ru/tproduct/573997141-962025768793-otlichnaya-chashechka-silky-drum) — от 1690 ₽
-- **Silky Drum** — [Панама Финка Дебора, Эйзер, гейша](https://silkydrum.ru/catalog/finca-deborah-aether) — от 6900 ₽
 - **Silky Drum** — [Панама Финка Дебора, Эйрил, гейша](https://www.silkydrum.ru/catalog/finca-deborah-aril-geisha) — от 3600 ₽
 - **Silky Drum** — [Тайвань Лао-К Гейша Кофе Эстейт, гейша натуральная](https://silkydrum.ru/catalog/lao-k-gesha-coffee-estate) — от 3590 ₽
 - **СОК — студия обжарки кофе** — [НЕ ТРОГАЙ-ЭТО НА НОВЫЙ ГОД](https://sok.coffee/catalog/kofe/kofe_dlya_filtra/ne_trogay_eto_na_novyy_god/) — от 1250 ₽
@@ -216,16 +213,12 @@
 - **Zerno Coffee Roasters** — [Новогодний СЭТ](https://zerno.spb.ru/coffee/922477231583-novogodnii-set) — от 2715 ₽
 - **Zerno Coffee Roasters** — [СЭТ №8 Без кислинки](https://zerno.spb.ru/coffee/213210389803-set-8-bez-kislinki) — от 1780 ₽
 
-## Изменения этой проверки: +2 / −9
+## Изменения этой проверки: +1 / −6
 
-- ➕ **Silky Drum** — [Тайвань Лао-К Гейша Кофе Эстейт, гейша натуральная](https://silkydrum.ru/catalog/lao-k-gesha-coffee-estate)
-- ➕ **Silky Drum** — [Отличная чашечка Silky Drum](https://silkydrum.ru/tproduct/573997141-962025768793-otlichnaya-chashechka-silky-drum) (снова в продаже)
-- ➖ **Bolshe Coffee Roasters** — Бразилия конилон Сидней да Сильва (нет в наличии)
-- ➖ **Silky Drum** — Отличная чашечка Silky Drum (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Нефть х Bugulma Premium Edition, эспрессо, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Сок Эфиопия Гуджи Оромия Воллага Анфило, эспрессо, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Колумбия Рохас, фильтр, 100 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Янки Сиерра Бразилия Серрадо Пиберри Мока, эспрессо, 200 г (нет в наличии)
-- ➖ **Tasty Coffee** — Перу Гейша Тереса Ливаке (пропал с сайта)
-- ➖ **The Welder Catherine** — Кения Баричу Готомбоя АА (пропал с сайта)
-- ➖ **Yankee Sierra** — Kenya Gichathaini (пропал с сайта)
+- ➕ **Bolshe Coffee Roasters** — [Не трогай, это на Новый Год](https://bolshecoffee.ru/coffee/tproduct/512384010-587778863973-ne-trogai-eto-na-novii-god)
+- ➖ **Caffeine Lab** — Колумбия Пачамама для фильтра (нет в наличии)
+- ➖ **Caffeine Lab** — Колумбия Пачамама для эспрессо (нет в наличии)
+- ➖ **Silky Drum** — Панама Финка Дебора, Эйзер, гейша (пропал с сайта)
+- ➖ **Stereo Coffee** — Колумбия Розовый бурбон (нет в наличии)
+- ➖ **Tasty Coffee** — Колумбия Пакамара Лас-Брисас (пропал с сайта)
+- ➖ **West 4 Coffee** — Каталог (пропал с сайта)

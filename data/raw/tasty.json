@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 460,
-  "seconds": 1173.4,
+  "seconds": 741.5,
   "ok": true,
   "error": null,
-  "at": "2026-12-20T05:24:09+00:00"
+  "at": "2026-12-21T05:55:38+00:00"
  },
  "items": [
   {
@@ -2299,30 +2299,6 @@
     "Высота произрастания": "1800 м",
     "Урожай": "2026",
     "Разновидность": "вуш-вуш"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 100,
-     "price": 869.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/colombia-pacamara-las-brisas",
-   "name": "Колумбия Пакамара Лас-Брисас",
-   "description": "Колумбия Пакамара Лас-Брисас, натуральный — купить свежеобжаренный кофе для фильтра. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/competition/colombia-pacamara-las-brisas.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Уила, Асеведо",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "1800 м",
-    "Урожай": "2026",
-    "Разновидность": "пакамара"
    },
    "gallery": [],
    "available": true,
@@ -12613,6 +12589,35 @@
     {
      "weight_g": 1000,
      "price": 3939.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-costa-rica-la-rotonda",
+   "name": "Коста-Рика Ла Ротонда",
+   "description": "Кофе Коста-Рика Ла Ротонда в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/espresso_micro/mockups/espresso-costa-rica-la-rotonda-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Тарразу",
+    "Способ обработки": "натуральный",
+    "Высота произрастания": "1700 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1129.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3839.0,
      "available": false
     }
    ]

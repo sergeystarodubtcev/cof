@@ -28472,5 +28472,61 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-21T06:05:59+00:00",
+  "added": [
+   {
+    "id": "39afd760bb84",
+    "roaster": "bolshe",
+    "name": "Не трогай, это на Новый Год",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-587778863973-ne-trogai-eto-na-novii-god",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "d264c963f06c",
+    "roaster": "caffeinelab",
+    "name": "Колумбия Пачамама для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-684765227943-kolumbiya-pachamama-dlya-filtra",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ccabd7dd2f36",
+    "roaster": "caffeinelab",
+    "name": "Колумбия Пачамама для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-526769248093-kolumbiya-pachamama-dlya-espresso",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "db2d9cac9268",
+    "roaster": "silkydrum",
+    "name": "Панама Финка Дебора, Эйзер, гейша",
+    "url": "https://silkydrum.ru/catalog/finca-deborah-aether",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8ad97d53c848",
+    "roaster": "stereo",
+    "name": "Колумбия Розовый бурбон",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-781086944283-kolumbiya-rozovii-burbon",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "53520cf3b723",
+    "roaster": "tasty",
+    "name": "Колумбия Пакамара Лас-Брисас",
+    "url": "https://shop.tastycoffee.ru/coffee/colombia-pacamara-las-brisas",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ed752f8639ec",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/ruanda-nyamashike-hills",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]
