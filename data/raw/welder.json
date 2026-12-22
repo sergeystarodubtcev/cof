@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 112,
-  "seconds": 677.4,
+  "items": 110,
+  "seconds": 1191.6,
   "ok": true,
   "error": null,
-  "at": "2026-12-21T05:55:53+00:00"
+  "at": "2026-12-22T07:07:04+00:00"
  },
  "items": [
   {
@@ -857,31 +857,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_kennet_madrigal/",
-   "name": "Коста-Рика Кеннет Мадригаль",
-   "description": "Кофе Коста-Рика Кеннет Мадригаль",
-   "image": "https://theweldercatherine.ru/upload/iblock/655/z42or9gbw046r929yocl4b3zz8v33jmb/250g-_1_-_77_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "катуаи",
-    "Регион": "Тарразу",
-    "Сбор урожая": "Март 2026",
-    "Способ обработки": "Натуральный, 8 дней анаэробной ферментации",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Ферма “La Familia”",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1545.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/gonduras_ksinakla/",
    "name": "Гондурас Ксинакла",
    "description": "Кофе Гондурас Ксинакла",
@@ -1448,28 +1423,6 @@
     {
      "weight_g": null,
      "price": 625.5,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_efiopiya_vorka/",
-   "name": "Галараствор Эфиопия Ворка",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Эфиопия Ворка\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/904/blac8qv5eiei0p4h4l8t0w4k2jxq71ll/Mokap-korobka-gala11.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
-   "specs": {
-    "Разновидность": "местные разновидности типики",
-    "Регион": "Иргачифф",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
      "available": true
     }
    ]

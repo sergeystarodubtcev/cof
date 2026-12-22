@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 92,
-  "seconds": 1271.7,
+  "seconds": 1897.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-21T06:05:59+00:00"
+  "at": "2026-12-22T07:19:22+00:00"
  },
  "items": [
   {
@@ -2691,6 +2691,23 @@
    ]
   },
   {
+   "url": "https://nevacoffee.ru/catalog/coffee/kenya-ab/",
+   "name": "Кения АБ 200 гр",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/21d/2000_2000_140cd750bba9870f18aada2478b24840a/24037f0m5qijap3sbea8zh2mzscl0wrq.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 600.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://nevacoffee.ru/catalog/coffee/brazil-sul-de-minas-temnaya/",
    "name": "Бразилия Суль де Минас Темная 200",
    "description": "",
@@ -2788,23 +2805,6 @@
     {
      "weight_g": 250,
      "price": 613.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://nevacoffee.ru/catalog/coffee/kenya-ab/",
-   "name": "Кения АБ 200 гр",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/resize_cache/iblock/21d/2000_2000_140cd750bba9870f18aada2478b24840a/24037f0m5qijap3sbea8zh2mzscl0wrq.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 600.0,
      "available": true
     }
    ]

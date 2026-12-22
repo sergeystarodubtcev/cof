@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 460,
-  "seconds": 741.5,
+  "items": 461,
+  "seconds": 1129.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-21T05:55:38+00:00"
+  "at": "2026-12-22T07:04:40+00:00"
  },
  "items": [
   {
@@ -2095,35 +2095,6 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-ethiopia-gotiti",
-   "name": "Эфиопия Готити",
-   "description": "Эфиопия Готити для эспрессо купить в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/espresso_micro/mockups/espresso-ethiopia-gotiti-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "эспрессо",
-    "Регион": "Кочере",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1900–2000 м",
-    "Урожай": "2024/2025",
-    "Разновидность": "местные"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 999.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3399.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://shop.tastycoffee.ru/coffee/espresso-kenya-nairobi",
    "name": "Кения Найроби",
    "description": "Кения Найроби купить в интернет-магазине Tasty Coffee",
@@ -2306,6 +2277,30 @@
     {
      "weight_g": 100,
      "price": 869.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/yemen-manaha-anaerobic",
+   "name": "Йемен Манаха Анаэробный",
+   "description": "Йемен Манаха Анаэробный, натуральный фанки — купить свежеобжаренный кофе для фильтра в пачках по 100 г. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/limited/yemen-manaha-anaerobic.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Восточный Хараз, Манаха",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "2100 м",
+    "Урожай": "2026",
+    "Разновидность": "удаини"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 100,
+     "price": 1129.0,
      "available": true
     }
    ]
@@ -2567,46 +2562,6 @@
     {
      "weight_g": 250,
      "price": 869.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/dlia-rozkovyx-kofevarok?page=5",
-   "name": "Яркий микролот для эспрессо",
-   "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/dlia-kofemasiny?page=5",
-   "name": "Яркий микролот для эспрессо",
-   "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
      "available": true
     }
    ]
@@ -12618,6 +12573,93 @@
     {
      "weight_g": 1000,
      "price": 3839.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/kenya-marimira",
+   "name": "Кения Маримира",
+   "description": "Купить кофе Кения Маримира в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-marimira-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Муранга",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1500–1600 м",
+    "Урожай": "2025",
+    "Разновидность": "SL28, K7, Ruiru 11, Batian"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1099.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3739.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-esteban-zamora-2025",
+   "name": "Коста-Рика Эстебан Замора",
+   "description": "Коста-Рика Эстебан Замора в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/costa-rica-esteban-zamora-2025-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Брунка",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "1700 м",
+    "Урожай": "2025",
+    "Разновидность": "катуаи"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1139.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3869.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/kenya-ndiaini",
+   "name": "Кения Ндиаини",
+   "description": "Купить кофе Кения Ндиаини в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-ndiaini-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Ньери",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1800–1900 м",
+    "Урожай": "2025",
+    "Разновидность": "Batian, Ruiru 11, SL28, SL34"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 999.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3399.0,
      "available": false
     }
    ]

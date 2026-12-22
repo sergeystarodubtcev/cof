@@ -2,13 +2,165 @@
  "status": {
   "id": "botanica",
   "platform": "tilda",
-  "items": 109,
-  "seconds": 181.5,
+  "items": 108,
+  "seconds": 241.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-21T05:48:59+00:00"
+  "at": "2026-12-22T06:53:29+00:00"
  },
  "items": [
+  {
+   "url": "https://botanicacoffee.ru/yirgacheffe",
+   "name": "Эфиопия Иргачифф",
+   "description": "Cладкий кофе с нотами чёрного чая, сухофруктов, лимона и длительным шоколадным послевкусием",
+   "image": "https://static.tildacdn.com/stor3736-3966-4866-b862-316663313230/55771468.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 610.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/balsamica",
+   "name": "Бленд Бальзамик",
+   "description": "Собственный эксперимент\n: постферментация кофе в бальзаме «Ягермайстер» с добавлением апельсина",
+   "image": "https://static.tildacdn.com/stor3232-3330-4362-b736-643966653231/84673356.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 910.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3660.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/ugandaibanda",
+   "name": "Уганда Ибанда",
+   "description": "Спокойный, сбалансированный лот с нотами яблока, красных ягод, чая, карамели и чайным послевкусием",
+   "image": "https://static.tildacdn.com/stor3833-3932-4335-b239-643134353737/f70dce172d734ea9ca58f2d4fb211bbd.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 800.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3180.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/345600",
+   "name": "Эфиопия Оромия",
+   "description": "Сладкий натуральный кофе с нотами чёрного чая, сухофруктов, лимона",
+   "image": "https://static.tildacdn.com/stor3433-3932-4164-a136-366537303365/85769298.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 721.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2856.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/saopaulo",
+   "name": "Бразилия Сан-Пауло",
+   "description": "Насыщенный кофе с шоколадно-ореховым характером, c нотами фундука",
+   "image": "https://static.tildacdn.com/stor3665-3364-4262-b030-383738663865/70b4352f9b3ada208a327032534fc5a1.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 560.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2280.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/ugandavamala",
+   "name": "Уганда Вамала",
+   "description": "Лот натуральной обработки с нотами цитрусов, молочного шоколада, сливы, нуги и фруктов",
+   "image": "https://static.tildacdn.com/stor3036-3230-4435-b466-366136636138/97258339.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 720.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2845.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/017593",
+   "name": "Гондурас Тукан Верде",
+   "description": "Классический вкусовой профиль. Во вкусе шоколад, орехи, чайное послевкусие",
+   "image": "https://static.tildacdn.com/stor3736-3033-4266-a134-623033373336/86757275.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 875.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3515.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/56",
+   "name": "Бленд Милк",
+   "description": "Бленд Бразилии и робусты из Вьетнама (90/10) с нотами шоколада, сухофруктов и какао",
+   "image": "https://static.tildacdn.com/stor3962-3934-4237-b236-393362353038/63303164.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 630.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2470.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://botanicacoffee.ru/whitespice",
    "name": "Новогодний Уайт Спайс",
@@ -19,20 +171,6 @@
     {
      "weight_g": 180,
      "price": 1100.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/cupping",
-   "name": "Каппинг-набор фильтр-лотов",
-   "description": "9 баночек с фильтр-лотами по 30 грамм для полноценного каппинга и погружения в мир кофе с разными обработками",
-   "image": "https://static.tildacdn.com/stor3133-6464-4565-a362-646637313533/d38e1ca6aa7574b9c7e989e830a34822.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 270,
-     "price": 1790.0,
      "available": true
     }
    ]
@@ -71,158 +209,6 @@
     {
      "weight_g": 1000,
      "price": 15970.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/decaffiltr",
-   "name": "Гватемала Декаф",
-   "description": "Кофе без кофеина с нотами карамели, чернослива, фундука и сладкой выпечки\nсветлая обжарка",
-   "image": "https://static.tildacdn.com/stor6437-3465-4735-a337-323462653365/43168871.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1015.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4105.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/niainikoyash",
-   "name": "Лоукаф Блум",
-   "description": "Лоукаф бленд с пониженным количеством кофеина, нотами тёмных ягод, солода, сухофруктов, изюма, паприки",
-   "image": "https://static.tildacdn.com/stor6339-3733-4339-b438-313333396636/ff44adcd3d2350955bf94827bfccd077.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 905.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3635.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ethiopia-nafkot-admasu-filter",
-   "name": "Эфиопия Нафкот Адмасу",
-   "description": "Яркий, сладкий лот, в букете которого \nноты чёрной смородины, натурального мёда и цветов",
-   "image": "https://static.tildacdn.com/stor6134-6666-4733-a362-396230323461/21acda43ef2d9e097c3e17e4f8ac8509.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1395.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5735.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/indonesia-djeraman-ginting-filter",
-   "name": "Индонезия Джераман Гинтинг",
-   "description": "Тропический профиль с нотами маракуйи и личи, сладостью спелой черешни и цитрусовой искристостью апельсина, c нотами ароматического какао",
-   "image": "https://static.tildacdn.com/stor6131-6361-4932-b064-313966323862/ce5ce12410eec8d0a14087ae6784ae97.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1265.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5185.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/colombia-pitalio",
-   "name": "Колумбия Питалито",
-   "description": "Фруктовая, сладкая сочная чашка с фруктовым профилем и комплексной кислотностью",
-   "image": "https://static.tildacdn.com/stor6536-3931-4539-b630-373635303837/db50a32cca363ba852e17cdce9633978.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1570.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 6490.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/uganda-mwezi",
-   "name": "Уганда Мвези",
-   "description": "Плотный кофе с винной кислотностью и сладким букетом спелой тёмных ягод, сливы и темного шоколада",
-   "image": "https://static.tildacdn.com/stor3566-3637-4233-a131-646538363163/5169c93e7d493f35c9bc0a7ba5b3c65c.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 870.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3480.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/riofrionew",
-   "name": "Гондурас Рио Фрио",
-   "description": "Сладкая плотная чашка натуральной обработки с нотами вина, сухофруктов, ванили, миндаля, белого шоколада",
-   "image": "https://static.tildacdn.com/stor3135-3731-4530-b531-633463373132/9388629f83c27df9972aa857814b7d3d.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1090.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4440.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ruandagako",
-   "name": "Руанда Гако",
-   "description": "Плотный кофе анаэробной ферментации с нотами сливового вина, красного апельсина, ежевики, тёмного шоколада, карамели",
-   "image": "https://static.tildacdn.com/stor3063-3130-4162-b033-633361333462/462d713a051702550926daa7d9e8b12d.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1665.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 6900.0,
      "available": true
     }
    ]
@@ -285,25 +271,6 @@
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/keniangai",
-   "name": "Кения Нгаи",
-   "description": "Кофе анаэробной ферментации с нотами коньяка, ежевичного вина, хурмы, тропиков, жёлтых фруктов",
-   "image": "https://static.tildacdn.com/stor3137-3331-4432-a335-336163366232/84b19304b037aa719c97f6bbeec4f1e8.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1400.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5760.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://botanicacoffee.ru/spice",
    "name": "Колумбия Уайт Спайс",
    "description": "Кофе с ароматом ликёрной конфеты, сливочным телом и нотами изюма, шоколада с ромом, ириски и сухофруктов,сливочным телом",
@@ -323,153 +290,77 @@
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/sidamofilter",
-   "name": "Эфиопия Сидамо",
-   "description": "Сбалансированный кофе мытой обработки с нотами чёрного чая, цветов и лайма\nсветлая обжарка",
-   "image": "https://static.tildacdn.com/stor3935-3661-4364-b765-613661626537/23985699.png",
+   "url": "https://botanicacoffee.ru/keniangai",
+   "name": "Кения Нгаи",
+   "description": "Кофе анаэробной ферментации с нотами коньяка, ежевичного вина, хурмы, тропиков, жёлтых фруктов",
+   "image": "https://static.tildacdn.com/stor3137-3331-4432-a335-336163366232/84b19304b037aa719c97f6bbeec4f1e8.png",
    "available": true,
    "variants": [
     {
      "weight_g": 200,
-     "price": 650.0,
+     "price": 1400.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3020.0,
+     "price": 5760.0,
      "available": true
     }
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/mutetelifilter",
-   "name": "Руанда Мутетели",
-   "description": "Чайный ягодный лот мытой обработки с нотами чёрного чая, цитрусов, смородины и карамели",
-   "image": "https://static.tildacdn.com/stor6438-6133-4136-b532-626431616533/072bf3827d7b06a9441e69556f3593f6.png",
+   "url": "https://botanicacoffee.ru/indonesia-djeraman-ginting-filter",
+   "name": "Индонезия Джераман Гинтинг",
+   "description": "Тропический профиль с нотами маракуйи и личи, сладостью спелой черешни и цитрусовой искристостью апельсина, c нотами ароматического какао",
+   "image": "https://static.tildacdn.com/stor6131-6361-4932-b064-313966323862/ce5ce12410eec8d0a14087ae6784ae97.webp",
    "available": true,
    "variants": [
     {
      "weight_g": 200,
-     "price": 800.0,
+     "price": 1265.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3180.0,
+     "price": 5185.0,
      "available": true
     }
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/el_oso",
-   "name": "Колумбия Эль Осо",
-   "description": "Сбалансированный кофе, в букете которого жёлтые фрукты, карамель, цветы",
-   "image": "https://static.tildacdn.com/stor3361-3337-4433-a539-393566653137/4b6bbb4d7423b20d1e0cab412d05f115.webp",
+   "url": "https://botanicacoffee.ru/colombia-ruby-bastidas-espresso-native",
+   "name": "Колумбия Руби Бастидас",
+   "description": "Сочный тропический профиль с яркими нотами маракуйи, спелого ананаса, дополненный цитрусовой кислинкой и красного вина",
+   "image": "https://static.tildacdn.com/stor6533-3335-4035-b965-646330666161/6e4a8ec34d31f658bb20002a6d5eb550.jpg",
    "available": true,
    "variants": [
     {
      "weight_g": 200,
-     "price": 945.0,
+     "price": 1715.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3815.0,
+     "price": 7105.0,
      "available": true
     }
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/kenya-gicherori",
-   "name": "Кения Гичерори",
-   "description": "Яркий и сочный ягодно-фруктовый профиль с нотами чёрной и красной смородины, малины и граната, цитрусовая кислотность грейпфрута дополняется сладостью красного яблока.",
-   "image": "https://static.tildacdn.com/stor6638-6462-4439-a262-663138343930/ba8e1d28cdaf8026b5283e1508a40aaf.webp",
+   "url": "https://botanicacoffee.ru/ngaiespresso",
+   "name": "Кения Нгаи",
+   "description": "Кофе с нотами коньяка, ежевичного вина, хурмы, тропиков, жёлтых фруктов,",
+   "image": "https://static.tildacdn.com/stor6338-6336-4266-a634-323131633236/c9fd6e08633edc464a3d04a0253e21e5.png",
    "available": true,
    "variants": [
     {
      "weight_g": 200,
-     "price": 1260.0,
+     "price": 1400.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 5160.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/kenya-migori-yellow-microlot",
-   "name": "Кения Мигори",
-   "description": "Лот, в букете которого раскрываются цветочные ноты, кедровый орех, мандарин, апельсин и виски",
-   "image": "https://static.tildacdn.com/stor3134-3733-4438-b939-336539646539/abbb619f87f08b10f8f61b9a57e305d2.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1415.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5820.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/kenya-maunt-filter",
-   "name": "Кения Маунт",
-   "description": "Яркий и сочный ягодный профиль с выразительной кислотностью красной смородины и клюквы, цветочными нотами гибискуса, оттенки чёрного чая и сладость тростникового сахара",
-   "image": "https://static.tildacdn.com/stor3264-3564-4439-b138-636635636238/5347a31ad535a146c7eee78b420fd7e0.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 820.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3265.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/supremofilter",
-   "name": "Колумбия Супремо",
-   "description": "В аромате ноты какао и желтых фруктов, во вкусе: желтое яблоко, апельсин, красный чай",
-   "image": "https://static.tildacdn.com/stor3331-3932-4539-b036-303838363765/68effe06843224b6f1d972c0c2962251.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 680.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3320.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/mexico-veracruz-filter",
-   "name": "Мексика Веракрус",
-   "description": "Во вкусе раскрываются ноты карамелизированного сахара, тёмного шоколада, винограда и ванили",
-   "image": "https://static.tildacdn.com/stor3939-3537-4835-b535-363838313362/30e6fca4192d5a511567536828204593.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 805.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3205.0,
+     "price": 5760.0,
      "available": true
     }
    ]
@@ -517,7 +408,7 @@
     {
      "weight_g": null,
      "price": 3000.0,
-     "available": false
+     "available": true
     }
    ]
   },
@@ -555,15 +446,15 @@
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/tproduct/4283152801-989135291653-rastvorimii-kofe-efiopiya-killenso-1-sht",
-   "name": "Растворимый кофе Эфиопия Килленсо — 1 шт",
-   "description": "1 пакетик растворимого спешелти кофе. Ноты красной смородины, зелёного чая и грейпфрута. Цена за один пакетик, не за упаковку.\nРастворимый кофе Эфиопия Килленсо. Один пакетик — удобно попробовать новый формат. Просто добавь воды.\nВо вкусе: красная смородина, зелёный чай и грейпфрут.",
-   "image": "https://static.tildacdn.com/tila6664-6433-4662-a630-633562636163/instant-single-sache.jpg",
+   "url": "https://botanicacoffee.ru/instantephiopia",
+   "name": "Растворимый кофе Эфиопия Килленсо",
+   "description": "6 пакетиков с мытым кофе внутри, который можно заварить за 10 секунд",
+   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
    "available": true,
    "variants": [
     {
      "weight_g": null,
-     "price": 110.0,
+     "price": 730.0,
      "available": true
     }
    ]
@@ -583,6 +474,118 @@
    ]
   },
   {
+   "url": "https://botanicacoffee.ru/instantkenia",
+   "name": "Растворимый кофе Кения Маакиоу",
+   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
+   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 770.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/instantchina",
+   "name": "Растворимый кофе Китай",
+   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
+   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 810.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/instantkarambola",
+   "name": "Растворимый кофе Карамбола",
+   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
+   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 770.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/instantspice",
+   "name": "Растворимый кофе Уайт Спайс",
+   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
+   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 770.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/3in1raspberry-pistachio",
+   "name": "Кофе 3в1: фисташка-малина",
+   "description": "Новый формат — авторский спешелти кофе 3в1.\nСливочный вкус фисташки с ярким малиновым вкусом",
+   "image": "https://static.tildacdn.com/stor6435-6634-4134-a561-643636333439/7422d977ec1023fd16decf3c330a015c.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 630.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/3in1pecans",
+   "name": "Кофе 3в1: кленовый пекан",
+   "description": "Новый формат — авторский спешелти кофе 3в1.\nОреховый, кофейный вкус с нотами жареного пекана и характерной сладостью кленового сиропа",
+   "image": "https://static.tildacdn.com/stor3237-3261-4963-a166-663165346130/d86a8c712b525e0a2029473192389d07.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 630.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/3in1banana-caramel",
+   "name": "Кофе 3в1: банан - солёная карамель",
+   "description": "Новый формат — авторский спешелти кофе 3в1.\nСливочный кофе с мягкими нотами спелого банана и слегка солёной карамели.",
+   "image": "https://static.tildacdn.com/stor3461-3830-4462-b338-633539343034/11a26fb62bfbb85837aa0faf682bc4d9.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 630.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/tproduct/4283152801-989135291653-rastvorimii-kofe-efiopiya-killenso-1-sht",
+   "name": "Растворимый кофе Эфиопия Килленсо — 1 шт",
+   "description": "1 пакетик растворимого спешелти кофе. Ноты красной смородины, зелёного чая и грейпфрута. Цена за один пакетик, не за упаковку.\nРастворимый кофе Эфиопия Килленсо. Один пакетик — удобно попробовать новый формат. Просто добавь воды.\nВо вкусе: красная смородина, зелёный чай и грейпфрут.",
+   "image": "https://static.tildacdn.com/tila6664-6433-4662-a630-633562636163/instant-single-sache.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 110.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://botanicacoffee.ru/shop/tproduct/625737880-547526547032-klubnichnii-ulun",
    "name": "Клубничный улун",
    "description": "Аромат свежей зелени и спелой клубники, травянистые ноты\nс клубничными оттенками. В составе: светлый улун с кусочками клубники и натуральные аромамасла, 150 грамм",
@@ -592,679 +595,6 @@
     {
      "weight_g": null,
      "price": 320.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/page46684515.html",
-   "name": "Бразилия Суль-Де-Минас",
-   "description": "Классический сбалансированный кофе с нотами карамели, орехов, какао, шоколада",
-   "image": "https://static.tildacdn.com/stor6331-3461-4630-b766-366238613534/96773865.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 560.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2600.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/el_osoespresso",
-   "name": "Колумбия Эль Осо",
-   "description": "Сбалансированный кофе, в букете которого жёлтые фрукты, карамель, цветы",
-   "image": "https://static.tildacdn.com/stor3061-3239-4366-a530-386166623035/c9ed0a6d81bc943650dde8411ef13e31.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 945.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3815.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ethiopiaGuji",
-   "name": "Эфиопия Гуджи",
-   "description": "Кофе с нотами сладкого апельсина, спелой малины, цветов, чая с бергамотом, средним обволакивающим телом и чайно-карамельным послевкусием",
-   "image": "https://static.tildacdn.com/stor6330-3331-4436-a662-393665666564/8b0b2a067f7c256c22ad49a58a069216.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 905.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3625.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/mexico-veracruz-espresso",
-   "name": "Мексика Веракрус",
-   "description": "Во вкусе раскрываются ноты карамелизированного сахара, тёмного шоколада, винограда и ванили",
-   "image": "https://static.tildacdn.com/stor3630-3537-4339-a234-623537626235/b34c23a73b4ea7476a81f2b340757e1d.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 805.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3205.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/balsamica",
-   "name": "Бленд Бальзамик",
-   "description": "Собственный эксперимент\n: постферментация кофе в бальзаме «Ягермайстер» с добавлением апельсина",
-   "image": "https://static.tildacdn.com/stor3232-3330-4362-b736-643966653231/84673356.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 910.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3660.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ugandaibanda",
-   "name": "Уганда Ибанда",
-   "description": "Спокойный, сбалансированный лот с нотами яблока, красных ягод, чая, карамели и чайным послевкусием",
-   "image": "https://static.tildacdn.com/stor3833-3932-4335-b239-643134353737/f70dce172d734ea9ca58f2d4fb211bbd.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 800.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3180.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ngaiespresso",
-   "name": "Кения Нгаи",
-   "description": "Кофе с нотами коньяка, ежевичного вина, хурмы, тропиков, жёлтых фруктов,",
-   "image": "https://static.tildacdn.com/stor6338-6336-4266-a634-323131633236/c9fd6e08633edc464a3d04a0253e21e5.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1400.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5760.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/017593",
-   "name": "Гондурас Тукан Верде",
-   "description": "Классический вкусовой профиль. Во вкусе шоколад, орехи, чайное послевкусие",
-   "image": "https://static.tildacdn.com/stor3736-3033-4266-a134-623033373336/86757275.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 875.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3515.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/decafespresso",
-   "name": "Гватемала Декаф",
-   "description": "Сбалансированный кофе с нотами карамели, чернослива, фундука",
-   "image": "https://static.tildacdn.com/stor3736-3966-4866-b862-316663313230/55771468.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1015.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 4105.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/yirgacheffe",
-   "name": "Эфиопия Иргачифф",
-   "description": "Cладкий кофе с нотами чёрного чая, сухофруктов, лимона и длительным шоколадным послевкусием",
-   "image": "https://static.tildacdn.com/stor3736-3966-4866-b862-316663313230/55771468.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 610.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/saopaulo",
-   "name": "Бразилия Сан-Пауло",
-   "description": "Насыщенный кофе с шоколадно-ореховым характером, c нотами фундука",
-   "image": "https://static.tildacdn.com/stor3665-3364-4262-b030-383738663865/70b4352f9b3ada208a327032534fc5a1.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 560.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2280.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/0989",
-   "name": "Бленд Боди Шейп",
-   "description": "Бленд из Бразилии и Гондураса. Насыщенный вкус карамели, миндаля и яблочного пирога",
-   "image": "https://static.tildacdn.com/stor3630-6539-4336-b734-666263663238/19856223.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 820.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3275.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/66",
-   "name": "Бленд Вендинг",
-   "description": "Бленд Бразилии и робусты из Вьетнама (50/50) с нотами какао, горького шоколада и сухофруктов",
-   "image": "https://static.tildacdn.com/stor3439-6163-4933-b265-643364663963/31224113.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 590.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2290.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/56",
-   "name": "Бленд Милк",
-   "description": "Бленд Бразилии и робусты из Вьетнама (90/10) с нотами шоколада, сухофруктов и какао",
-   "image": "https://static.tildacdn.com/stor3962-3934-4237-b236-393362353038/63303164.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 630.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2470.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/supremonew",
-   "name": "Колумбия Супремо",
-   "description": "В аромате ноты какао и желтых фруктов, во вкусе: желтое яблоко, апельсин, красный чай",
-   "image": "https://static.tildacdn.com/stor6330-3331-4436-a662-393665666564/8b0b2a067f7c256c22ad49a58a069216.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 680.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3320.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/345600",
-   "name": "Эфиопия Оромия",
-   "description": "Сладкий натуральный кофе с нотами чёрного чая, сухофруктов, лимона",
-   "image": "https://static.tildacdn.com/stor3433-3932-4164-a136-366537303365/85769298.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 721.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2856.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/9",
-   "name": "Эфиопия Сидамо",
-   "description": "Сочный кофе с нотами клюквы, яблока, шоколада",
-   "image": "https://static.tildacdn.com/stor3339-3563-4437-a334-316531363862/21545136.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 650.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3020.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/07658",
-   "name": "Бленд Амазонс",
-   "description": "Бленд из Бразилии и Колумбии. Аромат косточковых фруктов и шоколада",
-   "image": "https://static.tildacdn.com/stor3266-3630-4839-b464-636331663232/39159851.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 855.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3410.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/55",
-   "name": "Бленд Вери Вери Свит",
-   "description": "Бленд из Бразилии и Эфиопии. Сладкий бленд с нотами тёмных ягод, цитрусовых, шоколада",
-   "image": "https://static.tildacdn.com/stor6335-6531-4137-a363-343535376565/44244571.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 755.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3000.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ugandavamala",
-   "name": "Уганда Вамала",
-   "description": "Лот натуральной обработки с нотами цитрусов, молочного шоколада, сливы, нуги и фруктов",
-   "image": "https://static.tildacdn.com/stor3036-3230-4435-b466-366136636138/97258339.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 720.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2845.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/mutetelirwanda",
-   "name": "Руанда Мутетели",
-   "description": "Чайный ягодный лот мытой обработки с нотами чёрного чая, цитрусов, смородины и карамели",
-   "image": "https://static.tildacdn.com/stor3837-3965-4437-b164-373565656234/d1b191ca9139d9df25c2cba323a41c2b.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 800.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3180.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/ethiopia-nafkot-admasu-espresso",
-   "name": "Эфиопия Нафкот Адмасу",
-   "description": "Яркий, сладкий лот, в букете которого \nноты чёрной смородины, натурального мёда и цветов",
-   "image": "https://static.tildacdn.com/stor3163-3336-4639-b038-616235346236/4a7433f1e4d7b3e1fe5f77b516c823da.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1400.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 5775.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/colombia-ruby-bastidas-espresso-native",
-   "name": "Колумбия Руби Бастидас",
-   "description": "Сочный тропический профиль с яркими нотами маракуйи, спелого ананаса, дополненный цитрусовой кислинкой и красного вина",
-   "image": "https://static.tildacdn.com/stor6533-3335-4035-b965-646330666161/6e4a8ec34d31f658bb20002a6d5eb550.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 1715.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 7105.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/blend-space-jam-espresso",
-   "name": "Бленд Спэйс Джем",
-   "description": "Кофе с нотами пряной выпечки и шоколада, оттенками косточковых фруктов и сочных красных ягод. Сиропистое тело и длительное послевкусие",
-   "image": "https://static.tildacdn.com/stor6533-3335-4035-b965-646330666161/6e4a8ec34d31f658bb20002a6d5eb550.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 800.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3170.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/newyeardrip",
-   "name": "Новогодний подарок с дрипами",
-   "description": "Праздник начинается с чашечки любимого кофе!\nМы подготовили два варианта новогоднего набора. Выбирайте свой и подарите близким немного кофейного волшебства",
-   "image": "https://static.tildacdn.com/stor6333-3237-4234-b336-333531326231/dd9dbfe2ca0a9b094513621877936f88.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 750.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 750.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 750.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/unicdripset",
-   "name": "Большой нетривиальный дрип-набор",
-   "description": "Большой запас дрип-пакетов. Внутри 30 дрипов: два лота анаэробной обработки, по 15 штук каждого",
-   "image": "https://static.tildacdn.com/stor6432-6363-4337-a632-336635623236/51b971ee44852ecb5502aca7639be938.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2580.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/fruitdripset",
-   "name": "Большой фруктовый дрип-набор",
-   "description": "Три фруктовых лота — и целое путешествие по миру спешелти-кофе.\nВ наборе 30 дрипов: по 10 каждого сорта, чтобы не просто попробовать, а распробовать и найти своего фаворита.",
-   "image": "https://static.tildacdn.com/stor6432-6363-4337-a632-336635623236/51b971ee44852ecb5502aca7639be938.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/sweetdripset",
-   "name": "Большой сладкий дрип-набор",
-   "description": "Три сладких лота — и целое путешествие по миру спешелти-кофе.\nВ наборе 30 дрипов: по 10 каждого сорта, чтобы не просто попробовать, а распробовать и найти своего фаворита.",
-   "image": "https://static.tildacdn.com/stor6432-6363-4337-a632-336635623236/51b971ee44852ecb5502aca7639be938.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1990.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripcard",
-   "name": "Дрип-открытка",
-   "description": "Открытка с дрип-пакетом на ваш вкус внутри",
-   "image": "https://static.tildacdn.com/stor3665-6133-4265-b233-383262343432/53121508.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 150.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 150.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripsidamo",
-   "name": "Дрип Эфиопия Сидамо",
-   "description": "Спокойный кофе с нотами черного чая, цветов и лайма\n7 шт.",
-   "image": "https://static.tildacdn.com/stor6465-6639-4533-b963-646636316137/930fe3b5149d7b235fd0714901c835cd.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 590.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 85.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripeloso",
-   "name": "Дрип Колумбия Эль Осо",
-   "description": "Сбалансированный кофе с качественной кислотностью, в букете которого жёлтые фрукты, карамель, цветы\n7 шт.",
-   "image": "https://static.tildacdn.com/stor6563-6234-4563-b234-653861396436/f633c7f73e26e3555e3d184b56e901e3.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 630.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 90.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripkiavamuru",
-   "name": "Дрип Кения Киавамуру",
-   "description": "Яркий ягодный профиль с нотами спелой ежевики, сочного красного яблока и сладкого мускатного винограда, с деликатными оттенками английского виски\n7 шт",
-   "image": "https://static.tildacdn.com/stor6230-3835-4761-a430-633261323736/4037cb66214ae45c9f90511759c51959.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 750.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripsantakanela",
-   "name": "Дрип Колумбия Санта Канела",
-   "description": "Ноты коньяка, ванили и корицы, со сладостью красного яблока, переходящей в оттенки чёрной смородины и лайма. Ноты колы добавляют характерную пряную сладость, а коньячный профиль придаёт вкусу глубину и округлость.\n7 шт",
-   "image": "https://static.tildacdn.com/stor3536-3035-4232-a333-666532373833/e90a59d509bac618e3c583f905854efd.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 690.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripberry",
-   "name": "Дрип Лоукаф Беррис",
-   "description": "Яркий, сбалансированный кофе в букете которого чёрная смородина, клюква, цитрус, тростниковый сахар, чёрный чай\n7 шт",
-   "image": "https://static.tildacdn.com/stor3961-3361-4065-b232-643366326339/516c93d2a7b971c42ec02e7ed216cc23.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 630.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripriofrio",
-   "name": "Дрип Гондурас Рио Фрио",
-   "description": "Сладкая чашка с нотами вина, сухофруктов, ванили, миндаля, белого шоколада\n8 шт",
-   "image": "https://static.tildacdn.com/stor6164-3434-4262-b436-383032393330/f5b501f999493a39265c8546557e01db.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 680.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripdecaf",
-   "name": "Дрип Гватемала Декаф",
-   "description": "Сбалансированный кофе без кофеина с нотами карамели, чернослива, фундука\n7 шт",
-   "image": "https://static.tildacdn.com/stor3731-6433-4666-b332-326230366264/0abf8babe68a85774bd79fa988005b0c.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 620.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 90.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/dripuganda",
-   "name": "Дрип Уганда Мвези",
-   "description": "Плотный кофе с винной кислотностью и сладким букетом спелой тёмных ягод, сливы и темного шоколада\n7шт",
-   "image": "https://static.tildacdn.com/stor3330-3136-4431-b363-663937353136/1e803079ce551f82d08437baa2a5574a.webp",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 550.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 85.0,
      "available": true
     }
    ]
@@ -1438,118 +768,6 @@
    ]
   },
   {
-   "url": "https://botanicacoffee.ru/instantephiopia",
-   "name": "Растворимый кофе Эфиопия Килленсо",
-   "description": "6 пакетиков с мытым кофе внутри, который можно заварить за 10 секунд",
-   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 730.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/instantkenia",
-   "name": "Растворимый кофе Кения Маакиоу",
-   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
-   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 770.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/instantchina",
-   "name": "Растворимый кофе Китай",
-   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
-   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 810.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/instantkarambola",
-   "name": "Растворимый кофе Карамбола",
-   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
-   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 770.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/instantspice",
-   "name": "Растворимый кофе Уайт Спайс",
-   "description": "6 пакетиков с натуральным кофе внутри, который можно заварить за 10 секунд",
-   "image": "https://static.tildacdn.com/stor6465-3762-4837-b530-356432323638/323672474cb94e29273974826b1882f0.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 770.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/3in1raspberry-pistachio",
-   "name": "Кофе 3в1: фисташка-малина",
-   "description": "Новый формат — авторский спешелти кофе 3в1.\nСливочный вкус фисташки с ярким малиновым вкусом",
-   "image": "https://static.tildacdn.com/stor6435-6634-4134-a561-643636333439/7422d977ec1023fd16decf3c330a015c.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 630.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/3in1pecans",
-   "name": "Кофе 3в1: кленовый пекан",
-   "description": "Новый формат — авторский спешелти кофе 3в1.\nОреховый, кофейный вкус с нотами жареного пекана и характерной сладостью кленового сиропа",
-   "image": "https://static.tildacdn.com/stor3237-3261-4963-a166-663165346130/d86a8c712b525e0a2029473192389d07.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 630.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://botanicacoffee.ru/3in1banana-caramel",
-   "name": "Кофе 3в1: банан - солёная карамель",
-   "description": "Новый формат — авторский спешелти кофе 3в1.\nСливочный кофе с мягкими нотами спелого банана и слегка солёной карамели.",
-   "image": "https://static.tildacdn.com/stor3461-3830-4462-b338-633539343034/11a26fb62bfbb85837aa0faf682bc4d9.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 630.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://botanicacoffee.ru/newyeargift",
    "name": "Новогодний подарок с кофе",
    "description": "Праздник начинается с чашечки любимого кофе! \nМы подготовили два варианта новогоднего набора. Выбирайте свой и подарите близким немного кофейного волшебства",
@@ -1564,6 +782,769 @@
     {
      "weight_g": null,
      "price": 2900.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/newyeardrip",
+   "name": "Новогодний подарок с дрипами",
+   "description": "Праздник начинается с чашечки любимого кофе!\nМы подготовили два варианта новогоднего набора. Выбирайте свой и подарите близким немного кофейного волшебства",
+   "image": "https://static.tildacdn.com/stor6333-3237-4234-b336-333531326231/dd9dbfe2ca0a9b094513621877936f88.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 750.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 750.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 750.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/cupping",
+   "name": "Каппинг-набор фильтр-лотов",
+   "description": "9 баночек с фильтр-лотами по 30 грамм для полноценного каппинга и погружения в мир кофе с разными обработками",
+   "image": "https://static.tildacdn.com/stor3133-6464-4565-a362-646637313533/d38e1ca6aa7574b9c7e989e830a34822.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 270,
+     "price": 1790.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/ruandagako",
+   "name": "Руанда Гако",
+   "description": "Плотный кофе анаэробной ферментации с нотами сливового вина, красного апельсина, ежевики, тёмного шоколада, карамели",
+   "image": "https://static.tildacdn.com/stor3063-3130-4162-b033-633361333462/462d713a051702550926daa7d9e8b12d.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1665.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 6900.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/ethiopia-nafkot-admasu-filter",
+   "name": "Эфиопия Нафкот Адмасу",
+   "description": "Яркий, сладкий лот, в букете которого \nноты чёрной смородины, натурального мёда и цветов",
+   "image": "https://static.tildacdn.com/stor6134-6666-4733-a362-396230323461/21acda43ef2d9e097c3e17e4f8ac8509.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1395.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5735.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/colombia-pitalio",
+   "name": "Колумбия Питалито",
+   "description": "Фруктовая, сладкая сочная чашка с фруктовым профилем и комплексной кислотностью",
+   "image": "https://static.tildacdn.com/stor6536-3931-4539-b630-373635303837/db50a32cca363ba852e17cdce9633978.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1570.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 6490.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/niainikoyash",
+   "name": "Лоукаф Блум",
+   "description": "Лоукаф бленд с пониженным количеством кофеина, нотами тёмных ягод, солода, сухофруктов, изюма, паприки",
+   "image": "https://static.tildacdn.com/stor6339-3733-4339-b438-313333396636/ff44adcd3d2350955bf94827bfccd077.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 905.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3635.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/decaffiltr",
+   "name": "Гватемала Декаф",
+   "description": "Кофе без кофеина с нотами карамели, чернослива, фундука и сладкой выпечки\nсветлая обжарка",
+   "image": "https://static.tildacdn.com/stor6437-3465-4735-a337-323462653365/43168871.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1015.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4105.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/uganda-mwezi",
+   "name": "Уганда Мвези",
+   "description": "Плотный кофе с винной кислотностью и сладким букетом спелой тёмных ягод, сливы и темного шоколада",
+   "image": "https://static.tildacdn.com/stor3566-3637-4233-a131-646538363163/5169c93e7d493f35c9bc0a7ba5b3c65c.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 870.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3480.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/riofrionew",
+   "name": "Гондурас Рио Фрио",
+   "description": "Сладкая плотная чашка натуральной обработки с нотами вина, сухофруктов, ванили, миндаля, белого шоколада",
+   "image": "https://static.tildacdn.com/stor3135-3731-4530-b531-633463373132/9388629f83c27df9972aa857814b7d3d.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1090.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4440.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/kenya-maunt-filter",
+   "name": "Кения Маунт",
+   "description": "Яркий и сочный ягодный профиль с выразительной кислотностью красной смородины и клюквы, цветочными нотами гибискуса, оттенки чёрного чая и сладость тростникового сахара",
+   "image": "https://static.tildacdn.com/stor3264-3564-4439-b138-636635636238/5347a31ad535a146c7eee78b420fd7e0.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 820.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3265.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/kenya-migori-yellow-microlot",
+   "name": "Кения Мигори",
+   "description": "Лот, в букете которого раскрываются цветочные ноты, кедровый орех, мандарин, апельсин и виски",
+   "image": "https://static.tildacdn.com/stor3134-3733-4438-b939-336539646539/abbb619f87f08b10f8f61b9a57e305d2.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1415.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5820.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/kenya-gicherori",
+   "name": "Кения Гичерори",
+   "description": "Яркий и сочный ягодно-фруктовый профиль с нотами чёрной и красной смородины, малины и граната, цитрусовая кислотность грейпфрута дополняется сладостью красного яблока.",
+   "image": "https://static.tildacdn.com/stor6638-6462-4439-a262-663138343930/ba8e1d28cdaf8026b5283e1508a40aaf.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1260.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5160.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/el_oso",
+   "name": "Колумбия Эль Осо",
+   "description": "Сбалансированный кофе, в букете которого жёлтые фрукты, карамель, цветы",
+   "image": "https://static.tildacdn.com/stor3361-3337-4433-a539-393566653137/4b6bbb4d7423b20d1e0cab412d05f115.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 945.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3815.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/mexico-veracruz-filter",
+   "name": "Мексика Веракрус",
+   "description": "Во вкусе раскрываются ноты карамелизированного сахара, тёмного шоколада, винограда и ванили",
+   "image": "https://static.tildacdn.com/stor3939-3537-4835-b535-363838313362/30e6fca4192d5a511567536828204593.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 805.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3205.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/supremofilter",
+   "name": "Колумбия Супремо",
+   "description": "В аромате ноты какао и желтых фруктов, во вкусе: желтое яблоко, апельсин, красный чай",
+   "image": "https://static.tildacdn.com/stor3331-3932-4539-b036-303838363765/68effe06843224b6f1d972c0c2962251.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 680.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3320.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/sidamofilter",
+   "name": "Эфиопия Сидамо",
+   "description": "Сбалансированный кофе мытой обработки с нотами чёрного чая, цветов и лайма\nсветлая обжарка",
+   "image": "https://static.tildacdn.com/stor3935-3661-4364-b765-613661626537/23985699.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 650.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3020.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/mutetelifilter",
+   "name": "Руанда Мутетели",
+   "description": "Чайный ягодный лот мытой обработки с нотами чёрного чая, цитрусов, смородины и карамели",
+   "image": "https://static.tildacdn.com/stor6438-6133-4136-b532-626431616533/072bf3827d7b06a9441e69556f3593f6.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 800.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3180.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/blend-space-jam-espresso",
+   "name": "Бленд Спэйс Джем",
+   "description": "Кофе с нотами пряной выпечки и шоколада, оттенками косточковых фруктов и сочных красных ягод. Сиропистое тело и длительное послевкусие",
+   "image": "https://static.tildacdn.com/stor6533-3335-4035-b965-646330666161/6e4a8ec34d31f658bb20002a6d5eb550.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 800.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3170.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/mexico-veracruz-espresso",
+   "name": "Мексика Веракрус",
+   "description": "Во вкусе раскрываются ноты карамелизированного сахара, тёмного шоколада, винограда и ванили",
+   "image": "https://static.tildacdn.com/stor3630-3537-4339-a234-623537626235/b34c23a73b4ea7476a81f2b340757e1d.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 805.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3205.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/ethiopiaGuji",
+   "name": "Эфиопия Гуджи",
+   "description": "Кофе с нотами сладкого апельсина, спелой малины, цветов, чая с бергамотом, средним обволакивающим телом и чайно-карамельным послевкусием",
+   "image": "https://static.tildacdn.com/stor6330-3331-4436-a662-393665666564/8b0b2a067f7c256c22ad49a58a069216.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 905.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3625.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/ethiopia-nafkot-admasu-espresso",
+   "name": "Эфиопия Нафкот Адмасу",
+   "description": "Яркий, сладкий лот, в букете которого \nноты чёрной смородины, натурального мёда и цветов",
+   "image": "https://static.tildacdn.com/stor3163-3336-4639-b038-616235346236/4a7433f1e4d7b3e1fe5f77b516c823da.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1400.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5775.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/el_osoespresso",
+   "name": "Колумбия Эль Осо",
+   "description": "Сбалансированный кофе, в букете которого жёлтые фрукты, карамель, цветы",
+   "image": "https://static.tildacdn.com/stor3061-3239-4366-a530-386166623035/c9ed0a6d81bc943650dde8411ef13e31.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 945.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3815.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/supremonew",
+   "name": "Колумбия Супремо",
+   "description": "В аромате ноты какао и желтых фруктов, во вкусе: желтое яблоко, апельсин, красный чай",
+   "image": "https://static.tildacdn.com/stor6330-3331-4436-a662-393665666564/8b0b2a067f7c256c22ad49a58a069216.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 680.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3320.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/page46684515.html",
+   "name": "Бразилия Суль-Де-Минас",
+   "description": "Классический сбалансированный кофе с нотами карамели, орехов, какао, шоколада",
+   "image": "https://static.tildacdn.com/stor6331-3461-4630-b766-366238613534/96773865.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 560.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2600.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/mutetelirwanda",
+   "name": "Руанда Мутетели",
+   "description": "Чайный ягодный лот мытой обработки с нотами чёрного чая, цитрусов, смородины и карамели",
+   "image": "https://static.tildacdn.com/stor3837-3965-4437-b164-373565656234/d1b191ca9139d9df25c2cba323a41c2b.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 800.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3180.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/9",
+   "name": "Эфиопия Сидамо",
+   "description": "Сочный кофе с нотами клюквы, яблока, шоколада",
+   "image": "https://static.tildacdn.com/stor3339-3563-4437-a334-316531363862/21545136.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 650.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3020.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/decafespresso",
+   "name": "Гватемала Декаф",
+   "description": "Сбалансированный кофе с нотами карамели, чернослива, фундука",
+   "image": "https://static.tildacdn.com/stor3736-3966-4866-b862-316663313230/55771468.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 1015.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4105.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/0989",
+   "name": "Бленд Боди Шейп",
+   "description": "Бленд из Бразилии и Гондураса. Насыщенный вкус карамели, миндаля и яблочного пирога",
+   "image": "https://static.tildacdn.com/stor3630-6539-4336-b734-666263663238/19856223.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 820.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3275.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/07658",
+   "name": "Бленд Амазонс",
+   "description": "Бленд из Бразилии и Колумбии. Аромат косточковых фруктов и шоколада",
+   "image": "https://static.tildacdn.com/stor3266-3630-4839-b464-636331663232/39159851.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 855.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3410.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/66",
+   "name": "Бленд Вендинг",
+   "description": "Бленд Бразилии и робусты из Вьетнама (50/50) с нотами какао, горького шоколада и сухофруктов",
+   "image": "https://static.tildacdn.com/stor3439-6163-4933-b265-643364663963/31224113.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 590.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2290.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/55",
+   "name": "Бленд Вери Вери Свит",
+   "description": "Бленд из Бразилии и Эфиопии. Сладкий бленд с нотами тёмных ягод, цитрусовых, шоколада",
+   "image": "https://static.tildacdn.com/stor6335-6531-4137-a363-343535376565/44244571.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 755.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3000.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/unicdripset",
+   "name": "Большой нетривиальный дрип-набор",
+   "description": "Большой запас дрип-пакетов. Внутри 30 дрипов: два лота анаэробной обработки, по 15 штук каждого",
+   "image": "https://static.tildacdn.com/stor6432-6363-4337-a632-336635623236/51b971ee44852ecb5502aca7639be938.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2580.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/fruitdripset",
+   "name": "Большой фруктовый дрип-набор",
+   "description": "Три фруктовых лота — и целое путешествие по миру спешелти-кофе.\nВ наборе 30 дрипов: по 10 каждого сорта, чтобы не просто попробовать, а распробовать и найти своего фаворита.",
+   "image": "https://static.tildacdn.com/stor6432-6363-4337-a632-336635623236/51b971ee44852ecb5502aca7639be938.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1990.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/sweetdripset",
+   "name": "Большой сладкий дрип-набор",
+   "description": "Три сладких лота — и целое путешествие по миру спешелти-кофе.\nВ наборе 30 дрипов: по 10 каждого сорта, чтобы не просто попробовать, а распробовать и найти своего фаворита.",
+   "image": "https://static.tildacdn.com/stor6432-6363-4337-a632-336635623236/51b971ee44852ecb5502aca7639be938.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1990.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripcard",
+   "name": "Дрип-открытка",
+   "description": "Открытка с дрип-пакетом на ваш вкус внутри",
+   "image": "https://static.tildacdn.com/stor3665-6133-4265-b233-383262343432/53121508.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 150.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 150.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripsidamo",
+   "name": "Дрип Эфиопия Сидамо",
+   "description": "Спокойный кофе с нотами черного чая, цветов и лайма\n7 шт.",
+   "image": "https://static.tildacdn.com/stor6465-6639-4533-b963-646636316137/930fe3b5149d7b235fd0714901c835cd.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 590.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 85.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripeloso",
+   "name": "Дрип Колумбия Эль Осо",
+   "description": "Сбалансированный кофе с качественной кислотностью, в букете которого жёлтые фрукты, карамель, цветы\n7 шт.",
+   "image": "https://static.tildacdn.com/stor6563-6234-4563-b234-653861396436/f633c7f73e26e3555e3d184b56e901e3.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 630.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 90.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripkiavamuru",
+   "name": "Дрип Кения Киавамуру",
+   "description": "Яркий ягодный профиль с нотами спелой ежевики, сочного красного яблока и сладкого мускатного винограда, с деликатными оттенками английского виски\n7 шт",
+   "image": "https://static.tildacdn.com/stor6230-3835-4761-a430-633261323736/4037cb66214ae45c9f90511759c51959.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 750.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripsantakanela",
+   "name": "Дрип Колумбия Санта Канела",
+   "description": "Ноты коньяка, ванили и корицы, со сладостью красного яблока, переходящей в оттенки чёрной смородины и лайма. Ноты колы добавляют характерную пряную сладость, а коньячный профиль придаёт вкусу глубину и округлость.\n7 шт",
+   "image": "https://static.tildacdn.com/stor3536-3035-4232-a333-666532373833/e90a59d509bac618e3c583f905854efd.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 690.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripberry",
+   "name": "Дрип Лоукаф Беррис",
+   "description": "Яркий, сбалансированный кофе в букете которого чёрная смородина, клюква, цитрус, тростниковый сахар, чёрный чай\n7 шт",
+   "image": "https://static.tildacdn.com/stor3961-3361-4065-b232-643366326339/516c93d2a7b971c42ec02e7ed216cc23.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 630.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripriofrio",
+   "name": "Дрип Гондурас Рио Фрио",
+   "description": "Сладкая чашка с нотами вина, сухофруктов, ванили, миндаля, белого шоколада\n7 шт",
+   "image": "https://static.tildacdn.com/stor6164-3434-4262-b436-383032393330/f5b501f999493a39265c8546557e01db.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 680.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://botanicacoffee.ru/dripuganda",
+   "name": "Дрип Уганда Мвези",
+   "description": "Плотный кофе с винной кислотностью и сладким букетом спелой тёмных ягод, сливы и темного шоколада\n7шт",
+   "image": "https://static.tildacdn.com/stor3330-3136-4431-b363-663937353136/1e803079ce551f82d08437baa2a5574a.webp",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 550.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 85.0,
      "available": true
     }
    ]
