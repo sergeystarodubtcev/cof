@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 461,
-  "seconds": 1129.2,
+  "items": 462,
+  "seconds": 934.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-22T07:04:40+00:00"
+  "at": "2026-12-23T06:18:56+00:00"
  },
  "items": [
   {
@@ -1985,35 +1985,6 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/uganda-karthik-anbalagan",
-   "name": "Уганда Картик Анбалаган",
-   "description": "Уганда Картик Анбалаган, натуральный — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/uganda-karthik-anbalagan-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Бугису",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "1800 м",
-    "Урожай": "2025",
-    "Разновидность": "SL14, SL28"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3289.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://shop.tastycoffee.ru/coffee/espresso-rwanda-kagano",
    "name": "Руанда Кагано",
    "description": "Руанда Кагано, натуральный — купить свежеобжаренный кофе для эспрессо в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
@@ -2442,17 +2413,14 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-funky",
+   "url": "https://shop.tastycoffee.ru/coffee/fermentirovannyi-kofe?page=3",
    "name": "Фанки",
    "description": "Купить растворимый спешелти кофе Фанки Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/instant/inst-funky-new-2.png",
    "category": "",
    "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Каука",
-    "Способ обработки": "мытый фанки",
-    "Высота произрастания": "1930 м",
-    "Разновидность": "катурра, кастильо"
+    "Степень обжарки": "Светлая (для фильтра)",
+    "Способ обработки": "Мытый"
    },
    "gallery": [],
    "available": true,
@@ -12288,6 +12256,29 @@
    ]
   },
   {
+   "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-funky",
+   "name": "Фанки",
+   "description": "Купить растворимый спешелти кофе Фанки Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/instant/inst-funky-new-2.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Каука",
+    "Способ обработки": "мытый фанки",
+    "Высота произрастания": "1930 м",
+    "Разновидность": "катурра, кастильо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1169.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://shop.tastycoffee.ru/coffee/filter-guatemala-el-chorro",
    "name": "Гватемала Эль Чорро",
    "description": "Кофе Гватемала Эль Чорро в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. Акция! При покупке 6 пачек кофе 250 г - подарок!",
@@ -12660,6 +12651,35 @@
     {
      "weight_g": 1000,
      "price": 3399.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-costa-rica-san-juanillo",
+   "name": "Коста-Рика Сан Хуанильо",
+   "description": "Коста-Рика Сан Хуанильо в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/espresso_micro/mockups/espresso-costa-rica-san-juanillo-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "эспрессо",
+    "Регион": "Тарразу",
+    "Способ обработки": "натуральный",
+    "Высота произрастания": "1500 м",
+    "Урожай": "2025",
+    "Разновидность": "H1"
+   },
+   "gallery": [],
+   "available": false,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1129.0,
+     "available": false
+    },
+    {
+     "weight_g": 1000,
+     "price": 3839.0,
      "available": false
     }
    ]

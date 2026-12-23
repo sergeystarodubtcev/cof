@@ -29774,5 +29774,341 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-23T06:28:07+00:00",
+  "added": [
+   {
+    "id": "15d8eff78079",
+    "roaster": "tasty",
+    "name": "Фанки",
+    "url": "https://shop.tastycoffee.ru/coffee/fermentirovannyi-kofe?page=3",
+    "back": true
+   },
+   {
+    "id": "70822f8e3e70",
+    "roaster": "fauno",
+    "name": "Yemen Udaini",
+    "url": "https://fauno.coffee/catalog/yemen-udaini",
+    "back": true
+   },
+   {
+    "id": "9ca1fab2eb66",
+    "roaster": "stereo",
+    "name": "Смесь \"2 Арабики Классическа\"",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-910476508477-smes-2-arabiki-klassicheska",
+    "back": false
+   },
+   {
+    "id": "3993cf42fc42",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Кения Киримири, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-keniya-kirimiri-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "ae0436e2b9b0",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Кения Кириаини, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-keniya-kiriaini-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "24476c78d842",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Кения Найроби, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-keniya-nayrobi-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "f1a0ce624f32",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Мексика Декаф, эспрессо, 250 гр",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-meksika-dekaf-espresso-250-gr/",
+    "back": false
+   },
+   {
+    "id": "85916ae99a11",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Руанда Ньямашеке Ругали, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-ruanda-nyamasheke-rugali-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "d186eb466888",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Розовая Гейша Монтеверде, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-rozovaya-geysha-monteverde-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "da6fcd4e2090",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Вуш-Вуш Монтеверде, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-vush-vush-monteverde-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "1528657d88e5",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Сидра Кебрадитас, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-sidra-kebraditas-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "cda53d1c94fd",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Тайра, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-tayra-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "b21bd88c7da0",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Стриппд Бурбон Лас-Брисас, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-strippd-burbon-las-brisas-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "a808e1e5bab9",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Сидра Эдинсон Арготе, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-sidra-edinson-argote-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "9be239b2ab61",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Импрувд Типика Кебрадитас, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-impruvd-tipika-kebraditas-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "401f3ae1936d",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Пеньяс-Бланкас, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-penyas-blankas-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "c5cf311ce32b",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Эфиопия Татату 72 часа, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-tatatu-72-chasa-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "d653702cb901",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Эфиопия Челчеле, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-chelchele-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "f6b289b8fed1",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Эфиопия Мукера 200 часов, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-mukera-200-chasov-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "d1167121d82f",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Эфиопия Гуджи, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-gudzhi-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "c8f89f3ef32e",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Перу Гейша Тереса Ливаке, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-peru-geysha-teresa-livake-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "1a5b0dd04b39",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Уганда Имбалу, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-uganda-imbalu-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "21216b77a3df",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Бурунди Матситси Анаэробный, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-burundi-matsitsi-anaerobnyy-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "1bfab66ec61e",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Индонезия Суматра Жасмин Каро, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-indoneziya-sumatra-zhasmin-karo-filtr-250-g/",
+    "back": false
+   },
+   {
+    "id": "26ef02776c25",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Бурунди Рувубу Анаэробный, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-burundi-ruvubu-anaerobnyy-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "561e9202793e",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Руанда Килимби Хани, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-ruanda-kilimbi-khani-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "2da82f6c3bf3",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Руанда Дахве, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-ruanda-dakhve-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "4c8f6397a8df",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Уганда Гаудам Анбалаган, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-uganda-gaudam-anbalagan-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "70164281a156",
+    "roaster": "welder",
+    "name": "Колумбия Рафаэль Айя из бочки",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/",
+    "back": true
+   },
+   {
+    "id": "22dddce7147f",
+    "roaster": "welder",
+    "name": "Галараствор Индонезия Мандехалинг",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_indoneziya_mandekhaling/",
+    "back": true
+   },
+   {
+    "id": "0d76ec4b47d8",
+    "roaster": "madheads",
+    "name": "Guji Uraga Carbonic *GUR COLLAB",
+    "url": "https://madheadscoffee.com/p/7kLMsxkrR1e-a180abf9",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "dd6a7aa4f942",
+    "roaster": "bolshe",
+    "name": "Кения Кабингара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-297591188943-keniya-kabingara",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "53a46e6067b5",
+    "roaster": "bolshe",
+    "name": "Колумбия Джоан Вергара Ява",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/527451314-601959692493-kolumbiya-dzhoan-vergara-yava",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "978a99d82869",
+    "roaster": "silkydrum",
+    "name": "Колумбия Гранха Ла Эсперанца, ферма Серро Асуль, гейша натуральная",
+    "url": "https://www.silkydrum.ru/catalog/colombia-cgle-farm-cerro-azul-geisha-natural",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "2c799953e976",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Гондурас Интибука из бочки, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-gonduras-intibuka-iz-bochki-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c6e8049d3732",
+    "roaster": "specialtyru",
+    "name": "Коджо Индонезия Суматра Гайо, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kodzho-indoneziya-sumatra-gayo-filtr-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ecc4542ecace",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Можиана Новый год, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-mozhiana-novyy-god-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ad010a46a3c8",
+    "roaster": "specialtyru",
+    "name": "Микале Мексика Чиапас Новый год, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-meksika-chiapas-novyy-god-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "24825f7c15f7",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму Ромовая баба Новый год, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-romovaya-baba-novyy-god-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "39eb0442ff79",
+    "roaster": "specialtyru",
+    "name": "Триптих Колумбия Уила Карлос Плаза, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-kolumbiya-uila-karlos-plaza-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0b78f965ad28",
+    "roaster": "specialtyru",
+    "name": "Триптих Перу Кахамарка Алиндор Мирез, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-peru-kakhamarka-alindor-mirez-filtr-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "73ec766dbf18",
+    "roaster": "specialtyru",
+    "name": "Юнат Кения Рэд Хайлэндс, фильтр 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-keniya-red-khaylends-filtr-250-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f337dd4df692",
+    "roaster": "specialtyru",
+    "name": "Юнат Мексика Чьяпас, фильтр 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-meksika-chyapas-filtr-250-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c91051f5a770",
+    "roaster": "tasty",
+    "name": "Уганда Картик Анбалаган",
+    "url": "https://shop.tastycoffee.ru/coffee/uganda-karthik-anbalagan",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7ec7d5736127",
+    "roaster": "welder",
+    "name": "Галараствор Бурунди Бубанза",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_burundi_bubanza/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "4492ed3da3df",
+    "roaster": "welder",
+    "name": "Руанда Кизибере Хилл",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9c57ae17b561",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/kolumbiya-nuvio-gomez",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

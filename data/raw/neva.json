@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 92,
-  "seconds": 1897.2,
+  "seconds": 1384.6,
   "ok": true,
   "error": null,
-  "at": "2026-12-22T07:19:22+00:00"
+  "at": "2026-12-23T06:28:07+00:00"
  },
  "items": [
   {
@@ -1865,7 +1865,7 @@
   },
   {
    "url": "https://nevacoffee.ru/catalog/coffee/yarkaya/?PAGEN_2=2",
-   "name": "Колумбия Супремо 6 дрипов",
+   "name": "Дрип Колумбия Супремо 4 дрипа в пакете",
    "description": "Кофе с яркой кислотностью и выразительным вкусом: фруктовые и ягодные оттенки, свежий аромат и чистое, долгое послевкусие. Подходит для фильтра, пуровера и эспрессо.",
    "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/CPremier/f48/0fy75qjiiqf7cdo59h4fq8zx2sao09o0.webp",
    "category": "Главная / Главная / Каталог / Каталог / Зерновой кофе / Зерновой кофе / Кофе с яркой кислотностью",
@@ -1878,7 +1878,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 422.0,
+     "price": 298.0,
      "available": true
     },
     {
@@ -2164,23 +2164,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-wush-wush/",
-   "name": "Колумбия Вуш Вуш",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/ce7/2000_2000_140cd750bba9870f18aada2478b24840a/iiwzaa8hzj20ava0wryw4ng3af36b8e3.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1262.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
    "name": "Гватемала Пампохила (фильтр)",
    "description": "",
@@ -2193,6 +2176,23 @@
     {
      "weight_g": null,
      "price": 685.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-wush-wush/",
+   "name": "Колумбия Вуш Вуш",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/ce7/2000_2000_140cd750bba9870f18aada2478b24840a/iiwzaa8hzj20ava0wryw4ng3af36b8e3.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1262.0,
      "available": true
     }
    ]
@@ -2811,9 +2811,9 @@
   },
   {
    "url": "https://nevacoffee.ru/catalog/coffee/efiopiya-gudzhi-gr-2-filtr/",
-   "name": "Дрип Эфиопия Гуджи (фильтр) 6 штук",
+   "name": "Дрип Эфиопия Гуджи (фильтр) 4 штуки",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/f7e/v79iqoat1vlk0rf4tlhtswkwnhzqu2n9.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/a6c/gv1g951clwaqi5hyzqffhuspbnwh600s.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2821,7 +2821,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 462.0,
+     "price": 318.0,
      "available": true
     }
    ]

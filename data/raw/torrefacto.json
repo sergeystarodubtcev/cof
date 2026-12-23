@@ -3,10 +3,10 @@
   "id": "torrefacto",
   "platform": "bitrix+generic",
   "items": 562,
-  "seconds": 1668.5,
+  "seconds": 1271.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-22T07:13:40+00:00"
+  "at": "2026-12-23T06:24:33+00:00"
  },
  "items": [
   {
@@ -17129,7 +17129,7 @@
     {
      "weight_g": 150,
      "price": 600.0,
-     "available": true
+     "available": false
     },
     {
      "weight_g": null,
@@ -17139,7 +17139,7 @@
     {
      "weight_g": null,
      "price": 600.0,
-     "available": true
+     "available": false
     }
    ]
   },

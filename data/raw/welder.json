@@ -3,10 +3,10 @@
   "id": "welder",
   "platform": "bitrix+generic",
   "items": 110,
-  "seconds": 1191.6,
+  "seconds": 794.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-22T07:07:04+00:00"
+  "at": "2026-12-23T06:18:00+00:00"
  },
  "items": [
   {
@@ -1081,31 +1081,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/",
-   "name": "Руанда Кизибере Хилл",
-   "description": "Кофе Руанда Кизибере Хилл",
-   "image": "https://theweldercatherine.ru/upload/iblock/22e/n2bcd2dcjudx1rogk2y3w49wokzc0tif/250g-_1_-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "красный бурбон",
-    "Регион": "Гизанга",
-    "Сбор урожая": "Март 2025",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Станция обработки Гизанга",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1460.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/tanzaniya_lungva_aa/",
    "name": "Танзания Лунгва АА",
    "description": "Кофе Танзания Лунгва АА",
@@ -1406,6 +1381,30 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/",
+   "name": "Колумбия Рафаэль Айя из бочки",
+   "description": "Кофе Колумбия Рафаэль Айя из бочки",
+   "image": "https://theweldercatherine.ru/upload/iblock/a2f/ieiy8xqrzjj0iexoxuu0vpcors0efzm6/Kolumbiya-Rafael-Ayya-iz-bochki-250g-1.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "бурбон",
+    "Регион": "Уила, Тимана",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "мытый, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1646.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_kolumbiya_rafael_ayya_anaerob_2/",
    "name": "Галараствор Колумбия Рафаэль Айя анаэроб",
    "description": "Кофе растворимый порошкообразный \"Галараствор Колумбия Рафаэль Айя анаэроб\", 5x3,2 г",
@@ -1494,23 +1493,23 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_burundi_bubanza/",
-   "name": "Галараствор Бурунди Бубанза",
-   "description": "Кофе растворимый порошкообразный \"Галараствор Бурунди Бубанза\", 5x3,2 г",
-   "image": "https://theweldercatherine.ru/upload/iblock/ec9/rp245k3pz7hnxeaauumkubn2txo2fjc0/Mokap-korobka-gala1-_-kopiya-_8_.png",
+   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_indoneziya_mandekhaling/",
+   "name": "Галараствор Индонезия Мандехалинг",
+   "description": "Кофе растворимый порошкообразный \"Галараствор  Индонезия Мандехалинг\", 5x3,2 г",
+   "image": "https://theweldercatherine.ru/upload/iblock/2fc/z32re42ng6wylm4qm2eazfnxrouuzrd4/Mokap-korobka-gala1-_-kopiya.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
    "specs": {
-    "Разновидность": "красный бурбон",
-    "Регион": "Рифтовая долина",
-    "Сбор урожая": "Июнь 2024",
-    "Способ обработки": "мытый"
+    "Разновидность": "атенг супер, сигарар утанг",
+    "Регион": "Сунда",
+    "Сбор урожая": "Октябрь 2024",
+    "Способ обработки": "Вет халл"
    },
    "gallery": [],
    "available": true,
    "variants": [
     {
      "weight_g": null,
-     "price": 621.0,
+     "price": 634.5,
      "available": true
     }
    ]

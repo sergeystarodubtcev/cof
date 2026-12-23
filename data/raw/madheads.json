@@ -2,13 +2,30 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 238,
-  "seconds": 225.5,
+  "items": 240,
+  "seconds": 274.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-22T06:56:00+00:00"
+  "at": "2026-12-23T06:12:49+00:00"
  },
  "items": [
+  {
+   "url": "https://madheadscoffee.com/p/7kLMsxkrR1e-a180abf9",
+   "name": "Guji Uraga Carbonic *GUR COLLAB",
+   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521298/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Uraga Carbonic *GUR COLLAB / Guji Uraga Carbonic *GUR COLLAB",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 644.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://madheadscoffee.com/p/Fm8LXXh9Gms-8a620ec1",
    "name": "Morazan",
@@ -294,23 +311,6 @@
     {
      "weight_g": null,
      "price": 414.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/wW6JuN863cM-bedcfbae",
-   "name": "Banko Chelchele",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/350192/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Banko Chelchele / Banko Chelchele",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 566.0,
      "available": true
     }
    ]
@@ -928,6 +928,23 @@
    ]
   },
   {
+   "url": "https://madheadscoffee.com/p/eNS9fRGtBgk-a74a333d",
+   "name": "Кавомолка ручна Comandante C40 Nitro Blade",
+   "description": "Кавомолка ручна Comandante C40 Nitro Blade|Comandante C40 Nitro Blade",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/523234/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Кавомолка ручна Comandante C40 Nitro Blade / Кавомолка ручна Comandante C40 Nitro Blade",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 15076.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://madheadscoffee.com/p/22JiUtCZXUU-4f8e8dd0",
    "name": "Ваги для еспресо Felicita ARC",
    "description": "Ваги для еспресо Felicita ARC|Felicita ARC Espresso Scale",
@@ -973,7 +990,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 1209.0,
+     "price": 1272.0,
      "available": true
     }
    ]
@@ -1212,23 +1229,6 @@
     {
      "weight_g": null,
      "price": 1329.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/Oy2Kg0soaQ",
-   "name": "Декантер Hario V60",
-   "description": "Скляний декантер з воронкою для приготування кави Hario V60",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/117/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Декантер Hario V60 / Декантер Hario V60",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1216.0,
      "available": true
     }
    ]
@@ -1501,6 +1501,23 @@
     {
      "weight_g": null,
      "price": 614.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/wW6JuN863cM-bedcfbae",
+   "name": "Banko Chelchele",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/350192/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Banko Chelchele / Banko Chelchele",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 566.0,
      "available": true
     }
    ]
@@ -4000,6 +4017,23 @@
     {
      "weight_g": null,
      "price": 400.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/Oy2Kg0soaQ",
+   "name": "Декантер Hario V60",
+   "description": "Скляний декантер з воронкою для приготування кави Hario V60",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/117/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Декантер Hario V60 / Декантер Hario V60",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1216.0,
      "available": true
     }
    ]
