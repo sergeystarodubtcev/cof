@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 110,
-  "seconds": 794.2,
+  "items": 109,
+  "seconds": 949.7,
   "ok": true,
   "error": null,
-  "at": "2026-12-23T06:18:00+00:00"
+  "at": "2026-12-24T06:25:59+00:00"
  },
  "items": [
   {
@@ -390,31 +390,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/peru_san_khose_de_lordes/",
-   "name": "Перу Сан Хосе де Лордес",
-   "description": "Кофе Перу Сан Хосе де Лордес",
-   "image": "https://theweldercatherine.ru/upload/iblock/dbf/25tsfk5qce3rau9ylw1sxd4v0xqn7dni/250g-_1_-_-2026_10_30T124423.129.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Кахамарка",
-    "Сбор урожая": "Август 2025",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Кооператив ферм в Сан Хосе де Лордес",
-    "Обжарка": "эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1297.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_reynbou_dekaf/",
    "name": "Колумбия Рэйнбоу декаф",
    "description": "Кофе Колумбия Рэйнбоу декаф",
@@ -629,6 +604,31 @@
     {
      "weight_g": null,
      "price": 1455.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/peru_las_mieles/",
+   "name": "Перу Лас Миелес",
+   "description": "Перу Лас Миелес",
+   "image": "https://theweldercatherine.ru/upload/iblock/f23/c814tx09hh4alvifj1kaa18fe6iwvsjf/250g-_1_-_99_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
+   "specs": {
+    "Разновидность": "бурбон",
+    "Регион": "Хаэн, Сан Игнасио",
+    "Сбор урожая": "Август 2025",
+    "Способ обработки": "мытый",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Оценщик",
+    "Обжарка": "эспрессо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1274.0,
      "available": true
     }
    ]
@@ -857,6 +857,31 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_kennet_madrigal/",
+   "name": "Коста-Рика Кеннет Мадригаль",
+   "description": "Кофе Коста-Рика Кеннет Мадригаль",
+   "image": "https://theweldercatherine.ru/upload/iblock/655/z42or9gbw046r929yocl4b3zz8v33jmb/250g-_1_-_77_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "катуаи",
+    "Регион": "Тарразу",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "Натуральный, 8 дней анаэробной ферментации",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Ферма “La Familia”",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1404.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/gonduras_ksinakla/",
    "name": "Гондурас Ксинакла",
    "description": "Кофе Гондурас Ксинакла",
@@ -877,31 +902,6 @@
     {
      "weight_g": null,
      "price": 1455.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_3/",
-   "name": "Колумбия Рафаэль Айя",
-   "description": "Кофе Колумбия Рафаэль Айя",
-   "image": "https://theweldercatherine.ru/upload/iblock/903/qelv68orl0vvvu5hl6lnnt92ndb6rnux/250g-_1_-_39_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Уила, Ла Флорида",
-    "Сбор урожая": "Март 2025",
-    "Способ обработки": "натуральный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Ла Виргиния",
-    "Обжарка": "фильтр, эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1720.0,
      "available": true
     }
    ]
@@ -1106,31 +1106,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_tatatu_120_chasov/",
-   "name": "Эфиопия Татату 120 часов",
-   "description": "Кофе Эфиопия Татату 120 часов",
-   "image": "https://theweldercatherine.ru/upload/iblock/d96/91rto7y1cv0hru8i70zm9d84aysy2syi/250g-_1_-_85_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "местные разновидности бурбона",
-    "Регион": "Иргачифф",
-    "Сбор урожая": "Январь 2026",
-    "Способ обработки": "натуральный, анаэробный",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "станция обработки Татату",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1771.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_uraga/",
    "name": "Эфиопия Урага",
    "description": "Кофе Эфиопия Урага",
@@ -1226,31 +1201,6 @@
     {
      "weight_g": null,
      "price": 1861.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/tanzaniya_umi_av/",
-   "name": "Танзания Уми АВ",
-   "description": "Кофе Танзания Уми АВ",
-   "image": "https://theweldercatherine.ru/upload/iblock/630/7ahhf6ykvpvd9srf8kmmx4top0z8zr53/250g-_1_-_-2026_11_20T142149.915.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "бурбон",
-    "Регион": "Сонгве",
-    "Сбор урожая": "Декабрь 2025",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Оценщик",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1288.0,
      "available": true
     }
    ]
@@ -1400,6 +1350,30 @@
     {
      "weight_g": null,
      "price": 1646.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_martines_iz_bochki/",
+   "name": "Колумбия Мартинес из бочки",
+   "description": "Кофе Колумбия Мартинес из бочки",
+   "image": "https://theweldercatherine.ru/upload/iblock/057/t1boz5esi440beu6zv3agmr7xor35m7h/Kolumbiya-Martines-iz-bochki-250g-_1_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
+   "specs": {
+    "Разновидность": "катурра",
+    "Регион": "Уила, Тимана",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "мытый, анаэробный",
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1691.0,
      "available": true
     }
    ]

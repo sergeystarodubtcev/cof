@@ -2,13 +2,132 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 240,
-  "seconds": 274.9,
+  "items": 247,
+  "seconds": 434.5,
   "ok": true,
   "error": null,
-  "at": "2026-12-23T06:12:49+00:00"
+  "at": "2026-12-24T06:21:48+00:00"
  },
  "items": [
+  {
+   "url": "https://madheadscoffee.com/p/FgfMXeLXIxK-17fa814e",
+   "name": "Gihororo Masha",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521305/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gihororo Masha / Gihororo Masha",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 481.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/ESO2DI3LLg8-9da4b497",
+   "name": "Korongo",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521304/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Korongo / Korongo",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 414.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/u8nv7pjkw16-1918fd45",
+   "name": "Muranga AB",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521303/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Muranga AB / Muranga AB",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 414.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/eZ7kSykz6JC-6cd1020b",
+   "name": "Chelichele Oro Yeast",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521302/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Chelichele Oro Yeast / Chelichele Oro Yeast",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 581.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/Uv3tGLY2RBO-13615fd9",
+   "name": "Chelichele Anaerobic Gr.1",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521301/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Chelichele Anaerobic Gr.1 / Chelichele Anaerobic Gr.1",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 581.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/6CwfrbHtgnm-8c58fdfc",
+   "name": "Guji Uraga Oro Yeast",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521300/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Uraga Oro Yeast / Guji Uraga Oro Yeast",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 581.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/XYmsYS9rKbW-858f81e9",
+   "name": "Guji Uraga Anaerobic",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/521299/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Uraga Anaerobic / Guji Uraga Anaerobic",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 581.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://madheadscoffee.com/p/7kLMsxkrR1e-a180abf9",
    "name": "Guji Uraga Carbonic *GUR COLLAB",
@@ -192,125 +311,6 @@
     {
      "weight_g": null,
      "price": 966.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/jAHvBO0M6h6-5edae4b4",
-   "name": "Guji Hambella Gr.2",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/408114/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Hambella Gr.2 / Guji Hambella Gr.2",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 446.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/AfRDCqlFCxy-f15016c9",
-   "name": "Guji Shakiso",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/408113/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Shakiso / Guji Shakiso",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 571.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/GUOQE2rZ3EE-b8444522",
-   "name": "Shantawane",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/408112/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Shantawane / Shantawane",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 481.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/fVCPzPJwNqw-6545ed97",
-   "name": "Gesha Gelan Abaya",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/406269/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gesha Gelan Abaya / Gesha Gelan Abaya",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 526.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/iagS7cI93Je-627f7854",
-   "name": "Gesha Guji Shakiso *GUR COLLAB",
-   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/406268/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gesha Guji Shakiso *GUR COLLAB / Gesha Guji Shakiso *GUR COLLAB",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 631.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/oEDcefr7Tyg-fafa0bbb",
-   "name": "Gicumbi",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/386066/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gicumbi / Gicumbi",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 434.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/SZ3IGoP0boU-13115c57",
-   "name": "Santa Barbara",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/386065/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Santa Barbara / Santa Barbara",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 414.0,
      "available": true
     }
    ]
@@ -1399,6 +1399,125 @@
     {
      "weight_g": null,
      "price": 514.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/iagS7cI93Je-627f7854",
+   "name": "Gesha Guji Shakiso *GUR COLLAB",
+   "description": "*GUR COLLAB - «Спецпідрозділ Тимура» ГУР МО України - це універсальний оперативно-бойовий підрозділ спеціального призначення, відомий завдяки своїм операціям по звільненню острова Зміїний, поверненню під контроль України «вишок Бойка», деокупації Вовчанського агрегатного заводу, рейдам в Крим та Енергодар, боям за Бахмут, Авдіївку, Купʼянськ, Покровськ та ін.\nКупуючи цю каву ви робите прямий внесок в\nпідтримку «Спецпідрозділу Тимура» ГУР МО України.",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/406268/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gesha Guji Shakiso *GUR COLLAB / Gesha Guji Shakiso *GUR COLLAB",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 631.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/fVCPzPJwNqw-6545ed97",
+   "name": "Gesha Gelan Abaya",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/406269/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gesha Gelan Abaya / Gesha Gelan Abaya",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 526.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/GUOQE2rZ3EE-b8444522",
+   "name": "Shantawane",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/408112/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Shantawane / Shantawane",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 481.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/AfRDCqlFCxy-f15016c9",
+   "name": "Guji Shakiso",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/408113/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Shakiso / Guji Shakiso",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 571.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/jAHvBO0M6h6-5edae4b4",
+   "name": "Guji Hambella Gr.2",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/408114/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Guji Hambella Gr.2 / Guji Hambella Gr.2",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 446.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/oEDcefr7Tyg-fafa0bbb",
+   "name": "Gicumbi",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/386066/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Gicumbi / Gicumbi",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 434.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/SZ3IGoP0boU-13115c57",
+   "name": "Santa Barbara",
+   "description": "Перейдіть до каталога щоб обрати товар",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/386065/0/large.png",
+   "category": "Головна / Головна / Категорії / Категорії / Кава / Кава / Santa Barbara / Santa Barbara",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 414.0,
      "available": true
     }
    ]
@@ -2843,7 +2962,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 220.0,
+     "price": 270.0,
      "available": true
     }
    ]
@@ -3574,7 +3693,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 220.0,
+     "price": 270.0,
      "available": true
     }
    ]
@@ -3591,7 +3710,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 220.0,
+     "price": 270.0,
      "available": true
     }
    ]
@@ -3727,7 +3846,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 220.0,
+     "price": 270.0,
      "available": true
     }
    ]

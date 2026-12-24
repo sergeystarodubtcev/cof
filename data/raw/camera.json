@@ -3,12 +3,26 @@
   "id": "camera",
   "platform": "tilda",
   "items": 17,
-  "seconds": 39.6,
+  "seconds": 34.5,
   "ok": true,
   "error": null,
-  "at": "2026-12-23T06:04:01+00:00"
+  "at": "2026-12-24T06:09:16+00:00"
  },
  "items": [
+  {
+   "url": "https://camcoffee.ru/drip_mix_12",
+   "name": "Ассорти дрип-пакетов, 12 шт.",
+   "description": "12 дрип-пакетов с фильтр-кофе Camera Obscura",
+   "image": "https://static.tildacdn.com/stor3461-6537-4636-a337-663632633662/19057023.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1395.0,
+     "available": true
+    }
+   ]
+  },
   {
    "url": "https://camcoffee.ru/yemen_supernatural",
    "name": "Йемен Supernatural, 150 г",
@@ -24,20 +38,6 @@
     {
      "weight_g": 150,
      "price": 3000.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://camcoffee.ru/drip_mix_12",
-   "name": "Ассорти дрип-пакетов, 12 шт.",
-   "description": "12 дрип-пакетов с фильтр-кофе Camera Obscura",
-   "image": "https://static.tildacdn.com/stor3461-6537-4636-a337-663632633662/19057023.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1395.0,
      "available": true
     }
    ]

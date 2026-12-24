@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 92,
-  "seconds": 1384.6,
+  "seconds": 1565.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-23T06:28:07+00:00"
+  "at": "2026-12-24T06:36:17+00:00"
  },
  "items": [
   {
@@ -705,21 +705,6 @@
      "weight_g": null,
      "price": 673.0,
      "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
     }
    ]
   },
@@ -733,21 +718,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
     {
      "weight_g": null,
      "price": 60.0,
