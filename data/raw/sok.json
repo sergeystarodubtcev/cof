@@ -3,10 +3,10 @@
   "id": "sok",
   "platform": "bitrix+generic",
   "items": 45,
-  "seconds": 1582.1,
+  "seconds": 1930.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-24T06:35:03+00:00"
+  "at": "2026-12-25T06:35:33+00:00"
  },
  "items": [
   {
@@ -366,12 +366,12 @@
    "variants": [
     {
      "weight_g": 200,
-     "price": 860.0,
+     "price": 748.2,
      "available": true
     },
     {
      "weight_g": 500,
-     "price": 2045.0,
+     "price": 1779.15,
      "available": true
     }
    ]

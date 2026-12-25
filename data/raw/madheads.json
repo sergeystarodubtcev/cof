@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 247,
-  "seconds": 434.5,
+  "items": 248,
+  "seconds": 605.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-24T06:21:48+00:00"
+  "at": "2026-12-25T06:20:38+00:00"
  },
  "items": [
   {
@@ -945,6 +945,23 @@
    ]
   },
   {
+   "url": "https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5",
+   "name": "Cкляний сервер ORIGAMI Glass Coffee Server with HARIO",
+   "description": "Cкляний сервер ORIGAMI Glass Coffee Server with HARIO|ORIGAMI Glass Coffee Server by HARIO",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/484870/0/large.cкляний сервер origami glass coffee server with hario 1",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Cкляний сервер ORIGAMI Glass Coffee Server with HARIO / Cкляний сервер ORIGAMI Glass Coffee Server with HARIO",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1393.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://madheadscoffee.com/p/22JiUtCZXUU-4f8e8dd0",
    "name": "Ваги для еспресо Felicita ARC",
    "description": "Ваги для еспресо Felicita ARC|Felicita ARC Espresso Scale",
@@ -1081,6 +1098,23 @@
    ]
   },
   {
+   "url": "https://madheadscoffee.com/p/O068koi28S4",
+   "name": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл",
+   "description": "Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл|Glass serving kettle Hario BARISTA V60, Volume - 360 ml",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/544/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл / Скляний сервірувальний чайник Hario BARISTA V60, Об'єм - 360 мл",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 950.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://madheadscoffee.com/p/AINs2EJ3gfm-fd24b57a",
    "name": "Паперові фільтри Hario для пуровера PEGASUS",
    "description": "Паперові фільтри Hario для пуровера PEGASUS|Hario paper filters for PEGASUS pourover",
@@ -1195,40 +1229,6 @@
     {
      "weight_g": null,
      "price": 1328.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/gU4sCUEIs8k",
-   "name": "Паперові фільтри Bunn",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/165/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Паперові фільтри Bunn / Паперові фільтри Bunn",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2219.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/cWy8Yq6YWMG",
-   "name": "Керамічний пуровер Hario V60-02",
-   "description": "Керамічний пуровер Hario V60-02|Ceramic purover Hario V60-02",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/131/0/large.webp",
-   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Керамічний пуровер Hario V60-02 / Керамічний пуровер Hario V60-02",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1329.0,
      "available": true
     }
    ]
@@ -4136,6 +4136,23 @@
     {
      "weight_g": null,
      "price": 400.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://madheadscoffee.com/p/gcac8K8wK8u",
+   "name": "Керамічний пуровер Hario V60-02",
+   "description": "Керамічний пуровер Hario V60-02|Ceramic purover Hario V60-02",
+   "image": "https://api.madheadscoffee.com/cdn/s/1/p/131/0/large.webp",
+   "category": "Головна / Головна / Категорії / Категорії / Аксесуари / Аксесуари / Керамічний пуровер Hario V60-02 / Керамічний пуровер Hario V60-02",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1329.0,
      "available": true
     }
    ]

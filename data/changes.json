@@ -30460,5 +30460,929 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-25T06:36:45+00:00",
+  "added": [
+   {
+    "id": "5802033b9d7c",
+    "roaster": "tasty",
+    "name": "Гватемала Руиру Лос-Андес",
+    "url": "https://shop.tastycoffee.ru/coffee/guatemala-ruiru-los-andes",
+    "back": true
+   },
+   {
+    "id": "556ff0c77fbd",
+    "roaster": "tasty",
+    "name": "Бурунди Рувубу Анаэробный",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-burundi-ruvubu-anaerobic",
+    "back": true
+   },
+   {
+    "id": "bdf58524dbdc",
+    "roaster": "tasty",
+    "name": "Кения Киримири",
+    "url": "https://shop.tastycoffee.ru/coffee/kenya-kirimiri-2026",
+    "back": true
+   },
+   {
+    "id": "b09dbe6703dd",
+    "roaster": "tasty",
+    "name": "Индонезия Суматра Жасмин Каро",
+    "url": "https://shop.tastycoffee.ru/coffee/indonesia-sumatra-jasmine-caro",
+    "back": true
+   },
+   {
+    "id": "fe72699c0c31",
+    "roaster": "tasty",
+    "name": "Кения Гатомбоя",
+    "url": "https://shop.tastycoffee.ru/coffee/kenya-gatomboya",
+    "back": true
+   },
+   {
+    "id": "8fc2e731f3f2",
+    "roaster": "triptych",
+    "name": "Никарагуа Матагальпа",
+    "url": "https://triptychcoffee.com/espresso/tproduct/849283885553-nikaragua-matagalpa",
+    "back": true
+   },
+   {
+    "id": "b9955bbc74ce",
+    "roaster": "silkydrum",
+    "name": "Новая Зеландия Пекерау Хиллс, лаурина натуральная",
+    "url": "https://silkydrum.ru/catalog/laurina-pekerau-hills",
+    "back": false
+   },
+   {
+    "id": "ce8a15d90343",
+    "roaster": "yankeesierra",
+    "name": "Kenya Mount",
+    "url": "https://yankeesierra.ru/catalog/filter/Kenya-Mount",
+    "back": false
+   },
+   {
+    "id": "06b2531009ff",
+    "roaster": "yankeesierra",
+    "name": "Rwanda Kilimbi Honey",
+    "url": "https://yankeesierra.ru/catalog/filter/Rwanda-Kilimbi-Honey",
+    "back": false
+   },
+   {
+    "id": "6a1a4bdd286d",
+    "roaster": "kanga",
+    "name": "Колумбия Каука эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-kauka-espresso-250g/",
+    "back": true
+   },
+   {
+    "id": "ecd7286be2bd",
+    "roaster": "h2o",
+    "name": "Антонио Кустодио де Фария Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_esmeril_antonio_custodio_de_faria_filter_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "3eb8bf920394",
+    "roaster": "h2o",
+    "name": "Аруша Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tanzania_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "aa6d313e4b07",
+    "roaster": "h2o",
+    "name": "Аруша Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tanzania_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "1f8994e85fdc",
+    "roaster": "h2o",
+    "name": "Бегас Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_begas_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "0409a475c69f",
+    "roaster": "h2o",
+    "name": "Бегас Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_begas_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "b921b0a9b045",
+    "roaster": "h2o",
+    "name": "Гуджи Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_filter_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "a5bf22322323",
+    "roaster": "h2o",
+    "name": "Гуджи Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "6e226d249b30",
+    "roaster": "h2o",
+    "name": "Гуджи Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "288c3110abaa",
+    "roaster": "h2o",
+    "name": "Дарк Джул Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_jul_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "d63af261cf64",
+    "roaster": "h2o",
+    "name": "Дарк Джул Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_jul_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "21d174e911c7",
+    "roaster": "h2o",
+    "name": "Дарк Моро Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_moro_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "775b8d3e1c14",
+    "roaster": "h2o",
+    "name": "Дарк Моро Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_moro_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "000185548bf5",
+    "roaster": "h2o",
+    "name": "Декаф Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_guatemala_arabica_l_b_decaf_blend_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "a788dc7b7a33",
+    "roaster": "h2o",
+    "name": "Джамбо Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_jumbo_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "7588cf61a856",
+    "roaster": "h2o",
+    "name": "Джамбо Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_jumbo_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "dfc22b99757b",
+    "roaster": "h2o",
+    "name": "Инкис Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_inki_s_blend_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "c618db01c238",
+    "roaster": "h2o",
+    "name": "Инкис Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_inki_s_blend_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "4685463ad52f",
+    "roaster": "h2o",
+    "name": "Колибри Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colibri_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "694b7d54a96c",
+    "roaster": "h2o",
+    "name": "Колибри Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colibri_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "6be51edca13f",
+    "roaster": "h2o",
+    "name": "Муремуре Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ruanda_muremure_filtr_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "f88bb55d271d",
+    "roaster": "h2o",
+    "name": "Нео Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_neo_blend_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "7611ce36a1f1",
+    "roaster": "h2o",
+    "name": "Нео Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_neo_blend_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "4bdbc5263b5b",
+    "roaster": "h2o",
+    "name": "Рувензори Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_uganda_ruvenzori_filtr_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "960b32954ef8",
+    "roaster": "h2o",
+    "name": "Сан Игнасио Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_n2o_san_ignacio_filter_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "04a320ec7989",
+    "roaster": "h2o",
+    "name": "Сидамо Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_sidamo_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "9b087dabde92",
+    "roaster": "h2o",
+    "name": "Сидамо Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_sidamo_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "ca70d56a5d0b",
+    "roaster": "h2o",
+    "name": "Симао Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_china_simao_mellow_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "733ea529d573",
+    "roaster": "h2o",
+    "name": "Симао Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_china_simao_mellow_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "c0fc20503178",
+    "roaster": "h2o",
+    "name": "Тубра Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tubra_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "c6885e3c2091",
+    "roaster": "h2o",
+    "name": "Тубра Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tubra_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "38c0ef268b91",
+    "roaster": "h2o",
+    "name": "Уила Кондор Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_kolumbiya_uila_kondor_filtr_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "3c16d6bffa03",
+    "roaster": "h2o",
+    "name": "Феникс Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fenix_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "9c401c28c9de",
+    "roaster": "h2o",
+    "name": "Феникс Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fenix_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "d828b19a8cf5",
+    "roaster": "h2o",
+    "name": "Фэнси Эспрессо, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fancy_espresso_svezheobzharennyy_1kg/",
+    "back": true
+   },
+   {
+    "id": "ecd3b78db407",
+    "roaster": "h2o",
+    "name": "Фэнси Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fancy_espresso_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "d2a3919e734f",
+    "roaster": "h2o",
+    "name": "Эрнандо Арсилья Фильтр, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colombia_hernando_arcila_filter_svezheobzharennyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "1b408cfdc113",
+    "roaster": "h2o",
+    "name": "Новогодний кофе Гондурас Валерио Диас Эспрессо, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kofe_v_zernakh_ng_gonduras_valerio_dias_espresso_250gr/",
+    "back": true
+   },
+   {
+    "id": "8565b8fcf8b7",
+    "roaster": "h2o",
+    "name": "Разравниватель для кофе, 58 мм",
+    "url": "https://h2ocompany.ru/catalog/razravnivatel_d_kofe_58_mm/",
+    "back": true
+   },
+   {
+    "id": "4b7ec628d11f",
+    "roaster": "h2o",
+    "name": "Бариста Лайн КМ-2 Порошок для очистки кофемолок, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/barista_layn_km_2_poroshok_dlya_ochistki_kofemolok_1kg/",
+    "back": true
+   },
+   {
+    "id": "1fb540506107",
+    "roaster": "h2o",
+    "name": "Alpuro A5 Средство для удаления кофейных масел, 100 таблеток",
+    "url": "https://h2ocompany.ru/catalog/alpuro_a5_sredstvo_dlya_udaleniya_kofeynykh_masel_tabletki_100_sht_/",
+    "back": true
+   },
+   {
+    "id": "6e938aab4776",
+    "roaster": "h2o",
+    "name": "ALPURO A6 Порошок от кофейных масел, 1 кг",
+    "url": "https://h2ocompany.ru/catalog/alpuro_a6_poroshok_ot_kofeynykh_masel_1kg/",
+    "back": true
+   },
+   {
+    "id": "157bdff2f1ab",
+    "roaster": "h2o",
+    "name": "Пуэр Тулинь \"701\", 400 гр",
+    "url": "https://h2ocompany.ru/catalog/puer_tulin_701_400_gr_chernyy_v_forme_blina/",
+    "back": true
+   },
+   {
+    "id": "a2d8894a543c",
+    "roaster": "h2o",
+    "name": "Мате, 100 гр",
+    "url": "https://h2ocompany.ru/catalog/mate_pagiarito_traditional_tradits_y_yuzhnoamerikanskiy_napitok_100gr/",
+    "back": true
+   },
+   {
+    "id": "0d97efb9c6a2",
+    "roaster": "h2o",
+    "name": "Здоровый сон, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/zdorovyy_son_premialnaya_travyanaya_smes_premialnyy_250gr/",
+    "back": true
+   },
+   {
+    "id": "afa815158923",
+    "roaster": "h2o",
+    "name": "Мате, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/mate_organic_yerba_mate_tradits_y_yuzhnoamerikanskiy_napitok_250gr/",
+    "back": true
+   },
+   {
+    "id": "a6ca9ccd43af",
+    "roaster": "h2o",
+    "name": "Каркаде, 50 гр",
+    "url": "https://h2ocompany.ru/catalog/karkade_traditsionnyy_napitok_50gr/",
+    "back": true
+   },
+   {
+    "id": "1e0b775fb857",
+    "roaster": "h2o",
+    "name": "Пуэр Шен Сягуань «Тецзи», 100 гр",
+    "url": "https://h2ocompany.ru/catalog/puer_syaguan_tetszi_100_gr_zelenyy_v_forme_chashi_to_cha/",
+    "back": true
+   },
+   {
+    "id": "231c36605ac8",
+    "roaster": "h2o",
+    "name": "Пуэр Тулинь \"Фэнхуан 803\" То Ча, 100 гр",
+    "url": "https://h2ocompany.ru/catalog/puer_tulin_fenkhuan_803_100_gr_chernyy_v_forme_chashi_to_cha/",
+    "back": true
+   },
+   {
+    "id": "bf16c3e16e68",
+    "roaster": "h2o",
+    "name": "Киоко Koto Harmony Китайский улун, 150 шт",
+    "url": "https://h2ocompany.ru/catalog/kioko_koto_harmony_kitayskiy_ulun_150sht_2gr_/",
+    "back": true
+   },
+   {
+    "id": "58d1aaee0824",
+    "roaster": "h2o",
+    "name": "Киоко Ren English Breakfast Английский завтрак, 150 шт",
+    "url": "https://h2ocompany.ru/catalog/kioko_ren_english_breakfast_angliyskiy_zavtrak_150sht_2_2gr_/",
+    "back": true
+   },
+   {
+    "id": "542a0ac5bd01",
+    "roaster": "h2o",
+    "name": "Какао-смесь Chocomatic, 250 гр",
+    "url": "https://h2ocompany.ru/catalog/kakao_smes_h2o_chocomatic_250gr/",
+    "back": true
+   },
+   {
+    "id": "dd51e4ecfe9d",
+    "roaster": "h2o",
+    "name": "Топпинг Карамель, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_karamel_1kg/",
+    "back": true
+   },
+   {
+    "id": "b9ce58afab14",
+    "roaster": "h2o",
+    "name": "Топпинг Клубника, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_klubnika_1kg/",
+    "back": true
+   },
+   {
+    "id": "8573427cf289",
+    "roaster": "h2o",
+    "name": "Топпинг Халва, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_khalva_1kg/",
+    "back": true
+   },
+   {
+    "id": "9a8d07eb46da",
+    "roaster": "h2o",
+    "name": "Топпинг Соленая карамель, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_solenaya_karamel_1kg/",
+    "back": true
+   },
+   {
+    "id": "8f6258c27906",
+    "roaster": "h2o",
+    "name": "Топпинг Вишня, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_vishnya_1kg/",
+    "back": true
+   },
+   {
+    "id": "afc05e38df25",
+    "roaster": "h2o",
+    "name": "Топпинг Малина, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_malina_1kg/",
+    "back": true
+   },
+   {
+    "id": "53f7d2a29374",
+    "roaster": "h2o",
+    "name": "Топпинг Банан, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_banan_1kg/",
+    "back": true
+   },
+   {
+    "id": "55c53ff3bb24",
+    "roaster": "h2o",
+    "name": "Топпинг Ваниль, 1кг",
+    "url": "https://h2ocompany.ru/catalog/royal_cane_topping_vanil_1kg/",
+    "back": true
+   },
+   {
+    "id": "5c9a97501be3",
+    "roaster": "h2o",
+    "name": "CLAVIS лаванда, зизифора, кактус 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_lavanda_zizifora_kaktus_0_75l/",
+    "back": true
+   },
+   {
+    "id": "569ca3ba16a8",
+    "roaster": "h2o",
+    "name": "CLAVIS лимонный тарт, сенча, ваниль 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_limonnyy_tart_sencha_vanil_0_75l/",
+    "back": true
+   },
+   {
+    "id": "7b6c69bab940",
+    "roaster": "h2o",
+    "name": "CLAVIS арбуз, безалкогольный биттер 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_arbuz_bezalkogolnyy_bitter_0_75l/",
+    "back": true
+   },
+   {
+    "id": "b05f45536e13",
+    "roaster": "h2o",
+    "name": "CLAVIS пандан, банан, безалкогольный вермут 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_pandan_banan_bezalkogolnyy_vermut_0_75l/",
+    "back": true
+   },
+   {
+    "id": "04d26e5bdc63",
+    "roaster": "h2o",
+    "name": "CLAVIS киви, крыжовник, эстрагон 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_kivi_kryzhovnik_estragon_0_75l/",
+    "back": true
+   },
+   {
+    "id": "2ee539941874",
+    "roaster": "h2o",
+    "name": "CLAVIS базилик 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_bazilik_0_75l/",
+    "back": true
+   },
+   {
+    "id": "fdabda3b8c27",
+    "roaster": "h2o",
+    "name": "CLAVIS фейхоа, клубника, мята 0,75л",
+    "url": "https://h2ocompany.ru/catalog/sirop_na_rastit_syre_clavis_feykhoa_klubnika_myata_0_75l/",
+    "back": true
+   },
+   {
+    "id": "0789a9ab478b",
+    "roaster": "h2o",
+    "name": "CLAVIS жимолость, земляника, смородина 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_zhimolost_zemlyanika_smorodina_0_75l/",
+    "back": true
+   },
+   {
+    "id": "5e430b389f81",
+    "roaster": "h2o",
+    "name": "CLAVIS Special Bellini 0,75л",
+    "url": "https://h2ocompany.ru/catalog/napitok_negaz_clavis_special_bellini_0_75l/",
+    "back": true
+   },
+   {
+    "id": "e4745ed975cd",
+    "roaster": "h2o",
+    "name": "Термометр цифровой",
+    "url": "https://h2ocompany.ru/catalog/termometr_tsifrovoy/",
+    "back": true
+   },
+   {
+    "id": "1688bcc96d7d",
+    "roaster": "h2o",
+    "name": "Ложечка для Матчи",
+    "url": "https://h2ocompany.ru/catalog/lozhechka_dlya_matcha_sht/",
+    "back": true
+   },
+   {
+    "id": "4731c82e337f",
+    "roaster": "h2o",
+    "name": "Подставка–подогреватель Лилия, 120 мм",
+    "url": "https://h2ocompany.ru/catalog/podstavka_podogrevatel_liliya_podium_iz_zharoproch_stekla_120mm/",
+    "back": true
+   },
+   {
+    "id": "cdf55f47ce15",
+    "roaster": "h2o",
+    "name": "Френч-Пресс",
+    "url": "https://h2ocompany.ru/catalog/french_press_morion_600_ml/",
+    "back": true
+   },
+   {
+    "id": "e9415496e898",
+    "roaster": "h2o",
+    "name": "Чаша для Матчи, Малая",
+    "url": "https://h2ocompany.ru/catalog/chasha_dlya_matcha_malaya_keramika/",
+    "back": true
+   },
+   {
+    "id": "9a83ada444b3",
+    "roaster": "h2o",
+    "name": "Нож для Пуэра, металл",
+    "url": "https://h2ocompany.ru/catalog/nozh_dlya_puera_metall/",
+    "back": true
+   },
+   {
+    "id": "630bacbe67d8",
+    "roaster": "h2o",
+    "name": "Подставка-подогреватель Тама, 150 мм",
+    "url": "https://h2ocompany.ru/catalog/podstavka_podogrevatel_tama_iz_zharoprochnogo_stekla_150mm_bolshaya/",
+    "back": true
+   },
+   {
+    "id": "f94ae54ae12c",
+    "roaster": "h2o",
+    "name": "Трубочка Бомбилья разборная, серебро",
+    "url": "https://h2ocompany.ru/catalog/trubochka_bombilya_razbornaya_serebro_h_19_5sm/",
+    "back": true
+   },
+   {
+    "id": "272e6fe20f8e",
+    "roaster": "h2o",
+    "name": "Щетка для чистки",
+    "url": "https://h2ocompany.ru/catalog/shchetka_dlya_chistki/",
+    "back": true
+   },
+   {
+    "id": "50aaabf8227f",
+    "roaster": "h2o",
+    "name": "Чайный набор Классический",
+    "url": "https://h2ocompany.ru/catalog/nabor_chernyy_sample_box_8_kubov_sht/",
+    "back": true
+   },
+   {
+    "id": "e064771b91c2",
+    "roaster": "h2o",
+    "name": "Чайный набор Экзотик",
+    "url": "https://h2ocompany.ru/catalog/nabor_sempl_8_kubov_ekzotik_sht/",
+    "back": true
+   },
+   {
+    "id": "9a47328ad354",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte с лимонной меренгой",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_tart_s_limonnoy_merengoy_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "8d8688e495c7",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Банановое мороженое с соленой карамелью",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_bananovoe_morozhenoe_s_solenoy_karamelyu_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "3a8e1c339f9e",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Вишневая панакота",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnevaya_panakota_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "e0067980d1cc",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Грушевый вупи-пай",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_grushevyy_vupi_pay_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "7c09ec5c6ccb",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Малиново-яблочный моти",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_malinovo_yablochnyy_moti_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "2ffdc0def086",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Цитрусовый раф",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_tsitrusovyy_raf_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "f5238b39fc8b",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Черничный пломбир",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_chernichnyy_plombir_0_5kg_/",
+    "back": true
+   },
+   {
+    "id": "0e845fd7ddee",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Арахисовая халва",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_arakhisovaya_khalva_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "207e4612eafa",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Кокос-малина",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kokos_malina_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "d449af32efe9",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Тыквенный кранч с арахисом",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_tykvennyy_kranch_s_arakhisom_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "eb3516120082",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Крекер с солью",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kreker_s_solyu_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "f8060c10fa40",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Убе, персик, груша",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_ube_persik_grusha_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "831d10b24755",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Земляничный штрудель с инжиром",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_zemlyanichnyy_shtrudel_s_inzhirom_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "8cfadad25005",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Каштановый монбан",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kashtanovyy_monban_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "bccf4764c173",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Вишня Амарена-рикотта-какао",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnya_amarena_rikotta_kakao_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "6c8038bf6bb1",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Черемуховый торт",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_cheremukhovyy_tort_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "b2cf600c3556",
+    "roaster": "h2o",
+    "name": "Основа Cream Latte Сбитень с медом и девятью специями",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_sbiten_s_medom_i_devyatyu_spetsiyami_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "6724cb20645e",
+    "roaster": "h2o",
+    "name": "Основа Matcha Latte Зеленая инжирно-яблочная",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_zelenaya_inzhirno_yablochnaya_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "1948a550f707",
+    "roaster": "h2o",
+    "name": "Основа Matcha Latte Розовая сакура-миндаль",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_rozovaya_sakura_mindal_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "be0e46bf0d26",
+    "roaster": "h2o",
+    "name": "Основа Matcha Latte Жёлтая груша-манго",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_zhyeltaya_grusha_mango_500_gr/",
+    "back": true
+   },
+   {
+    "id": "ddf7b80d6dc7",
+    "roaster": "h2o",
+    "name": "Основа Milk Shake Банановая гранола",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_milk_shake_bananovaya_granola_500gr/",
+    "back": true
+   },
+   {
+    "id": "53a9ad2561be",
+    "roaster": "h2o",
+    "name": "Пена Ваниль-зеленая мята",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_foamer_pena_vanil_zelenaya_myata_0_25kg/",
+    "back": true
+   },
+   {
+    "id": "eb36733e7614",
+    "roaster": "h2o",
+    "name": "Пена кокосовая",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_foamer_pena_kokosovaya_0_25kg/",
+    "back": true
+   },
+   {
+    "id": "a5d15c8f412b",
+    "roaster": "h2o",
+    "name": "Пена зеленый виноград-лимон",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_foamer_pena_zelenyy_vinograd_limon_0_25kg/",
+    "back": true
+   },
+   {
+    "id": "87d6f1bf1518",
+    "roaster": "h2o",
+    "name": "Основа Chai Latte Азиатский мотив",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_chai_latte_aziatskiy_motiv_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "69985a1d28e5",
+    "roaster": "h2o",
+    "name": "Основа Berry Jam Брусничный глинтвейн",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_berry_jam_brusnichnyy_glintveyn_0_5kg/",
+    "back": true
+   },
+   {
+    "id": "074782f4c296",
+    "roaster": "h2o",
+    "name": "Посыпка Grainy Glaze Пурпурная маракуйя",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_purpurnaya_marakuyya_0_1kg/",
+    "back": true
+   },
+   {
+    "id": "de3080688a1d",
+    "roaster": "h2o",
+    "name": "Посыпка Grainy Glaze Взрывной барбарис",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_vzryvnoy_barbaris_0_1kg/",
+    "back": true
+   },
+   {
+    "id": "ec37d4b57801",
+    "roaster": "h2o",
+    "name": "Посыпка Grainy Glaze Взрывная карамель",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_vzryvnaya_karamel_0_1kg/",
+    "back": true
+   },
+   {
+    "id": "8028fab7b715",
+    "roaster": "h2o",
+    "name": "Посыпка Grainy Glaze Вишня-кешью",
+    "url": "https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_vishnya_keshyu_0_1kg/",
+    "back": true
+   },
+   {
+    "id": "0d2fe54b13c9",
+    "roaster": "h2o",
+    "name": "Чайный набор «Новогодний»",
+    "url": "https://h2ocompany.ru/catalog/nabor_ng_2024_sempl_8_kubov_sezonnyy_sht/",
+    "back": true
+   },
+   {
+    "id": "8364af59cd6e",
+    "roaster": "h2o",
+    "name": "Адвент-календарь «Новогодний»",
+    "url": "https://h2ocompany.ru/catalog/advent_kalendar_ng_2025_upak/",
+    "back": true
+   },
+   {
+    "id": "dfbeb341e900",
+    "roaster": "fauno",
+    "name": "Ethimen Filtro Blend",
+    "url": "https://fauno.coffee/catalog/ethimen-filtro-blend",
+    "back": true
+   },
+   {
+    "id": "3dc41300c9bb",
+    "roaster": "madheads",
+    "name": "Cкляний сервер ORIGAMI Glass Coffee Server with HARIO",
+    "url": "https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "ff02a992c508",
+    "roaster": "solo",
+    "name": "Молочный топпинг ПРЕМИУМ SOLO 1 кг",
+    "url": "https://solocoffee.ru/product/molochnyj-topping-pemium-solo-1-kg/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "6d274f902230",
+    "roaster": "specialtyru",
+    "name": "Kof Колумбия Толима Планадас Лас Гарзас, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kof-kolumbiya-tolima-planadas-las-garzas-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "738e2cf2c57e",
+    "roaster": "specialtyru",
+    "name": "Сварщица Екатерина Колумбия Уила Мартинес катурра, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-svarshchitsa-ekaterina-kolumbiya-uila-martines-katurra-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b1c5cb23de9c",
+    "roaster": "specialtyru",
+    "name": "Сварщица Екатерина Эфиопия Гигеса, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-svarshchitsa-ekaterina-efiopiya-gigesa-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "785f2ddb67eb",
+    "roaster": "specialtyru",
+    "name": "Сок Колумбия Толима Эль Вергель Пинк Панч, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-kolumbiya-tolima-el-vergel-pink-panch-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f82ceb582596",
+    "roaster": "triptych",
+    "name": "Колумбия Маурисио Хименес",
+    "url": "https://triptychcoffee.com/espresso/tproduct/385504162303-kolumbiya-maurisio-himenes",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "6fb00fc22d33",
+    "roaster": "welder",
+    "name": "Колумбия Эль Чиспа из бочки",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_el_chispa_iz_bochki/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "ade990ba5965",
+    "roaster": "welder",
+    "name": "Коста-Рика Кеннет Мадригаль",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_kennet_madrigal/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

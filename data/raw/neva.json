@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 92,
-  "seconds": 1565.9,
+  "seconds": 1884.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-24T06:36:17+00:00"
+  "at": "2026-12-25T06:36:45+00:00"
  },
  "items": [
   {
@@ -2134,23 +2134,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
-   "name": "Гватемала Пампохила (фильтр)",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 685.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/colombia-wush-wush/",
    "name": "Колумбия Вуш Вуш",
    "description": "",
@@ -2168,10 +2151,10 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
-   "name": "Колумбия Асокафе",
+   "url": "https://nevacoffee.ru/catalog/coffee/gvatemala-pampokhila-filtr/",
+   "name": "Гватемала Пампохила (фильтр)",
    "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/435/03goehdt7g3unmlw7v3yuj6nhesd1guo.webp",
    "category": "",
    "specs": {},
    "gallery": [],
@@ -2179,7 +2162,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 590.0,
+     "price": 685.0,
      "available": true
     }
    ]
@@ -2197,6 +2180,23 @@
     {
      "weight_g": 200,
      "price": 506.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/colombia-asocafe/",
+   "name": "Колумбия Асокафе",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/383/navt02itoyrume3clsdzmbsy7ysktfkz.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 590.0,
      "available": true
     }
    ]

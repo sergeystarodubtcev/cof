@@ -3,10 +3,10 @@
   "id": "torrefacto",
   "platform": "bitrix+generic",
   "items": 562,
-  "seconds": 1324.6,
+  "seconds": 1669.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-24T06:30:46+00:00"
+  "at": "2026-12-25T06:31:11+00:00"
  },
  "items": [
   {
@@ -12735,7 +12735,7 @@
     {
      "weight_g": null,
      "price": 650.0,
-     "available": false
+     "available": true
     },
     {
      "weight_g": 250,
@@ -12745,7 +12745,7 @@
     {
      "weight_g": null,
      "price": 650.0,
-     "available": false
+     "available": true
     },
     {
      "weight_g": null,
@@ -13734,27 +13734,27 @@
     "Урожай": "2025"
    },
    "gallery": [],
-   "available": true,
+   "available": false,
    "variants": [
     {
      "weight_g": null,
      "price": 440.0,
-     "available": true
+     "available": false
     },
     {
      "weight_g": 250,
      "price": 810.0,
-     "available": true
+     "available": false
     },
     {
      "weight_g": null,
      "price": 440.0,
-     "available": true
+     "available": false
     },
     {
      "weight_g": null,
      "price": 810.0,
-     "available": true
+     "available": false
     }
    ]
   },
