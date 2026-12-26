@@ -31384,5 +31384,474 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-26T06:33:51+00:00",
+  "added": [
+   {
+    "id": "1cf1bdf64981",
+    "roaster": "tasty",
+    "name": "Гватемала SL28 Санта-Ана",
+    "url": "https://shop.tastycoffee.ru/coffee/guatemala-sl28-santa-ana",
+    "back": false
+   },
+   {
+    "id": "893c33195115",
+    "roaster": "tasty",
+    "name": "Руанда Ругали",
+    "url": "https://shop.tastycoffee.ru/coffee/rwanda-rugali-2026",
+    "back": false
+   },
+   {
+    "id": "773db5a0fb96",
+    "roaster": "tasty",
+    "name": "Колумбия Папайо Кебрадитас",
+    "url": "https://shop.tastycoffee.ru/coffee/colombia-papayo-quebraditas",
+    "back": false
+   },
+   {
+    "id": "bebe145023c2",
+    "roaster": "yankeesierra",
+    "name": "Ethiopia Chelechele",
+    "url": "https://yankeesierra.ru/catalog/espresso/Ethiopia-Chelechele",
+    "back": false
+   },
+   {
+    "id": "e221593bd9f4",
+    "roaster": "specialtyru",
+    "name": "Субмарина Кения Кириньяга Кайнамуи, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-keniya-kirinyaga-kaynamui-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "1dd5db2d88b0",
+    "roaster": "specialtyru",
+    "name": "Субмарина Milk Китай Юньнань, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-yunnan-milk-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "813765d76023",
+    "roaster": "specialtyru",
+    "name": "Субмарина Milk Колумбия Антьокия, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-antokiya-milk-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "839759bb712e",
+    "roaster": "specialtyru",
+    "name": "Субмарина Панама Тьеррас Альтас Найнти Плас, эспрессо, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-panama-terras-altas-naynti-plas-espresso-100-g/",
+    "back": false
+   },
+   {
+    "id": "9a322a6b50f9",
+    "roaster": "specialtyru",
+    "name": "Субмарина Колумбия Перископ Невадо, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-nevado-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "02f551899539",
+    "roaster": "specialtyru",
+    "name": "Субмарина Индонезия Бенер Мерия, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-indoneziya-bener-meriya-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "19aa161c7f35",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бленд Как шампанское, только кофе, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kak-shampanskoe-tolko-kofe-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "503061e058ce",
+    "roaster": "specialtyru",
+    "name": "Субмарина Китай Тяньюй, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-tyanyuy-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "346a0f79d506",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бразилия Перископ Мармелада, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-braziliya-periskop-marmelada-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "bb0a4232e362",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бразилия Перископ Хосе Карлос, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-braziliya-periskop-khose-karlos-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "6d3b1a1695c1",
+    "roaster": "specialtyru",
+    "name": "Субмарина Колумбия Уила Аспротимана, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-uila-asprotimana-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "346e980d5ade",
+    "roaster": "specialtyru",
+    "name": "Субмарина Колумбия Перископ Изабелла, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-izabella-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "256272b37b87",
+    "roaster": "specialtyru",
+    "name": "Субмарина Колумбия Перископ Пакамара, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-pakamara-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "9121c685cc0b",
+    "roaster": "specialtyru",
+    "name": "Субмарина Колумбия Перископ Эль Вергель, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-el-vergel-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "9355ef75bb25",
+    "roaster": "specialtyru",
+    "name": "Субмарина Эфиопия Сидамо Декаф, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-dekaf-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "5a308566f7e5",
+    "roaster": "specialtyru",
+    "name": "Субмарина Эфиопия Сидамо Айла Бомбе, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-ayla-bombe-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "815d601d5e24",
+    "roaster": "specialtyru",
+    "name": "Субмарина Эфиопия Иргачеффе Конга, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-irgacheffe-konga-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "df39f283bf0e",
+    "roaster": "specialtyru",
+    "name": "Субмарина Milk Эфиопия Сидамо, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-milk-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "24f3f6411889",
+    "roaster": "specialtyru",
+    "name": "Субмарина Йемен Хараз, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-yemen-kharaz-filtr-100-gr/",
+    "back": true
+   },
+   {
+    "id": "d448f38a5ce2",
+    "roaster": "specialtyru",
+    "name": "Субмарина Китай Хуангуан, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-khuanguan-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "0d8e6ee1d2c0",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бленд Мандариновый пунш, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-mandarinovyy-punsh-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "8ab79fa3d2ba",
+    "roaster": "specialtyru",
+    "name": "Субмарина Сальвадор Перископ Пакамара, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-pakamara-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "7179cd1bc17c",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kofeynyy-glintveyn-filtr-100-g/",
+    "back": false
+   },
+   {
+    "id": "57230e09e553",
+    "roaster": "specialtyru",
+    "name": "Субмарина Гондурас Ронни Габри, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gonduras-ronni-gabri-filtr-200-g/",
+    "back": false
+   },
+   {
+    "id": "62f53d24fc1e",
+    "roaster": "specialtyru",
+    "name": "Субмарина Коста-Рика Центральная долина Сонора, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kosta-rika-tsentralnaya-dolina-sonora-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "90cffe885865",
+    "roaster": "specialtyru",
+    "name": "Субмарина Вьетнам Блю Сон Ла, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-vetnam-blyu-son-la-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "21ee701e214d",
+    "roaster": "specialtyru",
+    "name": "Субмарина Гватемала Перископ Сан Педро, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gvatemala-periskop-san-pedro-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "2cb46ced4402",
+    "roaster": "specialtyru",
+    "name": "Субмарина Сальвадор Перископ Санта Тереза, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-santa-tereza-espresso-200-g/",
+    "back": false
+   },
+   {
+    "id": "6a0f112f58a1",
+    "roaster": "specialtyru",
+    "name": "Субмарина Вьетнам Блю Сон Ла, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-vetnam-blyu-son-la-espresso-200-gr/",
+    "back": false
+   },
+   {
+    "id": "0a35b8a15f88",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бразилия Перископ Мармелада, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-braziliya-periskop-marmelada-espresso-200-gr/",
+    "back": true
+   },
+   {
+    "id": "533fa1c54daa",
+    "roaster": "bolshe",
+    "name": "Как раньше только лучше",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe",
+    "back": true
+   },
+   {
+    "id": "d7d06a90a71d",
+    "roaster": "welder",
+    "name": "Перу Сан Хосе де Лордес",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/peru_san_khose_de_lordes/",
+    "back": true
+   },
+   {
+    "id": "cd1acfabbd3e",
+    "roaster": "welder",
+    "name": "Руанда Кабуе",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_kabue_/",
+    "back": true
+   },
+   {
+    "id": "6fb00fc22d33",
+    "roaster": "welder",
+    "name": "Колумбия Эль Чиспа из бочки",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_el_chispa_iz_bochki/",
+    "back": true
+   },
+   {
+    "id": "fc89a877fc3d",
+    "roaster": "welder",
+    "name": "Руанда Суса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_susa/",
+    "back": true
+   },
+   {
+    "id": "9c75782e7300",
+    "roaster": "welder",
+    "name": "Кения Олбаната",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_olbanata/",
+    "back": true
+   },
+   {
+    "id": "ade990ba5965",
+    "roaster": "welder",
+    "name": "Коста-Рика Кеннет Мадригаль",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_kennet_madrigal/",
+    "back": true
+   },
+   {
+    "id": "10d2ce6debd6",
+    "roaster": "welder",
+    "name": "Коста-Рика Уильям Мора",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/",
+    "back": true
+   },
+   {
+    "id": "8338dddab01b",
+    "roaster": "welder",
+    "name": "Коста-Рика Сан Хуанильо Миленио",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_san_khuanilo_milenio/",
+    "back": true
+   },
+   {
+    "id": "4492ed3da3df",
+    "roaster": "welder",
+    "name": "Руанда Кизибере Хилл",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/",
+    "back": true
+   },
+   {
+    "id": "1b4208f6355d",
+    "roaster": "welder",
+    "name": "Колумбия Vecinos: Леонель Гутьеррес",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_vecinos_leonel_guterres/",
+    "back": true
+   },
+   {
+    "id": "b85fa8f134ad",
+    "roaster": "welder",
+    "name": "Коста-Рика Эстебан Замора",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_esteban_zamora/",
+    "back": true
+   },
+   {
+    "id": "9d1ede0eb60c",
+    "roaster": "welder",
+    "name": "Колумбия Ла Виолета Ф6",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_la_violeta_f6/",
+    "back": true
+   },
+   {
+    "id": "7d2b822050a2",
+    "roaster": "welder",
+    "name": "Эфиопия Татату 120 часов",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_tatatu_120_chasov/",
+    "back": true
+   },
+   {
+    "id": "65391032046c",
+    "roaster": "welder",
+    "name": "Руанда Суса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_susa/",
+    "back": true
+   },
+   {
+    "id": "bf3adf4d6c30",
+    "roaster": "welder",
+    "name": "Кения Олбаната",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/keniya_olbanata/",
+    "back": true
+   },
+   {
+    "id": "7d475a41296c",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/skidki/ruanda-jan-bosko-batch-bryu",
+    "back": false
+   },
+   {
+    "id": "ba6911690232",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/skidki/ruanda-nyamashike-hills",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "e49b9f72d6b0",
+    "roaster": "bolshe",
+    "name": "Бразилия Суль де Минас",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-940058926032-braziliya-sul-de-minas",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b1dfb984ffa0",
+    "roaster": "bolshe",
+    "name": "Какао Кокосовый микс",
+    "url": "https://bolshecoffee.ru/tproduct/1-246461685803-kakao-kokosovii-miks",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "897ba5604117",
+    "roaster": "bolshe",
+    "name": "Руанда Ньяругенге",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-733268388203-ruanda-nyarugenge",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3bfb255a86a9",
+    "roaster": "botanica",
+    "name": "Бленд Амазонс",
+    "url": "https://botanicacoffee.ru/07658",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c27ffe78d45a",
+    "roaster": "botanica",
+    "name": "Кения Киавамуру",
+    "url": "https://botanicacoffee.ru/keniakiavamuru",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2cd40a45c243",
+    "roaster": "botanica",
+    "name": "Кения Мигори",
+    "url": "https://botanicacoffee.ru/kenya-migori-yellow-microlot",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c28c3d2525b7",
+    "roaster": "specialtyru",
+    "name": "Микале Бразилия Можиана Новый год, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-mozhiana-novyy-god-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "83b550fbc0d3",
+    "roaster": "specialtyru",
+    "name": "Нефть Руанда Уйе Гишамву, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-ruanda-uye-gishamvu-filtr-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "19d56edc9df9",
+    "roaster": "specialtyru",
+    "name": "Сварщица Екатерина Руанда Ньямашеке Суса, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-svarshchitsa-ekaterina-ruanda-nyamasheke-susa-filtr-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7401e7a4eaf5",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Christmas Blend 2027, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-christmas-blend-2027-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "13f6dbdda46f",
+    "roaster": "specialtyru",
+    "name": "Юнат Кения Киамбу Мтаро, фильтр 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-keniya-kiambu-mtaro-filtr-250-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e51430b0f58c",
+    "roaster": "tasty",
+    "name": "Йемен Манаха Анаэробный",
+    "url": "https://shop.tastycoffee.ru/coffee/yemen-manaha-anaerobic",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "347a1b4c13e6",
+    "roaster": "torrefacto",
+    "name": "Эфиопия Бале Форест\nЗеленый кофе",
+    "url": "https://www.torrefacto.ru/catalog/green/ethiopia-bale-forest/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5f68e6cdc528",
+    "roaster": "torrefacto",
+    "name": "Эфиопия Иргачеффе Конга\nЗеленый кофе",
+    "url": "https://www.torrefacto.ru/catalog/green/ethiopia-yirgacheffe-konga/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

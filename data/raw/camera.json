@@ -3,10 +3,10 @@
   "id": "camera",
   "platform": "tilda",
   "items": 17,
-  "seconds": 31.9,
+  "seconds": 44.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-25T06:03:54+00:00"
+  "at": "2026-12-26T05:56:37+00:00"
  },
  "items": [
   {
@@ -692,6 +692,20 @@
     {
      "weight_g": null,
      "price": 830.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://camcoffee.ru/drip_mix_12",
+   "name": "Ассорти дрип-пакетов, 12 шт.",
+   "description": "12 дрип-пакетов с фильтр-кофе Camera Obscura",
+   "image": "https://static.tildacdn.com/stor3461-6537-4636-a337-663632633662/19057023.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1395.0,
      "available": true
     }
    ]
@@ -1455,20 +1469,6 @@
     {
      "weight_g": 1000,
      "price": 4220.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://camcoffee.ru/drip_mix_12",
-   "name": "Ассорти дрип-пакетов, 12 шт.",
-   "description": "12 дрип-пакетов с фильтр-кофе Camera Obscura",
-   "image": "https://static.tildacdn.com/stor3461-6537-4636-a337-663632633662/19057023.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1395.0,
      "available": true
     }
    ]

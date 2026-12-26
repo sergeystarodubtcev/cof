@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 462,
-  "seconds": 1009.3,
+  "items": 461,
+  "seconds": 1172.5,
   "ok": true,
   "error": null,
-  "at": "2026-12-25T06:20:12+00:00"
+  "at": "2026-12-26T06:15:25+00:00"
  },
  "items": [
   {
@@ -122,6 +122,7 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/mono_filter/brazil-iguasu.png",
    "category": "",
    "specs": {
+    "Сорт": "недели",
     "Степень обжарки": "фильтр",
     "Регион": "Суль-де-Минас",
     "Способ обработки": "натуральный",
@@ -132,12 +133,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 769.0,
+     "price": 649.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 2609.0,
+     "price": 2159.0,
      "available": true
     }
    ]
@@ -149,7 +150,6 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/mono_espresso/berry_250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "тёмная, эспрессо",
     "Регион": "Бразилия, Эфиопия",
     "Способ обработки": "смесь"
@@ -159,12 +159,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 679.0,
+     "price": 799.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 2199.0,
+     "price": 2719.0,
      "available": true
     }
    ]
@@ -202,6 +202,7 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/mono/colombia-bogota-250.png",
    "category": "",
    "specs": {
+    "Сорт": "недели",
     "Степень обжарки": "эспрессо",
     "Регион": "Уила",
     "Способ обработки": "мытый",
@@ -212,12 +213,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 849.0,
+     "price": 719.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 2889.0,
+     "price": 2379.0,
      "available": true
     }
    ]
@@ -229,7 +230,6 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/mono_filter/batch-new-250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "фильтр",
     "Способ обработки": "смесь"
    },
@@ -238,12 +238,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 739.0,
+     "price": 869.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 2429.0,
+     "price": 2949.0,
      "available": true
     }
    ]
@@ -604,13 +604,72 @@
    ]
   },
   {
+   "url": "https://shop.tastycoffee.ru/coffee/guatemala-sl28-santa-ana",
+   "name": "Гватемала SL28 Санта-Ана",
+   "description": "Гватемала SL28 Санта-Ана, натуральный — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/guatemala-sl28-santa-ana-250.png",
+   "category": "",
+   "specs": {
+    "Сорт": "недели",
+    "Степень обжарки": "фильтр",
+    "Регион": "Санта-Роза",
+    "Способ обработки": "натуральный",
+    "Высота произрастания": "1600–1815 м",
+    "Урожай": "2026",
+    "Разновидность": "SL28"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1079.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3569.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/rwanda-rugali-2026",
+   "name": "Руанда Ругали",
+   "description": "Руанда Ругали, мытый — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/rwanda-rugali-2026-250.png",
+   "category": "",
+   "specs": {
+    "Сорт": "недели",
+    "Степень обжарки": "фильтр",
+    "Регион": "Ньямашеке",
+    "Способ обработки": "мытый",
+    "Высота произрастания": "1550–1800 м",
+    "Урожай": "2026",
+    "Разновидность": "бурбон"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 859.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2839.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://shop.tastycoffee.ru/coffee/guatemala-el-sol",
    "name": "Гватемала Эль Сол",
    "description": "Гватемала Эль Сол, натуральный фанки — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/guatemala-el-sol-250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "фильтр",
     "Регион": "Уэуэтенанго, Ла-Либертад",
     "Способ обработки": "натуральный фанки",
@@ -623,12 +682,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 959.0,
+     "price": 1129.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3159.0,
+     "price": 3839.0,
      "available": true
     }
    ]
@@ -640,7 +699,6 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-guatemala-la-esmeralda-250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "эспрессо",
     "Регион": "Санта-Роза",
     "Способ обработки": "натуральный",
@@ -653,12 +711,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 929.0,
+     "price": 1099.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3069.0,
+     "price": 3739.0,
      "available": true
     }
    ]
@@ -670,7 +728,6 @@
    "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/espresso-kenya-ichamara-250.png",
    "category": "",
    "specs": {
-    "Сорт": "недели",
     "Степень обжарки": "эспрессо",
     "Регион": "Ньери",
     "Способ обработки": "мытый",
@@ -683,12 +740,12 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 919.0,
+     "price": 1079.0,
      "available": true
     },
     {
      "weight_g": 1000,
-     "price": 3019.0,
+     "price": 3669.0,
      "available": true
     }
    ]
@@ -718,6 +775,36 @@
     {
      "weight_g": 1000,
      "price": 4039.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/colombia-papayo-quebraditas",
+   "name": "Колумбия Папайо Кебрадитас",
+   "description": "Колумбия Папайо Кебрадитас, инфьюзд — купить свежеобжаренный кофе для эспрессо в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/espresso_micro/mockups/colombia-papayo-quebraditas-250.png",
+   "category": "",
+   "specs": {
+    "Сорт": "недели",
+    "Степень обжарки": "эспрессо",
+    "Регион": "Уила, Опорапа",
+    "Способ обработки": "инфьюзд",
+    "Высота произрастания": "1800 м",
+    "Урожай": "2026",
+    "Разновидность": "папайо"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1619.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5339.0,
      "available": true
     }
    ]
@@ -804,7 +891,7 @@
     },
     {
      "weight_g": 1000,
-     "price": 3039.0,
+     "price": 3499.0,
      "available": true
     }
    ]
@@ -862,7 +949,7 @@
     },
     {
      "weight_g": 1000,
-     "price": 3469.0,
+     "price": 4009.0,
      "available": true
     }
    ]
@@ -2132,30 +2219,6 @@
     {
      "weight_g": 100,
      "price": 869.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/yemen-manaha-anaerobic",
-   "name": "Йемен Манаха Анаэробный",
-   "description": "Йемен Манаха Анаэробный, натуральный фанки — купить свежеобжаренный кофе для фильтра в пачках по 100 г. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/limited/yemen-manaha-anaerobic.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Восточный Хараз, Манаха",
-    "Способ обработки": "натуральный фанки",
-    "Высота произрастания": "2100 м",
-    "Урожай": "2026",
-    "Разновидность": "удаини"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 100,
-     "price": 1129.0,
      "available": true
     }
    ]
@@ -12602,93 +12665,6 @@
     {
      "weight_g": 1000,
      "price": 3749.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/costa-rica-los-madrigal",
-   "name": "Коста-Рика Лос Мадригаль",
-   "description": "Кофе Коста-Рика Лос Мадригаль в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Коста-Рика Лос Мадригаль",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/costa-rica-los-madrigal-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Дота",
-    "Способ обработки": "натуральный фанки",
-    "Высота произрастания": "1600–1800 м",
-    "Урожай": "2025",
-    "Разновидность": "катуаи"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1109.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3749.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/kenya-rianyagi",
-   "name": "Кения Рианьяги",
-   "description": "Купить кофе Кения Рианьяги в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-rianyagi-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Эмбу",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1700–1900 м",
-    "Урожай": "2025",
-    "Разновидность": "SL28, SL34"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3289.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-costa-rica-gaia-artisan",
-   "name": "Коста-Рика Гайя Артизан",
-   "description": "Кофе Коста-Рика Гайя Артизан в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/espresso_micro/mockups/espresso-costa-rica-gaia-artisan-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "эспрессо",
-    "Регион": "Наранхо",
-    "Способ обработки": "блэк хани",
-    "Высота произрастания": "1600 м",
-    "Урожай": "2025",
-    "Разновидность": "H10"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1099.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3739.0,
      "available": false
     }
    ]

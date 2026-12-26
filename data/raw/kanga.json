@@ -3,10 +3,10 @@
   "id": "kanga",
   "platform": "generic",
   "items": 46,
-  "seconds": 266.5,
+  "seconds": 253.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-25T06:07:52+00:00"
+  "at": "2026-12-26T06:00:11+00:00"
  },
  "items": [
   {
@@ -564,7 +564,7 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 1124.0,
+     "price": 1125.0,
      "available": true
     }
    ]

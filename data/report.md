@@ -1,12 +1,12 @@
-# Обновление каталога 2026-12-25T06:36:45+00:00
+# Обновление каталога 2026-12-26T06:33:51+00:00
 
-Товаров: 1819, лотов у ≥2 обжарщиков: 146
+Товаров: 1857, лотов у ≥2 обжарщиков: 148
 
 ## Обжарщики
 
 | Обжарщик | Платформа | Товаров | Статус |
 |---|---|---|---|
-| Tasty Coffee | generic | 92 | ok |
+| Tasty Coffee | generic | 94 | ok |
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
 | СОК — студия обжарки кофе | bitrix+generic | 45 | ok |
 | Триптих | tilda | 37 | ok |
@@ -17,27 +17,27 @@
 | Silky Drum | tilda | 47 | ok |
 | Submarine | unreachable | 0 | нет данных |
 | Atlas Coffee | unreachable | 0 | нет данных |
-| Torrefacto | bitrix+generic | 529 | ok |
+| Torrefacto | bitrix+generic | 527 | ok |
 | Rockets Coffee Roasters | generic | 0 | нет данных |
 | Camera Obscura | tilda | 14 | ok |
 | Sibaristica | unreachable | 0 | нет данных |
-| Yankee Sierra | tilda | 40 | ok |
+| Yankee Sierra | tilda | 41 | ok |
 | Double B | tilda+generic | 0 | нет данных |
 | KANGA | generic | 41 | ok |
 | H2O | bitrix+generic | 111 | ok |
 | Fauno Coffee | tilda | 35 | ok |
 | Stereo Coffee | tilda | 46 | ok |
-| Specialty.ru (собственная обжарка) | bitrix+generic | 274 | ok |
-| Bolshe Coffee Roasters | tilda | 70 | ok |
+| Specialty.ru (собственная обжарка) | bitrix+generic | 299 | ok |
+| Bolshe Coffee Roasters | tilda | 68 | ok |
 | Zerno Coffee Roasters | tilda | 46 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
-| The Welder Catherine | bitrix+generic | 71 | ok |
+| The Welder Catherine | bitrix+generic | 86 | ok |
 | Neva Coffee Roasters | bitrix+generic | 65 | ok |
 | Choose Coffee | tilda | 30 | ok |
-| West 4 Coffee | generic | 23 | ok |
+| West 4 Coffee | generic | 25 | ok |
 | Lebo | tilda | 35 | ok |
 | QQ Coffee | generic | 0 | скрыт: данные устарели |
-| Botanica Coffee | tilda | 61 | ok |
+| Botanica Coffee | tilda | 58 | ok |
 | Знак Кофе | generic | 0 | нет данных |
 | Bernin | generic | 0 | нет данных |
 | Bittersweet | tilda | 4 | ok |
@@ -47,10 +47,10 @@
 | Mad Heads | generic | 13 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (136)
+## Новые лоты (146)
 
-- **Bolshe Coffee Roasters** — [0% арабика](https://bolshecoffee.ru/coffee/tproduct/512384010-695076694423-0-arabika) — от 503 ₽
 - **Bolshe Coffee Roasters** — [Гватемала Эрнандес Перископ](https://bolshecoffee.ru/coffee/tproduct/512406604-224398355363-gvatemala-ernandes-periskop) — от 986 ₽
+- **Bolshe Coffee Roasters** — [Как раньше только лучше](https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe) — от 942 ₽
 - **Bolshe Coffee Roasters** — [Мини-набор](https://bolshecoffee.ru/coffee/tproduct/512406604-990438261997-mini-nabor) — от 1400 ₽
 - **Bolshe Coffee Roasters** — [Не трогай, это на Новый Год](https://bolshecoffee.ru/coffee/tproduct/512384010-587778863973-ne-trogai-eto-na-novii-god) — от 232 ₽
 - **Botanica Coffee** — [Бленд Спэйс Джем](https://botanicacoffee.ru/blend-space-jam-espresso) — от 800 ₽
@@ -61,12 +61,8 @@
 - **Camera Obscura** — [Йемен Supernatural, 150 г](https://camcoffee.ru/yemen_supernatural) — от 3000 ₽
 - **Choose Coffee** — [Бленд / «С Новым кофейным!»](https://www.choosecoffee.ru/main/tproduct/743575945-428054584923-blend-s-novim-kofeinim) — от 980 ₽
 - **Fauno Coffee** — [Colombia Felipe Arcila](https://fauno.coffee/catalog/colombia-felipe-arcila) — от 1365 ₽
-- **Fauno Coffee** — [Colombia Nevado](https://fauno.coffee/catalog/colombia-nevado) — от 1092 ₽
 - **Fauno Coffee** — [Costa Rica Cinnamon](https://fauno.coffee/catalog/costa-rica-cinnamon) — от 1157 ₽
-- **Fauno Coffee** — [Ethiopia Ayehu](https://fauno.coffee/catalog/ethiopia-ayehu) — от 1092 ₽
-- **Fauno Coffee** — [Ethiopia Limu](https://fauno.coffee/catalog/ethiopia-limu) — от 1157 ₽
 - **Fauno Coffee** — [Kenya Eaagads C](https://fauno.coffee/catalog/kenya-eaagads-c) — от 1157 ₽
-- **Fauno Coffee** — [Uganda Kasese](https://fauno.coffee/catalog/uganda-kasese) — от 1352 ₽
 - **Fauno Coffee** — [Uganda Mwezi](https://fauno.coffee/catalog/uganda-mwezi) — от 1157 ₽
 - **H2O** — [Основа Cream Latte Вишня Амарена-рикотта-какао](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnya_amarena_rikotta_kakao_0_5kg/) — от 1000 ₽
 - **H2O** — [Основа Cream Latte Каштановый монбан](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kashtanovyy_monban_0_5kg/) — от 1000 ₽
@@ -79,12 +75,10 @@
 - **Mad Heads** — [Guji Uraga Anaerobic](https://madheadscoffee.com/p/XYmsYS9rKbW-858f81e9) — от 581 ₽
 - **Mad Heads** — [Guji Uraga Carbonic *GUR COLLAB](https://madheadscoffee.com/p/7kLMsxkrR1e-a180abf9) — от 644 ₽
 - **Mad Heads** — [Guji Uraga Oro Yeast](https://madheadscoffee.com/p/6CwfrbHtgnm-8c58fdfc) — от 581 ₽
-- **Mad Heads** — [Kii Kirinyaga AA *GUR COLLAB](https://madheadscoffee.com/p/HwToMp24M28-97281ad5) — от 596 ₽
 - **Mad Heads** — [Muranga AB](https://madheadscoffee.com/p/u8nv7pjkw16-1918fd45) — от 414 ₽
 - **Silky Drum** — [Индонезия Суматра Семендо Финка Али](https://www.silkydrum.ru/catalog/indonesia-finca-ali-liberica) — от 1900 ₽
 - **Silky Drum** — [Новая Зеландия Пекерау Хиллс, лаурина натуральная](https://silkydrum.ru/catalog/laurina-pekerau-hills) — от 4200 ₽
 - **Silky Drum** — [Тайвань Лао-К Гейша Кофе Эстейт, гейша натуральная](https://silkydrum.ru/catalog/lao-k-gesha-coffee-estate) — от 3590 ₽
-- **СОК — студия обжарки кофе** — [НЕ ТРОГАЙ-ЭТО НА НОВЫЙ ГОД](https://sok.coffee/catalog/kofe/kofe_dlya_filtra/ne_trogay_eto_na_novyy_god/) — от 1250 ₽
 - **СОК — студия обжарки кофе** — [НЕ ТРОГАЙ-ЭТО НА НОВЫЙ ГОД](https://sok.coffee/catalog/kofe/kofe_dlya_espresso/eto_na_novyy_god/) — от 1250 ₽
 - **Specialty.ru (собственная обжарка)** — [Ботаника Гондурас Рио Фрио, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-gonduras-rio-frio-filtr-200-g/) — от 925 ₽
 - **Specialty.ru (собственная обжарка)** — [Ботаника Кения Киавамуруру, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-keniya-kiavamururu-filtr-200-g/) — от 1200 ₽
@@ -99,7 +93,6 @@
 - **Specialty.ru (собственная обжарка)** — [Ботаника Эфиопия Нафкот Адмасу, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-efiopiya-nafkot-admasu-filtr-200-g/) — от 1170 ₽
 - **Specialty.ru (собственная обжарка)** — [Ботаника Эфиопия Нафкот Адмасу, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-efiopiya-nafkot-admasu-espresso-200-g/) — от 1170 ₽
 - **Specialty.ru (собственная обжарка)** — [Ботаника Эфиопия Челчеле, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-efiopiya-chelchele-filtr-200-g/) — от 1080 ₽
-- **Specialty.ru (собственная обжарка)** — [Микале Бразилия Можиана Новый год, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-mozhiana-novyy-god-espresso-200-g/) — от 585 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Бразилия Серра-да-Мантикейра Рио-Верде, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-serra-da-mantikeyra-rio-verde-espresso-200-gr/) — от 811 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Йемен Аль-Хайма, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-yemen-al-khayma-filtr-100-g/) — от 1580 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Китай Юньнань Синган, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kitay-yunnan-singan-filtr-200-g/) — от 860 ₽
@@ -112,6 +105,22 @@
 - **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Гедеб Ворка Сакаро, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-espresso-200-g/) — от 790 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Лиму Хвоя Новый год, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-khvoya-novyy-god-filtr-200-g/) — от 755 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Лиму с жимолостью, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-s-zhimolostyu-filtr-200-g/) — от 750 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Как шампанское, только кофе, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kak-shampanskoe-tolko-kofe-filtr-100-g/) — от 540 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kofeynyy-glintveyn-filtr-100-g/) — от 540 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Мандариновый пунш, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-mandarinovyy-punsh-filtr-100-g/) — от 540 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Вьетнам Блю Сон Ла, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-vetnam-blyu-son-la-espresso-200-gr/) — от 950 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Гватемала Перископ Сан Педро, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gvatemala-periskop-san-pedro-espresso-200-g/) — от 1020 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Гондурас Ронни Габри, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gonduras-ronni-gabri-filtr-200-g/) — от 969 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Индонезия Бенер Мерия, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-indoneziya-bener-meriya-filtr-200-g/) — от 1200 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Китай Хуангуан, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-khuanguan-filtr-200-g/) — от 1110 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Изабелла, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-izabella-filtr-100-g/) — от 2155 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Невадо, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-nevado-filtr-200-g/) — от 1200 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Пакамара, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-pakamara-filtr-100-g/) — от 2155 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Панама Тьеррас Альтас Найнти Плас, эспрессо, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-panama-terras-altas-naynti-plas-espresso-100-g/) — от 2155 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Сальвадор Перископ Пакамара, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-pakamara-filtr-200-g/) — от 1155 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Сальвадор Перископ Санта Тереза, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-santa-tereza-espresso-200-g/) — от 1000 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Сидамо Айла Бомбе, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-ayla-bombe-filtr-200-g/) — от 1000 ₽
+- **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Сидамо Декаф, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-dekaf-espresso-200-g/) — от 1065 ₽
 - **Specialty.ru (собственная обжарка)** — [Триптих Гондурас Ла-Пас Ла Валентина, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-gonduras-la-pas-la-valentina-espresso-200-g/) — от 860 ₽
 - **Specialty.ru (собственная обжарка)** — [Триптих Индонезия Ачех Ату Линтанг, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-indoneziya-achekh-atu-lintang-filtr-200-g/) — от 1079 ₽
 - **Specialty.ru (собственная обжарка)** — [Триптих Кения Кириньяга Барагви, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-keniya-kirinyaga-baragvi-filtr-200-g/) — от 1065 ₽
@@ -166,13 +175,12 @@
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Эфиопия Гуджи Адола, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-gudzhi-adola-filtr-200-g/) — от 1215 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Эфиопия Иргачефф Акация, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-irgacheff-akatsiya-filtr-200-g/) — от 1215 ₽
 - **Stereo Coffee** — [Смесь "2 Арабики Классическа"](https://stereo.coffee/shop/tproduct/592281615-910476508477-smes-2-arabiki-klassicheska) — от 450 ₽
-- **Tasty Coffee** — [Гватемала Ла Эсмеральда](https://shop.tastycoffee.ru/coffee/espresso-guatemala-la-esmeralda) — от 929 ₽
-- **Tasty Coffee** — [Гватемала Руиру Лос-Андес](https://shop.tastycoffee.ru/coffee/guatemala-ruiru-los-andes) — от 1189 ₽
-- **Tasty Coffee** — [Гватемала Эль Сол](https://shop.tastycoffee.ru/coffee/guatemala-el-sol) — от 959 ₽
-- **Tasty Coffee** — [Кения Ирати](https://shop.tastycoffee.ru/coffee/espresso-kenya-irati) — от 1079 ₽
-- **Tasty Coffee** — [Кения Ичамара](https://shop.tastycoffee.ru/coffee/espresso-kenya-ichamara) — от 919 ₽
-- **Tasty Coffee** — [Кения Найроби](https://shop.tastycoffee.ru/coffee/kofe-molotyy?page=4) — от 869 ₽
-- **Tasty Coffee** — [Уганда Рувензори](https://shop.tastycoffee.ru/coffee/espresso-uganda-rwenzori) — от 789 ₽
+- **Tasty Coffee** — [Гватемала SL28 Санта-Ана](https://shop.tastycoffee.ru/coffee/guatemala-sl28-santa-ana) — от 1079 ₽
+- **Tasty Coffee** — [Гватемала Ла Эсмеральда](https://shop.tastycoffee.ru/coffee/espresso-guatemala-la-esmeralda) — от 1099 ₽
+- **Tasty Coffee** — [Гватемала Эль Сол](https://shop.tastycoffee.ru/coffee/guatemala-el-sol) — от 1129 ₽
+- **Tasty Coffee** — [Кения Ичамара](https://shop.tastycoffee.ru/coffee/espresso-kenya-ichamara) — от 1079 ₽
+- **Tasty Coffee** — [Колумбия Папайо Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-papayo-quebraditas) — от 1619 ₽
+- **Tasty Coffee** — [Руанда Ругали](https://shop.tastycoffee.ru/coffee/rwanda-rugali-2026) — от 859 ₽
 - **Tasty Coffee** — [Фанки](https://shop.tastycoffee.ru/coffee/instant-coffee-funky) — от 1169 ₽
 - **Tasty Coffee** — [Эфиопия Сидамо](https://shop.tastycoffee.ru/coffee/instant-coffee-ethiopia-sidamo) — от 1179 ₽
 - **Torrefacto** — [Эфиопия Конга
@@ -182,141 +190,80 @@
 - **Триптих** — [Колумбия Хайро Арсила · Ягода](https://triptychcoffee.com/filter/tproduct/785812123413-kolumbiya-hairo-arsila-yagoda) — от 1660 ₽
 - **Триптих** — [Колумбия Эль Плейсер · Гейша](https://triptychcoffee.com/filter/tproduct/667554937813-kolumbiya-el-pleiser-geisha) — от 2133 ₽
 - **The Welder Catherine** — [Колумбия Мартинес из бочки](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_martines_iz_bochki/) — от 1691 ₽
-- **The Welder Catherine** — [Ява Золотая](https://theweldercatherine.ru/catalog/dlya_filtra/yava_zolotaya_1/) — от 1895 ₽
+- **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-jan-bosko-batch-bryu) — от 706 ₽
+- **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-nyamashike-hills) — от 809 ₽
+- **Yankee Sierra** — [Ethiopia Chelechele](https://yankeesierra.ru/catalog/espresso/Ethiopia-Chelechele) — от 790 ₽
 - **Yankee Sierra** — [Kenya Mount](https://yankeesierra.ru/catalog/filter/Kenya-Mount) — от 990 ₽
 - **Yankee Sierra** — [Rwanda Kilimbi Honey](https://yankeesierra.ru/catalog/filter/Rwanda-Kilimbi-Honey) — от 1150 ₽
 - **Zerno Coffee Roasters** — [Новогодний СЭТ](https://zerno.spb.ru/coffee/922477231583-novogodnii-set) — от 2715 ₽
 
-## Изменения этой проверки: +123 / −8
+## Изменения этой проверки: +52 / −14
 
-- ➕ **Tasty Coffee** — [Гватемала Руиру Лос-Андес](https://shop.tastycoffee.ru/coffee/guatemala-ruiru-los-andes) (снова в продаже)
-- ➕ **Tasty Coffee** — [Бурунди Рувубу Анаэробный](https://shop.tastycoffee.ru/coffee/espresso-burundi-ruvubu-anaerobic) (снова в продаже)
-- ➕ **Tasty Coffee** — [Кения Киримири](https://shop.tastycoffee.ru/coffee/kenya-kirimiri-2026) (снова в продаже)
-- ➕ **Tasty Coffee** — [Индонезия Суматра Жасмин Каро](https://shop.tastycoffee.ru/coffee/indonesia-sumatra-jasmine-caro) (снова в продаже)
-- ➕ **Tasty Coffee** — [Кения Гатомбоя](https://shop.tastycoffee.ru/coffee/kenya-gatomboya) (снова в продаже)
-- ➕ **Триптих** — [Никарагуа Матагальпа](https://triptychcoffee.com/espresso/tproduct/849283885553-nikaragua-matagalpa) (снова в продаже)
-- ➕ **Silky Drum** — [Новая Зеландия Пекерау Хиллс, лаурина натуральная](https://silkydrum.ru/catalog/laurina-pekerau-hills)
-- ➕ **Yankee Sierra** — [Kenya Mount](https://yankeesierra.ru/catalog/filter/Kenya-Mount)
-- ➕ **Yankee Sierra** — [Rwanda Kilimbi Honey](https://yankeesierra.ru/catalog/filter/Rwanda-Kilimbi-Honey)
-- ➕ **KANGA** — [Колумбия Каука эспрессо 250г](https://www.kanga.ru/catalog/espresso/kolumbiya-kauka-espresso-250g/) (снова в продаже)
-- ➕ **H2O** — [Антонио Кустодио де Фария Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_esmeril_antonio_custodio_de_faria_filter_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Аруша Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tanzania_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Аруша Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tanzania_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Бегас Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_begas_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Бегас Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_begas_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Гуджи Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_filter_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Гуджи Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Гуджи Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_gugi_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Дарк Джул Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_jul_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Дарк Джул Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_jul_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Дарк Моро Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_moro_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Дарк Моро Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_dark_moro_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Декаф Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_guatemala_arabica_l_b_decaf_blend_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Джамбо Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_jumbo_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Джамбо Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_jumbo_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Инкис Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_inki_s_blend_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Инкис Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_inki_s_blend_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Колибри Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colibri_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Колибри Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colibri_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Муремуре Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ruanda_muremure_filtr_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Нео Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_neo_blend_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Нео Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_neo_blend_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Рувензори Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_uganda_ruvenzori_filtr_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Сан Игнасио Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_n2o_san_ignacio_filter_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Сидамо Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_sidamo_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Сидамо Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_ethiopia_sidamo_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Симао Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_china_simao_mellow_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Симао Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_china_simao_mellow_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Тубра Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tubra_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Тубра Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_tubra_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Уила Кондор Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_kolumbiya_uila_kondor_filtr_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Феникс Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fenix_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Феникс Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fenix_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Фэнси Эспрессо, 1 кг](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fancy_espresso_svezheobzharennyy_1kg/) (снова в продаже)
-- ➕ **H2O** — [Фэнси Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_brazil_fancy_espresso_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Эрнандо Арсилья Фильтр, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_h2o_colombia_hernando_arcila_filter_svezheobzharennyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Новогодний кофе Гондурас Валерио Диас Эспрессо, 250 гр](https://h2ocompany.ru/catalog/kofe_v_zernakh_ng_gonduras_valerio_dias_espresso_250gr/) (снова в продаже)
-- ➕ **H2O** — [Разравниватель для кофе, 58 мм](https://h2ocompany.ru/catalog/razravnivatel_d_kofe_58_mm/) (снова в продаже)
-- ➕ **H2O** — [Бариста Лайн КМ-2 Порошок для очистки кофемолок, 1 кг](https://h2ocompany.ru/catalog/barista_layn_km_2_poroshok_dlya_ochistki_kofemolok_1kg/) (снова в продаже)
-- ➕ **H2O** — [Alpuro A5 Средство для удаления кофейных масел, 100 таблеток](https://h2ocompany.ru/catalog/alpuro_a5_sredstvo_dlya_udaleniya_kofeynykh_masel_tabletki_100_sht_/) (снова в продаже)
-- ➕ **H2O** — [ALPURO A6 Порошок от кофейных масел, 1 кг](https://h2ocompany.ru/catalog/alpuro_a6_poroshok_ot_kofeynykh_masel_1kg/) (снова в продаже)
-- ➕ **H2O** — [Пуэр Тулинь "701", 400 гр](https://h2ocompany.ru/catalog/puer_tulin_701_400_gr_chernyy_v_forme_blina/) (снова в продаже)
-- ➕ **H2O** — [Мате, 100 гр](https://h2ocompany.ru/catalog/mate_pagiarito_traditional_tradits_y_yuzhnoamerikanskiy_napitok_100gr/) (снова в продаже)
-- ➕ **H2O** — [Здоровый сон, 250 гр](https://h2ocompany.ru/catalog/zdorovyy_son_premialnaya_travyanaya_smes_premialnyy_250gr/) (снова в продаже)
-- ➕ **H2O** — [Мате, 250 гр](https://h2ocompany.ru/catalog/mate_organic_yerba_mate_tradits_y_yuzhnoamerikanskiy_napitok_250gr/) (снова в продаже)
-- ➕ **H2O** — [Каркаде, 50 гр](https://h2ocompany.ru/catalog/karkade_traditsionnyy_napitok_50gr/) (снова в продаже)
-- ➕ **H2O** — [Пуэр Шен Сягуань «Тецзи», 100 гр](https://h2ocompany.ru/catalog/puer_syaguan_tetszi_100_gr_zelenyy_v_forme_chashi_to_cha/) (снова в продаже)
-- ➕ **H2O** — [Пуэр Тулинь "Фэнхуан 803" То Ча, 100 гр](https://h2ocompany.ru/catalog/puer_tulin_fenkhuan_803_100_gr_chernyy_v_forme_chashi_to_cha/) (снова в продаже)
-- ➕ **H2O** — [Киоко Koto Harmony Китайский улун, 150 шт](https://h2ocompany.ru/catalog/kioko_koto_harmony_kitayskiy_ulun_150sht_2gr_/) (снова в продаже)
-- ➕ **H2O** — [Киоко Ren English Breakfast Английский завтрак, 150 шт](https://h2ocompany.ru/catalog/kioko_ren_english_breakfast_angliyskiy_zavtrak_150sht_2_2gr_/) (снова в продаже)
-- ➕ **H2O** — [Какао-смесь Chocomatic, 250 гр](https://h2ocompany.ru/catalog/kakao_smes_h2o_chocomatic_250gr/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Карамель, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_karamel_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Клубника, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_klubnika_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Халва, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_khalva_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Соленая карамель, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_solenaya_karamel_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Вишня, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_vishnya_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Малина, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_malina_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Банан, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_banan_1kg/) (снова в продаже)
-- ➕ **H2O** — [Топпинг Ваниль, 1кг](https://h2ocompany.ru/catalog/royal_cane_topping_vanil_1kg/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS лаванда, зизифора, кактус 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_lavanda_zizifora_kaktus_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS лимонный тарт, сенча, ваниль 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_limonnyy_tart_sencha_vanil_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS арбуз, безалкогольный биттер 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_arbuz_bezalkogolnyy_bitter_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS пандан, банан, безалкогольный вермут 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_pandan_banan_bezalkogolnyy_vermut_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS киви, крыжовник, эстрагон 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_kivi_kryzhovnik_estragon_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS базилик 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_bazilik_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS фейхоа, клубника, мята 0,75л](https://h2ocompany.ru/catalog/sirop_na_rastit_syre_clavis_feykhoa_klubnika_myata_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS жимолость, земляника, смородина 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_zhimolost_zemlyanika_smorodina_0_75l/) (снова в продаже)
-- ➕ **H2O** — [CLAVIS Special Bellini 0,75л](https://h2ocompany.ru/catalog/napitok_negaz_clavis_special_bellini_0_75l/) (снова в продаже)
-- ➕ **H2O** — [Термометр цифровой](https://h2ocompany.ru/catalog/termometr_tsifrovoy/) (снова в продаже)
-- ➕ **H2O** — [Ложечка для Матчи](https://h2ocompany.ru/catalog/lozhechka_dlya_matcha_sht/) (снова в продаже)
-- ➕ **H2O** — [Подставка–подогреватель Лилия, 120 мм](https://h2ocompany.ru/catalog/podstavka_podogrevatel_liliya_podium_iz_zharoproch_stekla_120mm/) (снова в продаже)
-- ➕ **H2O** — [Френч-Пресс](https://h2ocompany.ru/catalog/french_press_morion_600_ml/) (снова в продаже)
-- ➕ **H2O** — [Чаша для Матчи, Малая](https://h2ocompany.ru/catalog/chasha_dlya_matcha_malaya_keramika/) (снова в продаже)
-- ➕ **H2O** — [Нож для Пуэра, металл](https://h2ocompany.ru/catalog/nozh_dlya_puera_metall/) (снова в продаже)
-- ➕ **H2O** — [Подставка-подогреватель Тама, 150 мм](https://h2ocompany.ru/catalog/podstavka_podogrevatel_tama_iz_zharoprochnogo_stekla_150mm_bolshaya/) (снова в продаже)
-- ➕ **H2O** — [Трубочка Бомбилья разборная, серебро](https://h2ocompany.ru/catalog/trubochka_bombilya_razbornaya_serebro_h_19_5sm/) (снова в продаже)
-- ➕ **H2O** — [Щетка для чистки](https://h2ocompany.ru/catalog/shchetka_dlya_chistki/) (снова в продаже)
-- ➕ **H2O** — [Чайный набор Классический](https://h2ocompany.ru/catalog/nabor_chernyy_sample_box_8_kubov_sht/) (снова в продаже)
-- ➕ **H2O** — [Чайный набор Экзотик](https://h2ocompany.ru/catalog/nabor_sempl_8_kubov_ekzotik_sht/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte с лимонной меренгой](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_tart_s_limonnoy_merengoy_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Банановое мороженое с соленой карамелью](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_bananovoe_morozhenoe_s_solenoy_karamelyu_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Вишневая панакота](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnevaya_panakota_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Грушевый вупи-пай](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_grushevyy_vupi_pay_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Малиново-яблочный моти](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_malinovo_yablochnyy_moti_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Цитрусовый раф](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_tsitrusovyy_raf_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Черничный пломбир](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_chernichnyy_plombir_0_5kg_/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Арахисовая халва](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_arakhisovaya_khalva_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Кокос-малина](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kokos_malina_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Тыквенный кранч с арахисом](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_tykvennyy_kranch_s_arakhisom_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Крекер с солью](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kreker_s_solyu_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Убе, персик, груша](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_ube_persik_grusha_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Земляничный штрудель с инжиром](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_zemlyanichnyy_shtrudel_s_inzhirom_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Каштановый монбан](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kashtanovyy_monban_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Вишня Амарена-рикотта-какао](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnya_amarena_rikotta_kakao_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Черемуховый торт](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_cheremukhovyy_tort_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Cream Latte Сбитень с медом и девятью специями](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_sbiten_s_medom_i_devyatyu_spetsiyami_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Matcha Latte Зеленая инжирно-яблочная](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_zelenaya_inzhirno_yablochnaya_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Matcha Latte Розовая сакура-миндаль](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_rozovaya_sakura_mindal_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Matcha Latte Жёлтая груша-манго](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_matcha_latte_zhyeltaya_grusha_mango_500_gr/) (снова в продаже)
-- ➕ **H2O** — [Основа Milk Shake Банановая гранола](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_milk_shake_bananovaya_granola_500gr/) (снова в продаже)
-- ➕ **H2O** — [Пена Ваниль-зеленая мята](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_foamer_pena_vanil_zelenaya_myata_0_25kg/) (снова в продаже)
-- ➕ **H2O** — [Пена кокосовая](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_foamer_pena_kokosovaya_0_25kg/) (снова в продаже)
-- ➕ **H2O** — [Пена зеленый виноград-лимон](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_foamer_pena_zelenyy_vinograd_limon_0_25kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Chai Latte Азиатский мотив](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_chai_latte_aziatskiy_motiv_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Основа Berry Jam Брусничный глинтвейн](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_berry_jam_brusnichnyy_glintveyn_0_5kg/) (снова в продаже)
-- ➕ **H2O** — [Посыпка Grainy Glaze Пурпурная маракуйя](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_purpurnaya_marakuyya_0_1kg/) (снова в продаже)
-- ➕ **H2O** — [Посыпка Grainy Glaze Взрывной барбарис](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_vzryvnoy_barbaris_0_1kg/) (снова в продаже)
-- ➕ **H2O** — [Посыпка Grainy Glaze Взрывная карамель](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_vzryvnaya_karamel_0_1kg/) (снова в продаже)
-- ➕ **H2O** — [Посыпка Grainy Glaze Вишня-кешью](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_grainy_glaze_vishnya_keshyu_0_1kg/) (снова в продаже)
-- ➕ **H2O** — [Чайный набор «Новогодний»](https://h2ocompany.ru/catalog/nabor_ng_2024_sempl_8_kubov_sezonnyy_sht/) (снова в продаже)
-- ➕ **H2O** — [Адвент-календарь «Новогодний»](https://h2ocompany.ru/catalog/advent_kalendar_ng_2025_upak/) (снова в продаже)
-- ➕ **Fauno Coffee** — [Ethimen Filtro Blend](https://fauno.coffee/catalog/ethimen-filtro-blend) (снова в продаже)
-- ➕ **Mad Heads** — [Cкляний сервер ORIGAMI Glass Coffee Server with HARIO](https://madheadscoffee.com/p/EWaFVALBVBG-8913e1b5) (снова в продаже)
-- ➖ **Solo Coffee** — Молочный топпинг ПРЕМИУМ SOLO 1 кг (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Kof Колумбия Толима Планадас Лас Гарзас, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Сварщица Екатерина Колумбия Уила Мартинес катурра, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Сварщица Екатерина Эфиопия Гигеса, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Сок Колумбия Толима Эль Вергель Пинк Панч, фильтр, 200 г (пропал с сайта)
-- ➖ **Триптих** — Колумбия Маурисио Хименес (пропал с сайта)
-- ➖ **The Welder Catherine** — Колумбия Эль Чиспа из бочки (пропал с сайта)
-- ➖ **The Welder Catherine** — Коста-Рика Кеннет Мадригаль (пропал с сайта)
+- ➕ **Tasty Coffee** — [Гватемала SL28 Санта-Ана](https://shop.tastycoffee.ru/coffee/guatemala-sl28-santa-ana)
+- ➕ **Tasty Coffee** — [Руанда Ругали](https://shop.tastycoffee.ru/coffee/rwanda-rugali-2026)
+- ➕ **Tasty Coffee** — [Колумбия Папайо Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-papayo-quebraditas)
+- ➕ **Yankee Sierra** — [Ethiopia Chelechele](https://yankeesierra.ru/catalog/espresso/Ethiopia-Chelechele)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Кения Кириньяга Кайнамуи, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-keniya-kirinyaga-kaynamui-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Milk Китай Юньнань, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-yunnan-milk-espresso-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Milk Колумбия Антьокия, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-antokiya-milk-espresso-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Панама Тьеррас Альтас Найнти Плас, эспрессо, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-panama-terras-altas-naynti-plas-espresso-100-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Невадо, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-nevado-filtr-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Индонезия Бенер Мерия, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-indoneziya-bener-meriya-filtr-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Как шампанское, только кофе, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kak-shampanskoe-tolko-kofe-filtr-100-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Китай Тяньюй, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-tyanyuy-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Бразилия Перископ Мармелада, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-braziliya-periskop-marmelada-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Бразилия Перископ Хосе Карлос, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-braziliya-periskop-khose-karlos-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Уила Аспротимана, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-uila-asprotimana-espresso-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Изабелла, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-izabella-filtr-100-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Пакамара, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-pakamara-filtr-100-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Колумбия Перископ Эль Вергель, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kolumbiya-periskop-el-vergel-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Сидамо Декаф, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-dekaf-espresso-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Сидамо Айла Бомбе, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-ayla-bombe-filtr-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Иргачеффе Конга, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-irgacheffe-konga-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Milk Эфиопия Сидамо, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-milk-espresso-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Йемен Хараз, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-yemen-kharaz-filtr-100-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Китай Хуангуан, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kitay-khuanguan-filtr-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Мандариновый пунш, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-mandarinovyy-punsh-filtr-100-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Сальвадор Перископ Пакамара, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-pakamara-filtr-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kofeynyy-glintveyn-filtr-100-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Гондурас Ронни Габри, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gonduras-ronni-gabri-filtr-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Коста-Рика Центральная долина Сонора, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-kosta-rika-tsentralnaya-dolina-sonora-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Вьетнам Блю Сон Ла, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-vetnam-blyu-son-la-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Гватемала Перископ Сан Педро, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gvatemala-periskop-san-pedro-espresso-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Сальвадор Перископ Санта Тереза, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-santa-tereza-espresso-200-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Вьетнам Блю Сон Ла, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-vetnam-blyu-son-la-espresso-200-gr/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Субмарина Бразилия Перископ Мармелада, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-braziliya-periskop-marmelada-espresso-200-gr/) (снова в продаже)
+- ➕ **Bolshe Coffee Roasters** — [Как раньше только лучше](https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe) (снова в продаже)
+- ➕ **The Welder Catherine** — [Перу Сан Хосе де Лордес](https://theweldercatherine.ru/catalog/dlya_espresso/peru_san_khose_de_lordes/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Руанда Кабуе](https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_kabue_/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Колумбия Эль Чиспа из бочки](https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_el_chispa_iz_bochki/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Руанда Суса](https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_susa/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Кения Олбаната](https://theweldercatherine.ru/catalog/dlya_filtra/keniya_olbanata/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Коста-Рика Кеннет Мадригаль](https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_kennet_madrigal/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Коста-Рика Уильям Мора](https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Коста-Рика Сан Хуанильо Миленио](https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_san_khuanilo_milenio/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Руанда Кизибере Хилл](https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_kizibere_khill/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Колумбия Vecinos: Леонель Гутьеррес](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_vecinos_leonel_guterres/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Коста-Рика Эстебан Замора](https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_esteban_zamora/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Колумбия Ла Виолета Ф6](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_la_violeta_f6/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Эфиопия Татату 120 часов](https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_tatatu_120_chasov/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Руанда Суса](https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_susa/) (снова в продаже)
+- ➕ **The Welder Catherine** — [Кения Олбаната](https://theweldercatherine.ru/catalog/dlya_espresso/keniya_olbanata/) (снова в продаже)
+- ➕ **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-jan-bosko-batch-bryu)
+- ➕ **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-nyamashike-hills)
+- ➖ **Bolshe Coffee Roasters** — Бразилия Суль де Минас (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Какао Кокосовый микс (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Руанда Ньяругенге (пропал с сайта)
+- ➖ **Botanica Coffee** — Бленд Амазонс (пропал с сайта)
+- ➖ **Botanica Coffee** — Кения Киавамуру (пропал с сайта)
+- ➖ **Botanica Coffee** — Кения Мигори (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Бразилия Можиана Новый год, эспрессо, 200 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Нефть Руанда Уйе Гишамву, фильтр, 250 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Сварщица Екатерина Руанда Ньямашеке Суса, фильтр, 250 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Christmas Blend 2027, эспрессо, 250 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Юнат Кения Киамбу Мтаро, фильтр 250 гр. (пропал с сайта)
+- ➖ **Tasty Coffee** — Йемен Манаха Анаэробный (пропал с сайта)
+- ➖ **Torrefacto** — Эфиопия Бале Форест
+Зеленый кофе (пропал с сайта)
+- ➖ **Torrefacto** — Эфиопия Иргачеффе Конга
+Зеленый кофе (пропал с сайта)
