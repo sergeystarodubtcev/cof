@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 92,
-  "seconds": 2161.6,
+  "seconds": 1480.4,
   "ok": true,
   "error": null,
-  "at": "2026-12-26T06:33:51+00:00"
+  "at": "2026-12-27T06:14:53+00:00"
  },
  "items": [
   {
@@ -2474,23 +2474,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/crema/",
-   "name": "Crema 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/b1b/trakrpnzq910l30patoedwfzmqg73dac.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 588.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/mexico-chyapas/",
    "name": "Мексика Чьяпас 250 гр",
    "description": "",
@@ -2503,6 +2486,23 @@
     {
      "weight_g": 250,
      "price": 675.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/crema/",
+   "name": "Crema 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/iblock/b1b/trakrpnzq910l30patoedwfzmqg73dac.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 588.0,
      "available": true
     }
    ]

@@ -1,46 +1,46 @@
 Обхожу 40 обжарщиков…
-  roastberry     generic                 0 товаров  3.8s 
-  rockets        generic                 0 товаров  4.1s 
-  submarine      unreachable             0 товаров  6.3s 
-  kof            unreachable             0 товаров  6.4s 
-  atlas          unreachable             0 товаров  9.9s 
-  doubleb        tilda+generic           0 товаров  19.5s 
-  sibaristica    unreachable             0 товаров  43.0s 
-  camera         tilda                  17 товаров  44.3s 
-  hq             woocommerce+generic     0 товаров  56.2s 
-  stereo         tilda                  61 товаров  79.7s 
-  triptych       tilda                  92 товаров  117.0s 
-  zerno          tilda                  51 товаров  115.9s 
-  caffeinelab    tilda                 389 товаров  188.3s 
-  choose         tilda                  32 товаров  52.4s 
-  kanga          generic                46 товаров  253.9s 
-  fauno          tilda                  52 товаров  254.3s 
-  west4          generic                30 товаров  74.6s 
-  qq             generic                 0 товаров  71.9s 
-  znak           generic                 0 товаров  73.1s 
-  bernin         generic                 0 товаров  29.5s 
-  bolshe         tilda                 178 товаров  382.6s 
-  bittersweet    tilda                  70 товаров  93.3s 
+  rockets        generic                 0 товаров  3.7s 
+  roastberry     generic                 0 товаров  4.3s 
+  kof            unreachable             0 товаров  6.6s 
+  submarine      unreachable             0 товаров  6.9s 
+  atlas          unreachable             0 товаров  11.1s 
+  doubleb        tilda+generic           0 товаров  19.8s 
+  sibaristica    unreachable             0 товаров  46.1s 
+  camera         tilda                  17 товаров  50.4s 
+  stereo         tilda                  61 товаров  65.2s 
+  triptych       tilda                  92 товаров  92.8s 
+  h2o            unreachable             0 товаров  106.6s 
+  zerno          tilda                  51 товаров  107.4s 
+  caffeinelab    tilda                 389 товаров  159.4s 
+  fauno          tilda                  52 товаров  161.5s 
+  hq             woocommerce+generic     0 товаров  170.9s 
+  choose         tilda                  32 товаров  45.4s 
+  west4          generic                30 товаров  55.2s 
+  qq             generic                 0 товаров  92.6s 
+  kanga          generic                46 товаров  288.2s 
+  znak           generic                 0 товаров  78.0s 
+  bernin         generic                 0 товаров  29.8s 
+  bolshe         tilda                 177 товаров  306.7s 
   solo           woocommerce            55 товаров  3.2s 
-  botanica       tilda                 112 товаров  244.9s 
-  sova           unreachable             0 товаров  6.8s 
-  lebo           tilda                  98 товаров  354.2s 
-  yankeesierra   tilda                 301 товаров  635.7s 
-  madheads       generic               248 товаров  268.3s 
-  notik          bitrix+generic          0 товаров  391.7s 
-  silkydrum      tilda                  86 товаров  857.6s 
-  manufactory    bitrix+generic          0 товаров  841.4s 
-  tasty          generic               461 товаров  1172.5s 
-  kofeop         bitrix+generic         39 товаров  1053.1s 
-  tab            bitrix+generic          0 товаров  1534.7s 
-  welder         bitrix+generic        120 товаров  1476.5s 
-  specialtyru    bitrix+generic        494 товаров  1869.9s 
-  h2o            bitrix+generic        483 товаров  1904.2s 
-  torrefacto     bitrix+generic        560 товаров  1973.2s 
-  sok            bitrix+generic         45 товаров  2228.2s 
-  neva           bitrix+generic         92 товаров  2161.6s 
+  bittersweet    tilda                  70 товаров  81.7s 
+  sova           unreachable             0 товаров  6.7s 
+  botanica       tilda                 112 товаров  212.3s 
+  yankeesierra   tilda                 301 товаров  445.2s 
+  lebo           tilda                  98 товаров  288.2s 
+  notik          bitrix+generic          0 товаров  278.7s 
+  silkydrum      tilda                  86 товаров  606.0s 
+  manufactory    bitrix+generic          0 товаров  530.2s 
+  madheads       generic               247 товаров  325.2s 
+  kofeop         bitrix+generic         39 товаров  623.6s 
+  welder         bitrix+generic        115 товаров  908.7s 
+  tasty          generic               461 товаров  1009.5s 
+  tab            bitrix+generic          0 товаров  1047.9s 
+  specialtyru    bitrix+generic        496 товаров  1192.1s 
+  torrefacto     bitrix+generic        560 товаров  1329.6s 
+  sok            bitrix+generic         45 товаров  1499.4s 
+  neva           bitrix+generic         92 товаров  1480.4s 
   tab: данные старше 3 дн. — наличие не подтверждено, позиции скрыты
   qq: данные старше 3 дн. — наличие не подтверждено, позиции скрыты
-Кофейных товаров в продаже: 1857 (нет в наличии, скрыто: 784); скачиваю картинки…
-Изменения: +52 добавлено, −14 удалено
-Готово: 1857 товаров, 148 лотов есть у нескольких обжарщиков → /home/runner/work/cof/cof/site/data/catalog.json
+Кофейных товаров в продаже: 1841 (нет в наличии, скрыто: 797); скачиваю картинки…
+Изменения: +0 добавлено, −16 удалено
+Готово: 1841 товаров, 146 лотов есть у нескольких обжарщиков → /home/runner/work/cof/cof/site/data/catalog.json

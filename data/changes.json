@@ -31853,5 +31853,123 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-27T06:14:53+00:00",
+  "added": [],
+  "removed": [
+   {
+    "id": "8ff19eb99df9",
+    "roaster": "bolshe",
+    "name": "Эфиопия Дара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-772097246601-efiopiya-dara",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "d3b5aac74e61",
+    "roaster": "silkydrum",
+    "name": "Гондурас Мириам Александра, гейша натуральная",
+    "url": "https://www.silkydrum.ru/catalog/honduras-miriam-alexandra-geisha-natural",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ea2e913d8d60",
+    "roaster": "silkydrum",
+    "name": "Колумбия Финка Ла Икс",
+    "url": "https://www.silkydrum.ru/catalog/colombia-finca-la-x-geisha",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "ed0127a63f35",
+    "roaster": "specialtyru",
+    "name": "Микале Панама Чирики Джозеф Бродски Криолик Фолио, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-panama-chiriki-dzhozef-brodski-kriolik-folio-filtr-100-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "1bd5fc7564ba",
+    "roaster": "specialtyru",
+    "name": "Микале Панама Чирики Джозеф Бродски Термолик, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-panama-chiriki-dzhozef-brodski-termolik-filtr-100-gr/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b12f6b3638a8",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму Хвоя Новый год, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-khvoya-novyy-god-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8e0a8f186f24",
+    "roaster": "specialtyru",
+    "name": "Триптих Никарагуа Матагальпа, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-nikaragua-matagalpa-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "38508c59cafc",
+    "roaster": "specialtyru",
+    "name": "Триптих Танзания Сонгве Мбилиндино, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-tanzaniya-songve-mbilindino-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e498d08434da",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Бразилия Серрадо, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-braziliya-serrado-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "789e5561aa1b",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Йемен Хараз Манаха, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-yemen-kharaz-manakha-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9d1ede0eb60c",
+    "roaster": "welder",
+    "name": "Колумбия Ла Виолета Ф6",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_la_violeta_f6/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "70164281a156",
+    "roaster": "welder",
+    "name": "Колумбия Рафаэль Айя из бочки",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_rafael_ayya_iz_bochki/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8338dddab01b",
+    "roaster": "welder",
+    "name": "Коста-Рика Сан Хуанильо Миленио",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_san_khuanilo_milenio/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "10d2ce6debd6",
+    "roaster": "welder",
+    "name": "Коста-Рика Уильям Мора",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kosta_rika_uilyam_mora_2/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "fc89a877fc3d",
+    "roaster": "welder",
+    "name": "Руанда Суса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/ruanda_susa/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "65391032046c",
+    "roaster": "welder",
+    "name": "Руанда Суса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/ruanda_susa/",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

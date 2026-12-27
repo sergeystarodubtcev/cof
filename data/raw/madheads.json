@@ -2,11 +2,11 @@
  "status": {
   "id": "madheads",
   "platform": "generic",
-  "items": 248,
-  "seconds": 268.3,
+  "items": 247,
+  "seconds": 325.2,
   "ok": true,
   "error": null,
-  "at": "2026-12-26T06:07:33+00:00"
+  "at": "2026-12-27T05:59:40+00:00"
  },
  "items": [
   {
@@ -338,23 +338,6 @@
    "description": "Перейдіть до каталога щоб обрати товар",
    "image": "https://api.madheadscoffee.com/cdn/s/1/p/471553/0/large.png",
    "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / Guji Hambella Gr.2 Easy Drip / Guji Hambella Gr.2 Easy Drip",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 470.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://madheadscoffee.com/p/uwNzFea4SDe-48911657",
-   "name": "MIX «MH х Ukraїner»",
-   "description": "Перейдіть до каталога щоб обрати товар",
-   "image": "https://api.madheadscoffee.com/cdn/s/1/p/464924/0/large.png",
-   "category": "Головна / Головна / Категорії / Категорії / Easydrip / Easydrip / MIX «MH х Ukraїner» / MIX «MH х Ukraїner»",
    "specs": {},
    "gallery": [],
    "available": true,
