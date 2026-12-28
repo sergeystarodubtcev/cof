@@ -31971,5 +31971,145 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2026-12-28T07:17:45+00:00",
+  "added": [
+   {
+    "id": "a59668d13c22",
+    "roaster": "tasty",
+    "name": "Клин Скин",
+    "url": "https://shop.tastycoffee.ru/coffee/cleanskin",
+    "back": true
+   },
+   {
+    "id": "b4cf95264791",
+    "roaster": "tasty",
+    "name": "Яркий микролот для эспрессо",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6",
+    "back": true
+   },
+   {
+    "id": "3a3625216e2d",
+    "roaster": "sok",
+    "name": "КОЛУМБИЯ РАФАЭЛЬ АЙЯ",
+    "url": "https://sok.coffee/catalog/kofe/kofe_dlya_filtra/kolumbiya_rafael_ayya_filtr/",
+    "back": false
+   },
+   {
+    "id": "03819787b26c",
+    "roaster": "sok",
+    "name": "КОЛУМБИЯ РАФАЭЛЬ АЙЯ",
+    "url": "https://sok.coffee/catalog/kofe/kofe_dlya_espresso/kolumbiya_rafael_ayya/",
+    "back": false
+   },
+   {
+    "id": "2bcebbfc068a",
+    "roaster": "neva",
+    "name": "Бразилия Ранчо Гранде Перископ 200гр",
+    "url": "https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=CATALOG_PRICE_1&order=asc&PAGEN_2=4",
+    "back": true
+   },
+   {
+    "id": "a750dbb34adc",
+    "roaster": "neva",
+    "name": "Авторская смесь 0,25",
+    "url": "https://nevacoffee.ru/catalog/coffee/?display=table&PAGEN_2=4",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "63f667049bea",
+    "roaster": "bolshe",
+    "name": "Колумбия Эль Дивизо Сидра",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-634449326923-kolumbiya-el-divizo-sidra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e8e19137e311",
+    "roaster": "caffeinelab",
+    "name": "Индонезия Керинчи для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-853528956503-indoneziya-kerinchi-dlya-filtra",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "01be14063668",
+    "roaster": "fauno",
+    "name": "Ecuador San Augustin",
+    "url": "https://fauno.coffee/catalog/ecuador-san-augustin",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f4209491eafe",
+    "roaster": "specialtyru",
+    "name": "Specialty Колумбия Уила Агуабланка, фильтр, 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-specialty-kolumbiya-uila-aguablanka-filtr-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "44dc6c5a59ff",
+    "roaster": "specialtyru",
+    "name": "Коджо Руанда Нгороро Мубуга Хилл Органик, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kodzho-ruanda-ngororo-mubuga-khill-organik-filtr-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "89bdb617b76c",
+    "roaster": "specialtyru",
+    "name": "Микале Йемен Аль-Хайма, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-yemen-al-khayma-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "48552bf5d556",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Гедеб Ворка Сакаро Новый год, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-novyy-god-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3a3abf9fe1c0",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Лиму с жимолостью, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-s-zhimolostyu-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "db8e4b03905a",
+    "roaster": "welder",
+    "name": "Кения Киломбе",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/keniya_kilombe/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e1cb76202cc3",
+    "roaster": "welder",
+    "name": "Кения Киломбе",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/keniya_kilombe/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "408686cbd4d3",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/espresso-blend/espresso-blend-efiopiya-djin-infyuz",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "fcec422edad1",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/efiopiya-gin-infused",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "80f6289da3cf",
+    "roaster": "yankeesierra",
+    "name": "Kenya Thiriku",
+    "url": "https://yankeesierra.ru/catalog/espresso/tproduct/556698544-393735115251-kenya-thiriku",
+    "reason": "нет в наличии"
+   }
+  ]
  }
 ]

@@ -1,16 +1,16 @@
-# Обновление каталога 2026-12-27T06:14:53+00:00
+# Обновление каталога 2026-12-28T07:17:45+00:00
 
-Товаров: 1841, лотов у ≥2 обжарщиков: 146
+Товаров: 1834, лотов у ≥2 обжарщиков: 144
 
 ## Обжарщики
 
 | Обжарщик | Платформа | Товаров | Статус |
 |---|---|---|---|
-| Tasty Coffee | generic | 94 | ok |
+| Tasty Coffee | generic | 96 | ok |
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
-| СОК — студия обжарки кофе | bitrix+generic | 45 | ok |
+| СОК — студия обжарки кофе | bitrix+generic | 47 | ok |
 | Триптих | tilda | 37 | ok |
-| Caffeine Lab | tilda | 37 | ok |
+| Caffeine Lab | tilda | 36 | ok |
 | HQ! coffee | woocommerce+generic | 0 | нет данных |
 | KOF | unreachable | 0 | нет данных |
 | Roastberry | generic | 0 | нет данных |
@@ -21,20 +21,20 @@
 | Rockets Coffee Roasters | generic | 0 | нет данных |
 | Camera Obscura | tilda | 14 | ok |
 | Sibaristica | unreachable | 0 | нет данных |
-| Yankee Sierra | tilda | 41 | ok |
+| Yankee Sierra | tilda | 40 | ok |
 | Double B | tilda+generic | 0 | нет данных |
 | KANGA | generic | 41 | ok |
-| H2O | unreachable | 111 | старые данные |
-| Fauno Coffee | tilda | 35 | ok |
+| H2O | bitrix+generic | 111 | ok |
+| Fauno Coffee | tilda | 34 | ok |
 | Stereo Coffee | tilda | 46 | ok |
-| Specialty.ru (собственная обжарка) | bitrix+generic | 292 | ok |
-| Bolshe Coffee Roasters | tilda | 67 | ok |
+| Specialty.ru (собственная обжарка) | bitrix+generic | 287 | ok |
+| Bolshe Coffee Roasters | tilda | 66 | ok |
 | Zerno Coffee Roasters | tilda | 46 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
-| The Welder Catherine | bitrix+generic | 80 | ok |
-| Neva Coffee Roasters | bitrix+generic | 65 | ok |
+| The Welder Catherine | bitrix+generic | 78 | ok |
+| Neva Coffee Roasters | bitrix+generic | 67 | ok |
 | Choose Coffee | tilda | 30 | ok |
-| West 4 Coffee | generic | 25 | ok |
+| West 4 Coffee | generic | 23 | ok |
 | Lebo | tilda | 35 | ok |
 | QQ Coffee | generic | 0 | скрыт: данные устарели |
 | Botanica Coffee | tilda | 58 | ok |
@@ -47,7 +47,7 @@
 | Mad Heads | generic | 13 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (130)
+## Новые лоты (129)
 
 - **Bolshe Coffee Roasters** — [Гватемала Эрнандес Перископ](https://bolshecoffee.ru/coffee/tproduct/512406604-224398355363-gvatemala-ernandes-periskop) — от 986 ₽
 - **Bolshe Coffee Roasters** — [Как раньше только лучше](https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe) — от 942 ₽
@@ -79,18 +79,17 @@
 - **Silky Drum** — [Индонезия Суматра Семендо Финка Али](https://www.silkydrum.ru/catalog/indonesia-finca-ali-liberica) — от 1900 ₽
 - **Silky Drum** — [Новая Зеландия Пекерау Хиллс, лаурина натуральная](https://silkydrum.ru/catalog/laurina-pekerau-hills) — от 4200 ₽
 - **Silky Drum** — [Тайвань Лао-К Гейша Кофе Эстейт, гейша натуральная](https://silkydrum.ru/catalog/lao-k-gesha-coffee-estate) — от 3590 ₽
+- **СОК — студия обжарки кофе** — [КОЛУМБИЯ РАФАЭЛЬ АЙЯ](https://sok.coffee/catalog/kofe/kofe_dlya_filtra/kolumbiya_rafael_ayya_filtr/) — от 888 ₽
+- **СОК — студия обжарки кофе** — [КОЛУМБИЯ РАФАЭЛЬ АЙЯ](https://sok.coffee/catalog/kofe/kofe_dlya_espresso/kolumbiya_rafael_ayya/) — от 888 ₽
 - **СОК — студия обжарки кофе** — [НЕ ТРОГАЙ-ЭТО НА НОВЫЙ ГОД](https://sok.coffee/catalog/kofe/kofe_dlya_espresso/eto_na_novyy_god/) — от 1250 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Бразилия Серра-да-Мантикейра Рио-Верде, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-serra-da-mantikeyra-rio-verde-espresso-200-gr/) — от 811 ₽
-- **Specialty.ru (собственная обжарка)** — [Микале Йемен Аль-Хайма, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-yemen-al-khayma-filtr-100-g/) — от 1580 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Китай Юньнань Синган, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kitay-yunnan-singan-filtr-200-g/) — от 860 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Колумбия Рисаральда Пачамама кастильо Новый год, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-risaralda-pachamama-kastilo-novyy-god-filtr-200-g/) — от 740 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Колумбия Рисаральда Пачамама кастильо Новый год, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-risaralda-pachamama-kastilo-novyy-god-espresso-200-g/) — от 740 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Колумбия Уила Хулиан Коллазос, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-uila-khulian-kollazos-filtr-100-g/) — от 1270 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Коста-Рика Тарразу Трес Эрманас, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kosta-rika-tarrazu-tres-ermanas-filtr-200-g/) — от 730 ₽
-- **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Гедеб Ворка Сакаро Новый год, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-novyy-god-filtr-200-g/) — от 785 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Гедеб Ворка Сакаро Новый год, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-novyy-god-espresso-200-g/) — от 795 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Гедеб Ворка Сакаро, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-espresso-200-g/) — от 790 ₽
-- **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Лиму с жимолостью, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-limu-s-zhimolostyu-filtr-200-g/) — от 750 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Как шампанское, только кофе, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kak-shampanskoe-tolko-kofe-filtr-100-g/) — от 540 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kofeynyy-glintveyn-filtr-100-g/) — от 540 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Мандариновый пунш, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-mandarinovyy-punsh-filtr-100-g/) — от 540 ₽
@@ -181,21 +180,24 @@
 - **Yankee Sierra** — [Rwanda Kilimbi Honey](https://yankeesierra.ru/catalog/filter/Rwanda-Kilimbi-Honey) — от 1150 ₽
 - **Zerno Coffee Roasters** — [Новогодний СЭТ](https://zerno.spb.ru/coffee/922477231583-novogodnii-set) — от 2715 ₽
 
-## Изменения этой проверки: +0 / −16
+## Изменения этой проверки: +6 / −13
 
-- ➖ **Bolshe Coffee Roasters** — Эфиопия Дара (нет в наличии)
-- ➖ **Silky Drum** — Гондурас Мириам Александра, гейша натуральная (нет в наличии)
-- ➖ **Silky Drum** — Колумбия Финка Ла Икс (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Микале Панама Чирики Джозеф Бродски Криолик Фолио, фильтр, 100 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Микале Панама Чирики Джозеф Бродски Термолик, фильтр, 100 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Микале Эфиопия Лиму Хвоя Новый год, фильтр, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Никарагуа Матагальпа, эспрессо, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Танзания Сонгве Мбилиндино, фильтр, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Бразилия Серрадо, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Йемен Хараз Манаха, фильтр, 100 г (пропал с сайта)
-- ➖ **The Welder Catherine** — Колумбия Ла Виолета Ф6 (пропал с сайта)
-- ➖ **The Welder Catherine** — Колумбия Рафаэль Айя из бочки (пропал с сайта)
-- ➖ **The Welder Catherine** — Коста-Рика Сан Хуанильо Миленио (пропал с сайта)
-- ➖ **The Welder Catherine** — Коста-Рика Уильям Мора (нет в наличии)
-- ➖ **The Welder Catherine** — Руанда Суса (пропал с сайта)
-- ➖ **The Welder Catherine** — Руанда Суса (пропал с сайта)
+- ➕ **Tasty Coffee** — [Клин Скин](https://shop.tastycoffee.ru/coffee/cleanskin) (снова в продаже)
+- ➕ **Tasty Coffee** — [Яркий микролот для эспрессо](https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6) (снова в продаже)
+- ➕ **СОК — студия обжарки кофе** — [КОЛУМБИЯ РАФАЭЛЬ АЙЯ](https://sok.coffee/catalog/kofe/kofe_dlya_filtra/kolumbiya_rafael_ayya_filtr/)
+- ➕ **СОК — студия обжарки кофе** — [КОЛУМБИЯ РАФАЭЛЬ АЙЯ](https://sok.coffee/catalog/kofe/kofe_dlya_espresso/kolumbiya_rafael_ayya/)
+- ➕ **Neva Coffee Roasters** — [Бразилия Ранчо Гранде Перископ 200гр](https://nevacoffee.ru/catalog/coffee/filter/clear/apply/?sort=CATALOG_PRICE_1&order=asc&PAGEN_2=4) (снова в продаже)
+- ➕ **Neva Coffee Roasters** — [Авторская смесь 0,25](https://nevacoffee.ru/catalog/coffee/?display=table&PAGEN_2=4) (снова в продаже)
+- ➖ **Bolshe Coffee Roasters** — Колумбия Эль Дивизо Сидра (пропал с сайта)
+- ➖ **Caffeine Lab** — Индонезия Керинчи для фильтра (нет в наличии)
+- ➖ **Fauno Coffee** — Ecuador San Augustin (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Specialty Колумбия Уила Агуабланка, фильтр, 250 гр. (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Коджо Руанда Нгороро Мубуга Хилл Органик, фильтр, 250 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Йемен Аль-Хайма, фильтр, 100 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Эфиопия Гедеб Ворка Сакаро Новый год, фильтр, 200 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Эфиопия Лиму с жимолостью, фильтр, 200 г (пропал с сайта)
+- ➖ **The Welder Catherine** — Кения Киломбе (пропал с сайта)
+- ➖ **The Welder Catherine** — Кения Киломбе (пропал с сайта)
+- ➖ **West 4 Coffee** — Каталог (пропал с сайта)
+- ➖ **West 4 Coffee** — Каталог (пропал с сайта)
+- ➖ **Yankee Sierra** — Kenya Thiriku (нет в наличии)
