@@ -32111,5 +32111,229 @@
     "reason": "нет в наличии"
    }
   ]
+ },
+ {
+  "at": "2026-12-29T07:49:39+00:00",
+  "added": [
+   {
+    "id": "f8e1efab6e05",
+    "roaster": "tasty",
+    "name": "Колумбия Таби Лас-Флорес",
+    "url": "https://shop.tastycoffee.ru/coffee/colombia-tabi-las-flores",
+    "back": true
+   },
+   {
+    "id": "723205c8a59e",
+    "roaster": "tasty",
+    "name": "Бурунди Матситси Анаэробный",
+    "url": "https://shop.tastycoffee.ru/coffee/burundi-matsitsi-anaerobic",
+    "back": true
+   },
+   {
+    "id": "d3b5aac74e61",
+    "roaster": "silkydrum",
+    "name": "Гондурас Мириам Александра, гейша натуральная",
+    "url": "https://www.silkydrum.ru/catalog/honduras-miriam-alexandra-geisha-natural",
+    "back": true
+   },
+   {
+    "id": "80f6289da3cf",
+    "roaster": "yankeesierra",
+    "name": "Kenya Thiriku",
+    "url": "https://yankeesierra.ru/catalog/espresso/tproduct/556698544-393735115251-kenya-thiriku",
+    "back": true
+   },
+   {
+    "id": "b1dfb984ffa0",
+    "roaster": "bolshe",
+    "name": "Какао Кокосовый микс",
+    "url": "https://bolshecoffee.ru/tproduct/1-246461685803-kakao-kokosovii-miks",
+    "back": true
+   },
+   {
+    "id": "e61ac1f0313b",
+    "roaster": "welder",
+    "name": "Галараствор Боливия Ла Линда",
+    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_la_linda/",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "7a9a5ccbe209",
+    "roaster": "bolshe",
+    "name": "Купи Слона",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-144936497873-kupi-slona",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "93ee84bf6509",
+    "roaster": "bolshe",
+    "name": "Руанда Ньяругенге",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-508581612563-ruanda-nyarugenge",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "a850603b7f4c",
+    "roaster": "bolshe",
+    "name": "Эфиопия Дара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-205420279471-efiopiya-dara",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "67e9f5de62f3",
+    "roaster": "choose",
+    "name": "Кения / Маунт",
+    "url": "https://www.choosecoffee.ru/main/tproduct/743575945-206100081243-keniya-maunt",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "abbc78a5fac6",
+    "roaster": "silkydrum",
+    "name": "Панама Котова, ферма Рио Кристал, пакамара",
+    "url": "https://www.silkydrum.ru/catalog/panama-kotowa-pacamara-limited",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c44576f78b3b",
+    "roaster": "specialtyru",
+    "name": "Ботаника Колумбия Уила, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-kolumbiya-uila-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3fd86b0e9561",
+    "roaster": "specialtyru",
+    "name": "Ингрессо Сальвадор Аучапан SHG, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-ingresso-salvador-auchapan-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "867a05977fde",
+    "roaster": "specialtyru",
+    "name": "Микале Колумбия Уила Хулиан Коллазос, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-uila-khulian-kollazos-filtr-100-g/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "8f721f43e5b8",
+    "roaster": "specialtyru",
+    "name": "Нефть Перу Амазонас Монте Верде, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-peru-amazonas-monte-verde-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "adbe2404ed6a",
+    "roaster": "specialtyru",
+    "name": "Сок Бразилия Минас-Жерайс Флавио Рейс, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-sok-braziliya-minas-zherays-flavio-reys-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "19aa161c7f35",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бленд Как шампанское, только кофе, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kak-shampanskoe-tolko-kofe-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0d8e6ee1d2c0",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бленд Мандариновый пунш, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-mandarinovyy-punsh-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0a3436c5a0d1",
+    "roaster": "specialtyru",
+    "name": "Триптих Бразилия Минас-Жерайс Госто, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-braziliya-minas-zherays-espresso-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "e31559625248",
+    "roaster": "specialtyru",
+    "name": "Триптих Бразилия Минас-Жерайс Ранчо Гранде, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-braziliya-minas-zherays-rancho-grande-filtr-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "8f3f94fe085f",
+    "roaster": "specialtyru",
+    "name": "Триптих Гондурас Ла-Пас Ла Валентина, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-gonduras-la-pas-la-valentina-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "95f77d267cd3",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Малави Чипале Ньяса, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-malavi-chipale-nyasa-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a59668d13c22",
+    "roaster": "tasty",
+    "name": "Клин Скин",
+    "url": "https://shop.tastycoffee.ru/coffee/cleanskin",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f4b9e2e1b2c1",
+    "roaster": "tasty",
+    "name": "Руанда Шийира",
+    "url": "https://shop.tastycoffee.ru/coffee/rwanda-shiiira-2026",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b4cf95264791",
+    "roaster": "tasty",
+    "name": "Яркий микролот для эспрессо",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "08fc03c0bbd3",
+    "roaster": "triptych",
+    "name": "Бразилия Ранчо Гранде",
+    "url": "https://triptychcoffee.com/espresso/tproduct/720395842863-braziliya-rancho-grande",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "d6c5a44e7486",
+    "roaster": "triptych",
+    "name": "Колумбия Эксельсо Декаф",
+    "url": "https://triptychcoffee.com/espresso/tproduct/394221281433-kolumbiya-ekselso-dekaf",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2dd5b80bdb34",
+    "roaster": "welder",
+    "name": "Эфиопия Лалиса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_lalisa2/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "125ddfed3975",
+    "roaster": "welder",
+    "name": "Эфиопия Лалиса",
+    "url": "https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_lalisa2/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9a1a83e79ff2",
+    "roaster": "west4",
+    "name": "Каталог",
+    "url": "https://west4.coffee/kofe/mono-grade/keniya-kiruru-piberri",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "34877928523e",
+    "roaster": "yankeesierra",
+    "name": "Colombia Diofanor Ruiz",
+    "url": "https://yankeesierra.ru/catalog/filter/Colombia-Diofanor-Ruiz",
+    "reason": "нет в наличии"
+   }
+  ]
  }
 ]

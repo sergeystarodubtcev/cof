@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 461,
-  "seconds": 1260.5,
+  "seconds": 1244.1,
   "ok": true,
   "error": null,
-  "at": "2026-12-28T07:01:02+00:00"
+  "at": "2026-12-29T07:31:48+00:00"
  },
  "items": [
   {
@@ -751,6 +751,35 @@
    ]
   },
   {
+   "url": "https://shop.tastycoffee.ru/coffee/colombia-tabi-las-flores",
+   "name": "Колумбия Таби Лас-Флорес",
+   "description": "Колумбия Таби Лас-Флорес, инфьюзд — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/colombia-tabi-las-flores-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Уила, Асеведо",
+    "Способ обработки": "инфьюзд",
+    "Высота произрастания": "1750–1950 м",
+    "Урожай": "2026",
+    "Разновидность": "таби"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1529.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 5199.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://shop.tastycoffee.ru/coffee/guatemala-ruiru-los-andes",
    "name": "Гватемала Руиру Лос-Андес",
    "description": "Гватемала Руиру Лос-Андес, натуральный фанки — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве",
@@ -921,6 +950,35 @@
     {
      "weight_g": 1000,
      "price": 6469.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/burundi-matsitsi-anaerobic",
+   "name": "Бурунди Матситси Анаэробный",
+   "description": "Бурунди Матситси Анаэробный, натуральный фанки — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/burundi-matsitsi-anaerobic-250.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "фильтр",
+    "Регион": "Каянза",
+    "Способ обработки": "натуральный фанки",
+    "Высота произрастания": "1650–1850 м",
+    "Урожай": "2026",
+    "Разновидность": "бурбон"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 1179.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 4009.0,
      "available": true
     }
    ]
@@ -1175,35 +1233,6 @@
     {
      "weight_g": 1000,
      "price": 3569.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/rwanda-shiiira-2026",
-   "name": "Руанда Шийира",
-   "description": "Руанда Шийира, мытый — купить свежеобжаренный кофе для фильтра в пачках по 250 г и 1 кг. Официальный интернет-магазин кофе и чая Tasty Coffee. Более 150 сортов кофе и чая. Купить кофе в зёрнах, молотый, кофе без кофеина можно с бесплатной доставкой по России и Москве.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack12/filter_micro/mockups/rwanda-shiiira-2026-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Ньябиху",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1850–2300 м",
-    "Урожай": "2026",
-    "Разновидность": "бурбон"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 999.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3399.0,
      "available": true
     }
    ]
@@ -2416,6 +2445,26 @@
     {
      "weight_g": null,
      "price": 1749.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/dlia-caski?page=9",
+   "name": "Яркий микролот в дрип-пакетах",
+   "description": "Кофе для фильтра. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-drip.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "Светлая (для фильтра)",
+    "Способ обработки": "Мытый"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 689.0,
      "available": true
     }
    ]
@@ -3784,48 +3833,6 @@
      "weight_g": 1000,
      "price": 4039.0,
      "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/cleanskin",
-   "name": "Клин Скин",
-   "description": "Мы обжариваем кофе ежедневно, и иногда у нас остаются небольшие партии свежего кофе. Эта смесь может включать моносорт, микролот или разные смеси для эспрессо, фильтра и декафа. В пачке будет свежеобжаренная арабика по сниженной цене с обжаркой до 7 дней назад.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack6/alt-mono/cleanskin2024.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 689.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2339.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6",
-   "name": "Яркий микролот для эспрессо",
-   "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 969.0,
-     "available": true
     }
    ]
   },

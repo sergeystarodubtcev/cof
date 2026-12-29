@@ -2,11 +2,11 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 113,
-  "seconds": 1442.7,
+  "items": 112,
+  "seconds": 1457.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-28T07:05:35+00:00"
+  "at": "2026-12-29T07:36:46+00:00"
  },
  "items": [
   {
@@ -168,31 +168,6 @@
     {
      "weight_g": null,
      "price": 1251.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_filtra/efiopiya_lalisa2/",
-   "name": "Эфиопия Лалиса",
-   "description": "Кофе Эфиопия Лалиса",
-   "image": "https://theweldercatherine.ru/upload/iblock/7f4/uknlz0p9p4hck9ym3eg0burn6hbrok9q/Efiopiya-Lalisa-sayt-250g-_1_-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для фильтра / Для фильтра",
-   "specs": {
-    "Разновидность": "местные разновидности типики",
-    "Регион": "Иргачифф",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "\"Lalesa\"",
-    "Обжарка": "фильтр, эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1297.0,
      "available": true
     }
    ]
@@ -1825,6 +1800,28 @@
    ]
   },
   {
+   "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_la_linda/",
+   "name": "Галараствор Боливия Ла Линда",
+   "description": "Кофе растворимый порошкообразный \"Галараствор Боливия Ла Линда\", 5x3,2 г",
+   "image": "https://theweldercatherine.ru/upload/iblock/ff8/iyjmacqu1kneqf0d2wcfguyhn84lsjbn/Mokap-korobka-gala1-_-kopiya-_20_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Галараствор / Галараствор",
+   "specs": {
+    "Разновидность": "катурра",
+    "Регион": "Каранави",
+    "Сбор урожая": "Сентябрь 2025",
+    "Способ обработки": "мытый"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 670.0,
+     "available": true
+    }
+   ]
+  },
+  {
    "url": "https://theweldercatherine.ru/catalog/galarastvor/galarastvor_keniya_rungeto_s/",
    "name": "Галараствор Кения Рунгето С",
    "description": "Кофе растворимый порошкообразный \"Галараствор Кения Рунгето С\", 5x3,2 г",
@@ -2586,31 +2583,6 @@
     {
      "weight_g": null,
      "price": 1522.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/efiopiya_lalisa2/",
-   "name": "Эфиопия Лалиса",
-   "description": "Кофе Эфиопия Лалиса",
-   "image": "https://theweldercatherine.ru/upload/iblock/7f4/uknlz0p9p4hck9ym3eg0burn6hbrok9q/Efiopiya-Lalisa-sayt-250g-_1_-_2_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
-   "specs": {
-    "Разновидность": "местные разновидности типики",
-    "Регион": "Иргачифф",
-    "Сбор урожая": "Январь 2025",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "\"Lalesa\"",
-    "Обжарка": "фильтр, эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1297.0,
      "available": true
     }
    ]

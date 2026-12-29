@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 111,
-  "seconds": 2141.2,
+  "seconds": 2180.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-28T07:17:43+00:00"
+  "at": "2026-12-29T07:49:26+00:00"
  },
  "items": [
   {
@@ -675,36 +675,6 @@
      "weight_g": null,
      "price": 673.0,
      "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 673.0,
-     "available": true
     }
    ]
   },
@@ -718,36 +688,6 @@
    "gallery": [],
    "available": true,
    "variants": [
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 60.0,
-     "available": true
-    },
     {
      "weight_g": null,
      "price": 60.0,

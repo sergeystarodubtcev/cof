@@ -2,11 +2,11 @@
  "status": {
   "id": "choose",
   "platform": "tilda",
-  "items": 32,
-  "seconds": 55.4,
+  "items": 31,
+  "seconds": 59.6,
   "ok": true,
   "error": null,
-  "at": "2026-12-28T06:43:51+00:00"
+  "at": "2026-12-29T07:14:57+00:00"
  },
  "items": [
   {
@@ -3519,165 +3519,6 @@
     {
      "weight_g": null,
      "price": 3750.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://www.choosecoffee.ru/main/tproduct/743575945-206100081243-keniya-maunt",
-   "name": "Кения / Маунт",
-   "description": "Описание\nКенийский кофе известен во всём мире своим ярким и узнаваемым вкусовым профилем. Его характер формируется благодаря сочетанию высокогорного терруара, вулканических почв и местных разновидностей арабики.\nОсновные кофейные регионы страны расположены на склонах горы Кения и южнее, практически до Найроби. Плантации находятся на высоте 1400–1800 метров над уровнем моря. Особую роль в формировании вкуса играют разновидности SL28 и SL34, выведенные в 1930-х годах исследовательской лабораторией Scott Agricultural Laboratories. Они получили широкое распространение благодаря высокому качеству чашки и адаптации к местным условиям выращивания.\nОбработка\nЛот обработан мытым способом. После сбора и доставки на станцию обработки кофейные ягоды депульпируют, затем зерно проходит сухую ферментацию в течение 18 часов. После этого кофе промывают от остатков мякоти и сушат на африканских кроватях около 10 дней.\nПроизводитель\nDormans – одна из старейших кофейных компаний страны с историей более 70 лет. \nDormans работает с большим количеством кооперативов и станций обработки по всей стране, включая известные станции Kiiri, Karimiku и Kiangoi в округе Кириньяга. \nПлотность: 3\nКислотность: 5\nОбработка: мытая\nРаздел: для эспрессо\nСладость: 3\nАкция: 1\nQ-грейд: 85\nФермент: 1\nРазновидность: SL28, SL34\nРегион: Центральное высокогорье\nВысота: 1400—1800\nДескрипторы: красная смородина, лимон, карамель, чёрный чай, гвоздика",
-   "image": "https://static.tildacdn.com/stor6639-6633-4631-b234-623637303531/d26f1a832cbdc6f665e0d643ae42e74d.png",
-   "category": "",
-   "specs": {
-    "Производитель": "Dormans – одна из старейших кофейных компаний страны с историей более 70 лет",
-    "Обработка": "мытая",
-    "Разновидность": "SL28, SL34",
-    "Регион": "Центральное высокогорье",
-    "Высота": "1400—1800",
-    "Дескрипторы": "красная смородина, лимон, карамель, чёрный чай, гвоздика"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 960.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2400.0,
      "available": true
     }
    ]
