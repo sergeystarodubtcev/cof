@@ -32335,5 +32335,1020 @@
     "reason": "нет в наличии"
    }
   ]
+ },
+ {
+  "at": "2026-12-30T07:06:45+00:00",
+  "added": [
+   {
+    "id": "a59668d13c22",
+    "roaster": "tasty",
+    "name": "Клин Скин",
+    "url": "https://shop.tastycoffee.ru/coffee/cleanskin",
+    "back": true
+   },
+   {
+    "id": "b4cf95264791",
+    "roaster": "tasty",
+    "name": "Яркий микролот для эспрессо",
+    "url": "https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6",
+    "back": true
+   },
+   {
+    "id": "1b5e070d994b",
+    "roaster": "kanga",
+    "name": "Гватемала без кофеина (Декаф) Эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/gvatemala-bez-kofeina-dekaf-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "a13f5b342050",
+    "roaster": "kanga",
+    "name": "Колумбия Де Ла Тьеррита Катурра без кофеина (Декаф)",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-de-la-territa-katurra-bez-kofeina-dekaf-250g/",
+    "back": false
+   },
+   {
+    "id": "6efa568ce3c2",
+    "roaster": "kanga",
+    "name": "Колумбия Супремо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-supremo-1kg/",
+    "back": false
+   },
+   {
+    "id": "ff937ed10a4f",
+    "roaster": "kanga",
+    "name": "Колумбия Супремо 250 г",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-supremo-250g/",
+    "back": true
+   },
+   {
+    "id": "0a81ad5187b4",
+    "roaster": "kanga",
+    "name": "Никарагуа Марагоджип 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/nikaragua-maragodzhip-1kg/",
+    "back": false
+   },
+   {
+    "id": "515030bde19e",
+    "roaster": "kanga",
+    "name": "Бленд №7 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-no7-1kg/",
+    "back": false
+   },
+   {
+    "id": "f92ad548c182",
+    "roaster": "kanga",
+    "name": "Бразилия Феникс Натти Чоко 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/braziliya-feniks-natti-choko-1kg/",
+    "back": false
+   },
+   {
+    "id": "9678310d7a5a",
+    "roaster": "kanga",
+    "name": "Коста-Рика Тарразу SHB 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kosta-rika-tarrazu-shb-1kg/",
+    "back": false
+   },
+   {
+    "id": "96a23b12674f",
+    "roaster": "kanga",
+    "name": "Коста-Рика Тарразу SHB 250 г",
+    "url": "https://www.kanga.ru/catalog/espresso/kosta-rika-tarrazu-shb-250g/",
+    "back": false
+   },
+   {
+    "id": "087efbae3e1c",
+    "roaster": "kanga",
+    "name": "Бленд №3 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-no3-1kg/",
+    "back": false
+   },
+   {
+    "id": "8d65194a6661",
+    "roaster": "kanga",
+    "name": "Эфиопия Сидамо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-1kg/",
+    "back": false
+   },
+   {
+    "id": "abd0aa638036",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Бурбон Ахи",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-burbon-ahi-250g/",
+    "back": false
+   },
+   {
+    "id": "0a8f24e84ad0",
+    "roaster": "kanga",
+    "name": "Эфиопия Магаррисса Челбеса 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-magarrissa-chelbesa-1kg/",
+    "back": false
+   },
+   {
+    "id": "db24e8596694",
+    "roaster": "kanga",
+    "name": "Эфиопия Сидамо Айла Бомбе 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-ayla-bombe-1kg/",
+    "back": false
+   },
+   {
+    "id": "a2adbf8872c3",
+    "roaster": "kanga",
+    "name": "Эфиопия Сидамо Айла Бомбе 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-ayla-bombe-250g/",
+    "back": false
+   },
+   {
+    "id": "b71ef1c5d15d",
+    "roaster": "kanga",
+    "name": "Кения Рунгето Каримикуи АБ фильтр",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-rungeto-karimikui-ab-filtr-250/",
+    "back": false
+   },
+   {
+    "id": "bcf6e8d8359d",
+    "roaster": "kanga",
+    "name": "Бразилия Феникс Фрутти 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/braziliya-feniks-frutti-1kg/",
+    "back": false
+   },
+   {
+    "id": "93083edd6bb0",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Арбуз",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-arbuz-250g/",
+    "back": false
+   },
+   {
+    "id": "f78104d64968",
+    "roaster": "kanga",
+    "name": "Бленд №5 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-no5-1kg/",
+    "back": false
+   },
+   {
+    "id": "3604ff309092",
+    "roaster": "kanga",
+    "name": "Бленд №5 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-no5-250g/",
+    "back": false
+   },
+   {
+    "id": "96a8d342b0de",
+    "roaster": "kanga",
+    "name": "Руанда Мбуе фильтр",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-mbue-filtr-250g/",
+    "back": false
+   },
+   {
+    "id": "cd1ccafcd958",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Ежевика",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-ezhevika-250g/",
+    "back": false
+   },
+   {
+    "id": "1d4ebcfd24b1",
+    "roaster": "kanga",
+    "name": "Перу Амазонас эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/peru-amazonas-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "b97a4e2b96fd",
+    "roaster": "kanga",
+    "name": "Руанда Гашару",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-gasharu-250g/",
+    "back": true
+   },
+   {
+    "id": "6c37bfb580f3",
+    "roaster": "kanga",
+    "name": "Эфиопия Банко Готити",
+    "url": "https://www.kanga.ru/catalog/filter/efiopiya-banko-gotiti-250g/",
+    "back": false
+   },
+   {
+    "id": "5fdaa1169db8",
+    "roaster": "kanga",
+    "name": "Колумбия Ла Эсперанза Папайо",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-la-esperanza-papayo-250g/",
+    "back": false
+   },
+   {
+    "id": "d62414d2a08f",
+    "roaster": "kanga",
+    "name": "Эфиопия Сукэ Куто",
+    "url": "https://www.kanga.ru/catalog/filter/efiopiya-suke-kuto-250g/",
+    "back": false
+   },
+   {
+    "id": "88aa57dc2765",
+    "roaster": "kanga",
+    "name": "Перу Сантуарио Кахамарка 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/peru-santuario-kahamarka-250g/",
+    "back": false
+   },
+   {
+    "id": "741ae6647e1a",
+    "roaster": "kanga",
+    "name": "Перу Сантуарио Кахамарка 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/peru-santuario-kahamarka-1kg/",
+    "back": false
+   },
+   {
+    "id": "3d40c391086f",
+    "roaster": "kanga",
+    "name": "Колумбия Де Ла Тьеррита Розовый Бурбон",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-de-la-territa-rozovyy-burbon-250g/",
+    "back": false
+   },
+   {
+    "id": "ce2db091cdb8",
+    "roaster": "kanga",
+    "name": "Бурунди Бурасира 1753",
+    "url": "https://www.kanga.ru/catalog/filter/burundi-burasira-1753-250g/",
+    "back": false
+   },
+   {
+    "id": "dfcb1d91645f",
+    "roaster": "kanga",
+    "name": "Кения Мтаро АБ",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-mtaro-ab-250g/",
+    "back": false
+   },
+   {
+    "id": "bf852f888671",
+    "roaster": "kanga",
+    "name": "Эфиопия Гигеса 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-gigesa-1kg/",
+    "back": false
+   },
+   {
+    "id": "179f632f1962",
+    "roaster": "kanga",
+    "name": "Эфиопия Гигеса 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-gigesa-250g/",
+    "back": false
+   },
+   {
+    "id": "151cf99806a9",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Персик",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-persik-250g/",
+    "back": false
+   },
+   {
+    "id": "caa5c4da0ff8",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Маракуйя",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-marakuyya-250g/",
+    "back": false
+   },
+   {
+    "id": "978bf90bf686",
+    "roaster": "kanga",
+    "name": "Перу Бурбон 216",
+    "url": "https://www.kanga.ru/catalog/filter/peru-burbon-216-250g/",
+    "back": false
+   },
+   {
+    "id": "bbd7c30f41f5",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Бурбон Райядо",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-burbon-rayyado-250g/",
+    "back": false
+   },
+   {
+    "id": "3cb70543948b",
+    "roaster": "kanga",
+    "name": "Эфиопия Иергачифф Рекусе эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-rekuse-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "e3df88587f77",
+    "roaster": "kanga",
+    "name": "Эфиопия Иергачифф Рекусе эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-rekuse-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "020b582e0a3e",
+    "roaster": "kanga",
+    "name": "Мексика Бухо",
+    "url": "https://www.kanga.ru/catalog/filter/meksika-buho-250g/",
+    "back": false
+   },
+   {
+    "id": "9322c2d49fc0",
+    "roaster": "kanga",
+    "name": "Эфиопия Бенса Логита Сегера эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-bensa-logita-segera-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "07141a79a497",
+    "roaster": "kanga",
+    "name": "Эфиопия Бенса Логита Сегера эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-bensa-logita-segera-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "249c029d88a9",
+    "roaster": "kanga",
+    "name": "Эфиопия Магаррисса Челбеса фильтр",
+    "url": "https://www.kanga.ru/catalog/filter/efiopiya-magarrissa-chelbesa-filtr-250g/",
+    "back": false
+   },
+   {
+    "id": "1aa07bf73df3",
+    "roaster": "kanga",
+    "name": "Руанда Пиберри",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-piberri-250g/",
+    "back": false
+   },
+   {
+    "id": "9010e253a77b",
+    "roaster": "kanga",
+    "name": "Руанда Кабуе",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-kabue-250g/",
+    "back": false
+   },
+   {
+    "id": "cee56720041e",
+    "roaster": "kanga",
+    "name": "Колумбия Санта Мария",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-santa-mariya-250g/",
+    "back": false
+   },
+   {
+    "id": "0e4f40e7d90f",
+    "roaster": "kanga",
+    "name": "Руанда Мбуе эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-mbue-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "2b804fd832d4",
+    "roaster": "kanga",
+    "name": "Руанда Мбуе эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-mbue-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "c7e235d1204a",
+    "roaster": "kanga",
+    "name": "Эфиопия Иергачифф Ред Думерсо эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-red-dumerso-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "4e69cf52e03f",
+    "roaster": "kanga",
+    "name": "Эфиопия Иергачифф Ред Думерсо эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-red-dumerso-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "62308b89ddf6",
+    "roaster": "kanga",
+    "name": "Бразилия Ситио Санта Марта",
+    "url": "https://www.kanga.ru/catalog/filter/braziliya-sitio-santa-marta-250g/",
+    "back": false
+   },
+   {
+    "id": "6848c9bbe696",
+    "roaster": "kanga",
+    "name": "Эфиопия Сукэ Куто эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-suke-kuto-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "70484ecad514",
+    "roaster": "kanga",
+    "name": "Эфиопия Сукэ Куто эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-suke-kuto-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "555bbe1da216",
+    "roaster": "kanga",
+    "name": "Бурунди Муинга 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/burundi-muinga-1kg/",
+    "back": false
+   },
+   {
+    "id": "8fdd5f83d4fa",
+    "roaster": "kanga",
+    "name": "Бурунди Муинга 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/burundi-muinga-250g/",
+    "back": false
+   },
+   {
+    "id": "ad56308dc61d",
+    "roaster": "kanga",
+    "name": "Колумбия Ла Резерва Бурбон Ахи",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-burbon-ahi-250g/",
+    "back": false
+   },
+   {
+    "id": "c885e860708e",
+    "roaster": "kanga",
+    "name": "Руанда Ньякибанда",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-nyakibanda-250g/",
+    "back": false
+   },
+   {
+    "id": "764a95f4e5e2",
+    "roaster": "kanga",
+    "name": "Бленд Смородина 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-smorodina-1kg/",
+    "back": false
+   },
+   {
+    "id": "b46f575f073e",
+    "roaster": "kanga",
+    "name": "Бленд Смородина 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-smorodina-250g/",
+    "back": false
+   },
+   {
+    "id": "a57082416fa8",
+    "roaster": "kanga",
+    "name": "Руанда Ньякибанда эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-nyakibanda-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "6145c9aab3d7",
+    "roaster": "kanga",
+    "name": "Руанда Ньякибанда эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-nyakibanda-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "6c8491747689",
+    "roaster": "kanga",
+    "name": "Колумбия Де Ла Тьеррита Розовый Бурбон эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-de-la-territa-rozovyy-burbon-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "ea59ff002dba",
+    "roaster": "kanga",
+    "name": "Колумбия Де Ла Тьеррита Розовый Бурбон эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-de-la-territa-rozovyy-burbon-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "e0a007d2b0e2",
+    "roaster": "kanga",
+    "name": "Руанда Хани Нова лот 3",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-hani-nova-lot-3-250g/",
+    "back": false
+   },
+   {
+    "id": "3498f7b7c987",
+    "roaster": "kanga",
+    "name": "Колумбия Каука",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-kauka-250g/",
+    "back": false
+   },
+   {
+    "id": "8a0f0bcde133",
+    "roaster": "kanga",
+    "name": "Руанда Гашьюшья Хилл 6",
+    "url": "https://www.kanga.ru/catalog/filter/ruanda-gashyushya-hill-6-250g/",
+    "back": false
+   },
+   {
+    "id": "785183b35a01",
+    "roaster": "kanga",
+    "name": "Колумбия Ла Резерва Пасифлора",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-pasiflora-250g/",
+    "back": false
+   },
+   {
+    "id": "92bffeb2dadc",
+    "roaster": "kanga",
+    "name": "Колумбия Ла Резерва Фрутос Де Уесо",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-frutos-de-ueso-250g/",
+    "back": false
+   },
+   {
+    "id": "b117c250c207",
+    "roaster": "kanga",
+    "name": "Бразилия Фазенда Сантуарио",
+    "url": "https://www.kanga.ru/catalog/filter/braziliya-fazenda-santuario-250g/",
+    "back": false
+   },
+   {
+    "id": "b4739555c487",
+    "roaster": "kanga",
+    "name": "Колумбия Санта Мария эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-santa-mariya-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "555bcf4015ff",
+    "roaster": "kanga",
+    "name": "Кения Ичимара АА",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-ichimara-aa-250g/",
+    "back": false
+   },
+   {
+    "id": "c9981cc2b407",
+    "roaster": "kanga",
+    "name": "Колумбия Наранхо Гейша",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-naranho-geysha-100g/",
+    "back": false
+   },
+   {
+    "id": "0aa6548cd1bc",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Белая Гейша",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-belaya-geysha-250g/",
+    "back": false
+   },
+   {
+    "id": "1dd040cc58f5",
+    "roaster": "kanga",
+    "name": "Колумбия Лас Нубес Розовый Бурбон",
+    "url": "https://www.kanga.ru/catalog/filter/kolumbiya-las-nubes-rozovyy-burbon-250g/",
+    "back": false
+   },
+   {
+    "id": "d1b36746c68b",
+    "roaster": "kanga",
+    "name": "Уганда Вугар Элгон",
+    "url": "https://www.kanga.ru/catalog/filter/uganda-vugar-elgon-250g/",
+    "back": false
+   },
+   {
+    "id": "1379ad881151",
+    "roaster": "kanga",
+    "name": "Ангола Кибала",
+    "url": "https://www.kanga.ru/catalog/filter/angola-kibala-250g/",
+    "back": false
+   },
+   {
+    "id": "f7ab757d65c6",
+    "roaster": "kanga",
+    "name": "Бленд Персик эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-persik-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "309fc32adff3",
+    "roaster": "kanga",
+    "name": "Бленд Персик эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-persik-espresso-250g/",
+    "back": true
+   },
+   {
+    "id": "c6e926c67dd1",
+    "roaster": "kanga",
+    "name": "Бленд Блюберри Пай 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-1kg/",
+    "back": false
+   },
+   {
+    "id": "a14798512800",
+    "roaster": "kanga",
+    "name": "Бленд Блюберри Пай 250 г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-250g/",
+    "back": false
+   },
+   {
+    "id": "ed538ff166b1",
+    "roaster": "kanga",
+    "name": "Бленд Лимонный Пирог 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-limonnyy-pirog-1kg/",
+    "back": false
+   },
+   {
+    "id": "93da893a5b56",
+    "roaster": "kanga",
+    "name": "Бленд Лимонный Пирог 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-limonnyy-pirog-250g/",
+    "back": false
+   },
+   {
+    "id": "176376726533",
+    "roaster": "kanga",
+    "name": "Эфиопия Конга",
+    "url": "https://www.kanga.ru/catalog/filter/efiopiya-konga-250g/",
+    "back": false
+   },
+   {
+    "id": "7c58be02199b",
+    "roaster": "kanga",
+    "name": "Бленд Персик фильтр",
+    "url": "https://www.kanga.ru/catalog/filter/blend-persik-filtr-250g/",
+    "back": false
+   },
+   {
+    "id": "37bf1aee40d7",
+    "roaster": "kanga",
+    "name": "Бленд Сладкий",
+    "url": "https://www.kanga.ru/catalog/filter/blend-sladkiy-250g/",
+    "back": false
+   },
+   {
+    "id": "7674ed51480a",
+    "roaster": "kanga",
+    "name": "Кения Каганда АА",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-kaganda-aa-250g/",
+    "back": false
+   },
+   {
+    "id": "ea5598ab9efa",
+    "roaster": "kanga",
+    "name": "Кения Кимаратия АБ",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-kimaratiya-ab-250g/",
+    "back": false
+   },
+   {
+    "id": "fce8aae37520",
+    "roaster": "kanga",
+    "name": "Кения Рунгето Киангу АБ",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-rungeto-kiangu-ab-250g/",
+    "back": false
+   },
+   {
+    "id": "c57c6e3df2f6",
+    "roaster": "kanga",
+    "name": "Кения Мутека Мусуани АБ",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-muteka-musuani-ab-250g/",
+    "back": false
+   },
+   {
+    "id": "ee4107a719d1",
+    "roaster": "kanga",
+    "name": "Кения Рунгето Каримикуи АБ эспрессо 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/keniya-rungeto-karimikui-ab-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "926e90ce9615",
+    "roaster": "kanga",
+    "name": "Кения Рунгето Каримикуи АБ эспрессо 250 г",
+    "url": "https://www.kanga.ru/catalog/espresso/keniya-rungeto-karimikui-ab-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "6dfe2bf3c24d",
+    "roaster": "kanga",
+    "name": "Кения Кагумо АА",
+    "url": "https://www.kanga.ru/catalog/filter/keniya-kagumo-aa-250g/",
+    "back": false
+   },
+   {
+    "id": "fbbd769ef61b",
+    "roaster": "kanga",
+    "name": "Китай Хуангуан Пуэр",
+    "url": "https://www.kanga.ru/catalog/filter/kitay-huanguan-puer-250g/",
+    "back": false
+   },
+   {
+    "id": "993caae9e017",
+    "roaster": "kanga",
+    "name": "Бленд Ежевика 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-ezhevika-1kg/",
+    "back": false
+   },
+   {
+    "id": "8e794d52fc77",
+    "roaster": "kanga",
+    "name": "Бленд Ежевика 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-ezhevika-250g/",
+    "back": false
+   },
+   {
+    "id": "ced0501185c6",
+    "roaster": "kanga",
+    "name": "Бленд Маракуйя 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-marakuyya-1kg/",
+    "back": false
+   },
+   {
+    "id": "4994cbbc9a4b",
+    "roaster": "kanga",
+    "name": "Бленд Маракуйя 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-marakuyya-250g/",
+    "back": false
+   },
+   {
+    "id": "0cf3573c975a",
+    "roaster": "kanga",
+    "name": "Колумбия Ла Резерва Пасифлора эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-la-rezerva-pasiflora-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "3a4c4be9b690",
+    "roaster": "kanga",
+    "name": "Кения Тату Истейтс АБ 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/keniya-tatu-isteyts-ab-1kg/",
+    "back": false
+   },
+   {
+    "id": "a39ec46f9c25",
+    "roaster": "kanga",
+    "name": "Индонезия Суматра Каро эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/indoneziya-sumatra-karo-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "7492e1951d26",
+    "roaster": "kanga",
+    "name": "Бленд Пряный 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/blend-pryanyy-1kg/",
+    "back": false
+   },
+   {
+    "id": "503660fa13fb",
+    "roaster": "kanga",
+    "name": "Эфиопия Сакаро 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/efiopiya-sakaro-1kg/",
+    "back": false
+   },
+   {
+    "id": "4adf07b0a37c",
+    "roaster": "kanga",
+    "name": "Кения Иберо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/keniya-ibero-1kg/",
+    "back": false
+   },
+   {
+    "id": "c1d68ff61fc3",
+    "roaster": "kanga",
+    "name": "Руанда Кабуе эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-kabue-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "adf5dbf491e4",
+    "roaster": "kanga",
+    "name": "Колумбия Каука эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-kauka-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "8af969114cdb",
+    "roaster": "kanga",
+    "name": "Колумбия Эль Плэйсер Бурбон Ахи эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/kolumbiya-el-pleyser-burbon-ahi-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "6d83aa9c4568",
+    "roaster": "kanga",
+    "name": "Гондурас Хани Марагоджип 1 кг",
+    "url": "https://www.kanga.ru/catalog/espresso/gonduras-hani-maragodzhip-1kg/",
+    "back": false
+   },
+   {
+    "id": "60c084a69441",
+    "roaster": "kanga",
+    "name": "Гондурас Хани Марагоджип 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/gonduras-hani-maragodzhip-250g/",
+    "back": false
+   },
+   {
+    "id": "607762521cb9",
+    "roaster": "kanga",
+    "name": "Кения Маунт 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/keniya-maunt-1kg/",
+    "back": false
+   },
+   {
+    "id": "48a2b843540c",
+    "roaster": "kanga",
+    "name": "Руанда Пиберри эспрессо 1кг",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-piberri-espresso-1kg/",
+    "back": false
+   },
+   {
+    "id": "d5243d571580",
+    "roaster": "kanga",
+    "name": "Руанда Пиберри эспрессо 250г",
+    "url": "https://www.kanga.ru/catalog/espresso/ruanda-piberri-espresso-250g/",
+    "back": false
+   },
+   {
+    "id": "e9a81c4b22b6",
+    "roaster": "fauno",
+    "name": "Эфиопия Бомбе",
+    "url": "https://fauno.coffee/catalog/ethiopia-bombe",
+    "back": false
+   },
+   {
+    "id": "3683226abc8e",
+    "roaster": "fauno",
+    "name": "Сальвадор Салаверрия",
+    "url": "https://fauno.coffee/catalog/el-salvador-salaverria",
+    "back": false
+   },
+   {
+    "id": "97ff64806881",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Кения Маунт АБ, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-keniya-maunt-ab-filtr-200-g/",
+    "back": true
+   },
+   {
+    "id": "0ac0a2c8a00f",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Руанда Мутетели, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-ruanda-muteteli-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "629c9f55c4c1",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Бразилия Ранчо Гранде Перископ, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-braziliya-rancho-grande-periskop-filtr-200-g/",
+    "back": true
+   },
+   {
+    "id": "1db9b25e713d",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Индонезия Суматра, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-indoneziya-sumatra-filtr-200-g/",
+    "back": true
+   },
+   {
+    "id": "c9d141f78efb",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Коста-Рика Тарразу Ла Пастора, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-kosta-rika-tarrazu-la-pastora-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "1db51869853c",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Китай Симао Меллоу, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-kitay-simao-mellou-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "725e8cad849e",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Эфиопия Гуджи Гр. 2, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-efiopiya-gudzhi-gr-2-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "5074de32bdf6",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Лаос Болавен Гр.1, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-laos-bolaven-gr-1-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "b8cf1ef58149",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Мексика Чьяпас, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-meksika-chyapas-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "321116cba549",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Колумбия Уила Омблигон, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-kolumbiya-uila-ombligon-filtr-200-gr/",
+    "back": true
+   },
+   {
+    "id": "7c9680942efb",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Кения Маунт АБ, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-keniya-maunt-ab-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "ab6e69644ca8",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Вьетнам Тай Нгуен, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-vetnam-tay-nguen-espresso-250-g/",
+    "back": false
+   },
+   {
+    "id": "895d81bdf11c",
+    "roaster": "specialtyru",
+    "name": "Нева Кофе Ростерс Перу Амазонас, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-peru-amazonas-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "1e9af74c17c9",
+    "roaster": "specialtyru",
+    "name": "Нефть Мексика Наярит Сан Кристобал, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-meksika-nayarit-san-kristobal-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "7569948e85eb",
+    "roaster": "specialtyru",
+    "name": "Нефть Эфиопия Гедео Челбеса, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-efiopiya-gedeo-chelbesa-espresso-250-g/",
+    "back": true
+   },
+   {
+    "id": "93064360f7c1",
+    "roaster": "bittersweet",
+    "name": "КЕНИЯ КИАНГУНДО АА",
+    "url": "https://bittersweet.coffee/kofe/tproduct/1732061791-691727433231-keniya-kiangundo-aa",
+    "back": false
+   },
+   {
+    "id": "7416a7ac71eb",
+    "roaster": "bittersweet",
+    "name": "ИНДОНЕЗИЯ СУМАТРА ГАЙО",
+    "url": "https://bittersweet.coffee/kofe/tproduct/1732061791-612879786231-indoneziya-sumatra-gaio",
+    "back": false
+   }
+  ],
+  "removed": [
+   {
+    "id": "bd08dfdb0343",
+    "roaster": "bolshe",
+    "name": "Венесуэла Брисас Дель Хиль",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/721156284-312824080743-venesuela-brisas-del-hil",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "533fa1c54daa",
+    "roaster": "bolshe",
+    "name": "Как раньше только лучше",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512406604-472389025083-kak-ranshe-tolko-luchshe",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "6adefa32a90a",
+    "roaster": "specialtyru",
+    "name": "Kof Мексика Чьяпас Кисая, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-kof-meksika-chyapas-kisaya-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0df9a7c8b621",
+    "roaster": "specialtyru",
+    "name": "Ботаника Колумбия Рисаральда Уайт Спайс, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-kolumbiya-risaralda-uayt-spays-filtr-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "b839a27dc31f",
+    "roaster": "specialtyru",
+    "name": "Микале Колумбия Рисаральда Пачамама кастильо Новый год, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-risaralda-pachamama-kastilo-novyy-god-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5814a9cdac7d",
+    "roaster": "specialtyru",
+    "name": "Микале Эфиопия Гедеб Ворка Сакаро Новый год, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-novyy-god-espresso-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7179cd1bc17c",
+    "roaster": "specialtyru",
+    "name": "Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kofeynyy-glintveyn-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "d72997bc7735",
+    "roaster": "specialtyru",
+    "name": "Триптих Колумбия Ла Парада Альберто Мартинез, фильтр, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-kolumbiya-la-parada-alberto-martinez-filtr-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "1a6936237e79",
+    "roaster": "specialtyru",
+    "name": "Юнат Мексика Чьяпас, эспрессо 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-meksika-chyapas-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "29d6a5e03198",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Бразилия Минас Жерайс Эспиньо, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-minas-zherays-espino-filtr-200-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b3a4a901322e",
+    "roaster": "stereo",
+    "name": "Доминикана Барона (АА)",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-931234759132-dominikana-barona-aa",
+    "reason": "нет в наличии"
+   }
+  ]
  }
 ]

@@ -2,11 +2,11 @@
  "status": {
   "id": "tasty",
   "platform": "generic",
-  "items": 461,
-  "seconds": 1244.1,
+  "items": 460,
+  "seconds": 1092.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-29T07:31:48+00:00"
+  "at": "2026-12-30T06:51:38+00:00"
  },
  "items": [
   {
@@ -2450,26 +2450,6 @@
    ]
   },
   {
-   "url": "https://shop.tastycoffee.ru/coffee/dlia-caski?page=9",
-   "name": "Яркий микролот в дрип-пакетах",
-   "description": "Кофе для фильтра. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-drip.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "Светлая (для фильтра)",
-    "Способ обработки": "Мытый"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 689.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://shop.tastycoffee.ru/coffee/instant-coffee-berry",
    "name": "Бэрри",
    "description": "Купить растворимый спешелти кофе Бэрри Tasty Coffee в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
@@ -3833,6 +3813,48 @@
      "weight_g": 1000,
      "price": 4039.0,
      "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/cleanskin",
+   "name": "Клин Скин",
+   "description": "Мы обжариваем кофе ежедневно, и иногда у нас остаются небольшие партии свежего кофе. Эта смесь может включать моносорт, микролот или разные смеси для эспрессо, фильтра и декафа. В пачке будет свежеобжаренная арабика по сниженной цене с обжаркой до 7 дней назад.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack6/alt-mono/cleanskin2024.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 689.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2339.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6",
+   "name": "Яркий микролот для эспрессо",
+   "description": "Кофе случайный микролот для кофемашин. Акция! При покупке 6 пачек кофе 250 г - подарок! Оплата при получении. Случайный лот, Случайный сорт, Случайный кофе.",
+   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/subscription/new_random-coffee.png",
+   "category": "",
+   "specs": {
+    "Степень обжарки": "Светлая (для фильтра)",
+    "Способ обработки": "Мытый"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 969.0,
+     "available": true
     }
    ]
   },
@@ -12598,64 +12620,6 @@
     {
      "weight_g": 1000,
      "price": 3869.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/kenya-ndiaini",
-   "name": "Кения Ндиаини",
-   "description": "Купить кофе Кения Ндиаини в интернет-магазине Tasty Coffee с быстрой и бесплатной доставкой",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/filter_micro/mockups/kenya-ndiaini-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "фильтр",
-    "Регион": "Ньери",
-    "Способ обработки": "мытый",
-    "Высота произрастания": "1800–1900 м",
-    "Урожай": "2025",
-    "Разновидность": "Batian, Ruiru 11, SL28, SL34"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 999.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3399.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://shop.tastycoffee.ru/coffee/espresso-costa-rica-san-juanillo",
-   "name": "Коста-Рика Сан Хуанильо",
-   "description": "Коста-Рика Сан Хуанильо в интернет-магазине \"Tasty Coffee\" в упаковках по 250гр, 1000 гр. При покупке 6 пачек кофе 250 г - подарок! Оплата при получении.",
-   "image": "https://s3.shop.tastycoffee.ru/coffee-static/files/shares/data/_newpack11/espresso_micro/mockups/espresso-costa-rica-san-juanillo-250.png",
-   "category": "",
-   "specs": {
-    "Степень обжарки": "эспрессо",
-    "Регион": "Тарразу",
-    "Способ обработки": "натуральный",
-    "Высота произрастания": "1500 м",
-    "Урожай": "2025",
-    "Разновидность": "H1"
-   },
-   "gallery": [],
-   "available": false,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 1129.0,
-     "available": false
-    },
-    {
-     "weight_g": 1000,
-     "price": 3839.0,
      "available": false
     }
    ]

@@ -1,12 +1,12 @@
-# Обновление каталога 2026-12-29T07:49:39+00:00
+# Обновление каталога 2026-12-30T07:06:45+00:00
 
-Товаров: 1815, лотов у ≥2 обжарщиков: 137
+Товаров: 1937, лотов у ≥2 обжарщиков: 152
 
 ## Обжарщики
 
 | Обжарщик | Платформа | Товаров | Статус |
 |---|---|---|---|
-| Tasty Coffee | generic | 95 | ok |
+| Tasty Coffee | generic | 97 | ok |
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
 | СОК — студия обжарки кофе | bitrix+generic | 47 | ok |
 | Триптих | tilda | 35 | ok |
@@ -23,12 +23,12 @@
 | Sibaristica | unreachable | 0 | нет данных |
 | Yankee Sierra | tilda | 40 | ok |
 | Double B | tilda+generic | 0 | нет данных |
-| KANGA | generic | 41 | ok |
-| H2O | bitrix+generic | 111 | ok |
-| Fauno Coffee | tilda | 34 | ok |
-| Stereo Coffee | tilda | 46 | ok |
-| Specialty.ru (собственная обжарка) | bitrix+generic | 276 | ok |
-| Bolshe Coffee Roasters | tilda | 64 | ok |
+| KANGA | generic | 153 | ok |
+| H2O | unreachable | 111 | старые данные |
+| Fauno Coffee | tilda | 36 | ok |
+| Stereo Coffee | tilda | 45 | ok |
+| Specialty.ru (собственная обжарка) | bitrix+generic | 283 | ok |
+| Bolshe Coffee Roasters | tilda | 62 | ok |
 | Zerno Coffee Roasters | tilda | 46 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
 | The Welder Catherine | bitrix+generic | 77 | ok |
@@ -40,36 +40,147 @@
 | Botanica Coffee | tilda | 58 | ok |
 | Знак Кофе | generic | 0 | нет данных |
 | Bernin | generic | 0 | нет данных |
-| Bittersweet | tilda | 4 | ok |
+| Bittersweet | tilda | 6 | ok |
 | Kofeop Roastery | bitrix+generic | 23 | ok |
 | Нотик Кофе | bitrix+generic | 0 | нет данных |
 | Solo Coffee | woocommerce | 30 | ok |
 | Mad Heads | generic | 13 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (121)
+## Новые лоты (229)
 
+- **Bittersweet** — [ИНДОНЕЗИЯ СУМАТРА ГАЙО](https://bittersweet.coffee/kofe/tproduct/1732061791-612879786231-indoneziya-sumatra-gaio) — от 3023 ₽
+- **Bittersweet** — [КЕНИЯ КИАНГУНДО АА](https://bittersweet.coffee/kofe/tproduct/1732061791-691727433231-keniya-kiangundo-aa) — от 3273 ₽
 - **Bolshe Coffee Roasters** — [Гватемала Эрнандес Перископ](https://bolshecoffee.ru/coffee/tproduct/512406604-224398355363-gvatemala-ernandes-periskop) — от 986 ₽
 - **Bolshe Coffee Roasters** — [Мини-набор](https://bolshecoffee.ru/coffee/tproduct/512406604-990438261997-mini-nabor) — от 1400 ₽
 - **Bolshe Coffee Roasters** — [Не трогай, это на Новый Год](https://bolshecoffee.ru/coffee/tproduct/512384010-587778863973-ne-trogai-eto-na-novii-god) — от 232 ₽
-- **Botanica Coffee** — [Бленд Спэйс Джем](https://botanicacoffee.ru/blend-space-jam-espresso) — от 800 ₽
 - **Caffeine Lab** — [Китай Тяньюй для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-647475887753-kitai-tyanyui-dlya-filtra) — от 1210 ₽
 - **Caffeine Lab** — [Руанда Килимби хани для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-532782576747-ruanda-kilimbi-hani-dlya-filtra) — от 955 ₽
 - **Caffeine Lab** — [Руанда Ньякибанда для эспрессо](https://caffeinelab.ru/coffee/espresso/tproduct/834531917-389184685503-ruanda-nyakibanda-dlya-espresso) — от 780 ₽
 - **Caffeine Lab** — [Эфиопия Бенч Маджи для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-842299371903-efiopiya-bench-madzhi-dlya-filtra) — от 1135 ₽
-- **Choose Coffee** — [Бленд / «С Новым кофейным!»](https://www.choosecoffee.ru/main/tproduct/743575945-428054584923-blend-s-novim-kofeinim) — от 980 ₽
 - **Fauno Coffee** — [Colombia Felipe Arcila](https://fauno.coffee/catalog/colombia-felipe-arcila) — от 1365 ₽
 - **Fauno Coffee** — [Costa Rica Cinnamon](https://fauno.coffee/catalog/costa-rica-cinnamon) — от 1157 ₽
 - **Fauno Coffee** — [Kenya Eaagads C](https://fauno.coffee/catalog/kenya-eaagads-c) — от 1157 ₽
 - **Fauno Coffee** — [Uganda Mwezi](https://fauno.coffee/catalog/uganda-mwezi) — от 1157 ₽
+- **Fauno Coffee** — [Сальвадор Салаверрия](https://fauno.coffee/catalog/el-salvador-salaverria) — от 1677 ₽
+- **Fauno Coffee** — [Эфиопия Бомбе](https://fauno.coffee/catalog/ethiopia-bombe) — от 1417 ₽
 - **H2O** — [Основа Cream Latte Вишня Амарена-рикотта-какао](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnya_amarena_rikotta_kakao_0_5kg/) — от 1000 ₽
 - **H2O** — [Основа Cream Latte Каштановый монбан](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kashtanovyy_monban_0_5kg/) — от 1000 ₽
 - **H2O** — [Основа Cream Latte Сбитень с медом и девятью специями](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_sbiten_s_medom_i_devyatyu_spetsiyami_0_5kg/) — от 1000 ₽
 - **H2O** — [Основа Cream Latte Черемуховый торт](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_cheremukhovyy_tort_0_5kg/) — от 1000 ₽
 - **H2O** — [Френч-Пресс](https://h2ocompany.ru/catalog/french_press_morion_600_ml/) — от 1050 ₽
+- **KANGA** — [Ангола Кибала](https://www.kanga.ru/catalog/filter/angola-kibala-250g/) — от 744 ₽
+- **KANGA** — [Бленд Блюберри Пай 1 кг](https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-1kg/) — от 3326 ₽
+- **KANGA** — [Бленд Блюберри Пай 250 г](https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-250g/) — от 880 ₽
+- **KANGA** — [Бленд Ежевика 1кг](https://www.kanga.ru/catalog/espresso/blend-ezhevika-1kg/) — от 3731 ₽
+- **KANGA** — [Бленд Ежевика 250г](https://www.kanga.ru/catalog/espresso/blend-ezhevika-250g/) — от 981 ₽
+- **KANGA** — [Бленд Лимонный Пирог 1кг](https://www.kanga.ru/catalog/espresso/blend-limonnyy-pirog-1kg/) — от 3260 ₽
+- **KANGA** — [Бленд Лимонный Пирог 250г](https://www.kanga.ru/catalog/espresso/blend-limonnyy-pirog-250g/) — от 871 ₽
+- **KANGA** — [Бленд Маракуйя 1кг](https://www.kanga.ru/catalog/espresso/blend-marakuyya-1kg/) — от 3731 ₽
+- **KANGA** — [Бленд Маракуйя 250г](https://www.kanga.ru/catalog/espresso/blend-marakuyya-250g/) — от 981 ₽
+- **KANGA** — [Бленд Персик фильтр](https://www.kanga.ru/catalog/filter/blend-persik-filtr-250g/) — от 999 ₽
+- **KANGA** — [Бленд Персик эспрессо 1кг](https://www.kanga.ru/catalog/espresso/blend-persik-espresso-1kg/) — от 3674 ₽
+- **KANGA** — [Бленд Пряный 1кг](https://www.kanga.ru/catalog/espresso/blend-pryanyy-1kg/) — от 3896 ₽
+- **KANGA** — [Бленд Сладкий](https://www.kanga.ru/catalog/filter/blend-sladkiy-250g/) — от 1206 ₽
+- **KANGA** — [Бленд Смородина 1кг](https://www.kanga.ru/catalog/espresso/blend-smorodina-1kg/) — от 3311 ₽
+- **KANGA** — [Бленд Смородина 250г](https://www.kanga.ru/catalog/espresso/blend-smorodina-250g/) — от 876 ₽
+- **KANGA** — [Бленд №3 1 кг](https://www.kanga.ru/catalog/espresso/blend-no3-1kg/) — от 1820 ₽
+- **KANGA** — [Бленд №5 1кг](https://www.kanga.ru/catalog/espresso/blend-no5-1kg/) — от 2741 ₽
+- **KANGA** — [Бленд №5 250г](https://www.kanga.ru/catalog/espresso/blend-no5-250g/) — от 733 ₽
+- **KANGA** — [Бленд №7 1 кг](https://www.kanga.ru/catalog/espresso/blend-no7-1kg/) — от 2660 ₽
+- **KANGA** — [Бразилия Ситио Санта Марта](https://www.kanga.ru/catalog/filter/braziliya-sitio-santa-marta-250g/) — от 1210 ₽
+- **KANGA** — [Бразилия Фазенда Сантуарио](https://www.kanga.ru/catalog/filter/braziliya-fazenda-santuario-250g/) — от 1252 ₽
+- **KANGA** — [Бразилия Феникс Натти Чоко 1 кг](https://www.kanga.ru/catalog/espresso/braziliya-feniks-natti-choko-1kg/) — от 1990 ₽
+- **KANGA** — [Бразилия Феникс Фрутти 1 кг](https://www.kanga.ru/catalog/espresso/braziliya-feniks-frutti-1kg/) — от 1995 ₽
+- **KANGA** — [Бурунди Бурасира 1753](https://www.kanga.ru/catalog/filter/burundi-burasira-1753-250g/) — от 887 ₽
+- **KANGA** — [Бурунди Муинга 1кг](https://www.kanga.ru/catalog/espresso/burundi-muinga-1kg/) — от 3309 ₽
+- **KANGA** — [Бурунди Муинга 250г](https://www.kanga.ru/catalog/espresso/burundi-muinga-250g/) — от 876 ₽
 - **KANGA** — [Гватемала Перископ Атитлан](https://www.kanga.ru/catalog/filter/gvatemala-periskop-atitlan-250g/) — от 1261 ₽
+- **KANGA** — [Гватемала без кофеина (Декаф) Эспрессо 1кг](https://www.kanga.ru/catalog/espresso/gvatemala-bez-kofeina-dekaf-espresso-1kg/) — от 3608 ₽
+- **KANGA** — [Гондурас Хани Марагоджип 1 кг](https://www.kanga.ru/catalog/espresso/gonduras-hani-maragodzhip-1kg/) — от 2798 ₽
+- **KANGA** — [Гондурас Хани Марагоджип 250г](https://www.kanga.ru/catalog/espresso/gonduras-hani-maragodzhip-250g/) — от 736 ₽
+- **KANGA** — [Индонезия Суматра Каро эспрессо 1кг](https://www.kanga.ru/catalog/espresso/indoneziya-sumatra-karo-espresso-1kg/) — от 4204 ₽
+- **KANGA** — [Кения Иберо 1кг](https://www.kanga.ru/catalog/espresso/keniya-ibero-1kg/) — от 3441 ₽
+- **KANGA** — [Кения Ичимара АА](https://www.kanga.ru/catalog/filter/keniya-ichimara-aa-250g/) — от 1021 ₽
+- **KANGA** — [Кения Каганда АА](https://www.kanga.ru/catalog/filter/keniya-kaganda-aa-250g/) — от 887 ₽
+- **KANGA** — [Кения Кагумо АА](https://www.kanga.ru/catalog/filter/keniya-kagumo-aa-250g/) — от 1166 ₽
+- **KANGA** — [Кения Кимаратия АБ](https://www.kanga.ru/catalog/filter/keniya-kimaratiya-ab-250g/) — от 893 ₽
+- **KANGA** — [Кения Маунт 1кг](https://www.kanga.ru/catalog/espresso/keniya-maunt-1kg/) — от 2794 ₽
+- **KANGA** — [Кения Мтаро АБ](https://www.kanga.ru/catalog/filter/keniya-mtaro-ab-250g/) — от 1250 ₽
+- **KANGA** — [Кения Мутека Мусуани АБ](https://www.kanga.ru/catalog/filter/keniya-muteka-musuani-ab-250g/) — от 807 ₽
+- **KANGA** — [Кения Рунгето Каримикуи АБ фильтр](https://www.kanga.ru/catalog/filter/keniya-rungeto-karimikui-ab-filtr-250/) — от 933 ₽
+- **KANGA** — [Кения Рунгето Каримикуи АБ эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/keniya-rungeto-karimikui-ab-espresso-1kg/) — от 3496 ₽
+- **KANGA** — [Кения Рунгето Каримикуи АБ эспрессо 250 г](https://www.kanga.ru/catalog/espresso/keniya-rungeto-karimikui-ab-espresso-250g/) — от 922 ₽
+- **KANGA** — [Кения Рунгето Киангу АБ](https://www.kanga.ru/catalog/filter/keniya-rungeto-kiangu-ab-250g/) — от 933 ₽
+- **KANGA** — [Кения Тату Истейтс АБ 1кг](https://www.kanga.ru/catalog/espresso/keniya-tatu-isteyts-ab-1kg/) — от 3443 ₽
+- **KANGA** — [Китай Хуангуан Пуэр](https://www.kanga.ru/catalog/filter/kitay-huanguan-puer-250g/) — от 1175 ₽
+- **KANGA** — [Колумбия Де Ла Тьеррита Катурра без кофеина (Декаф)](https://www.kanga.ru/catalog/filter/kolumbiya-de-la-territa-katurra-bez-kofeina-dekaf-250g/) — от 1417 ₽
+- **KANGA** — [Колумбия Де Ла Тьеррита Розовый Бурбон](https://www.kanga.ru/catalog/filter/kolumbiya-de-la-territa-rozovyy-burbon-250g/) — от 1133 ₽
+- **KANGA** — [Колумбия Де Ла Тьеррита Розовый Бурбон эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-de-la-territa-rozovyy-burbon-espresso-1kg/) — от 3528 ₽
+- **KANGA** — [Колумбия Де Ла Тьеррита Розовый Бурбон эспрессо 250г](https://www.kanga.ru/catalog/espresso/kolumbiya-de-la-territa-rozovyy-burbon-espresso-250g/) — от 920 ₽
+- **KANGA** — [Колумбия Каука](https://www.kanga.ru/catalog/filter/kolumbiya-kauka-250g/) — от 770 ₽
+- **KANGA** — [Колумбия Каука эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-kauka-espresso-1kg/) — от 2798 ₽
 - **KANGA** — [Колумбия Каука эспрессо 250г](https://www.kanga.ru/catalog/espresso/kolumbiya-kauka-espresso-250g/) — от 748 ₽
+- **KANGA** — [Колумбия Ла Резерва Бурбон Ахи](https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-burbon-ahi-250g/) — от 1742 ₽
+- **KANGA** — [Колумбия Ла Резерва Пасифлора](https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-pasiflora-250g/) — от 1498 ₽
+- **KANGA** — [Колумбия Ла Резерва Пасифлора эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-la-rezerva-pasiflora-espresso-1kg/) — от 5760 ₽
+- **KANGA** — [Колумбия Ла Резерва Фрутос Де Уесо](https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-frutos-de-ueso-250g/) — от 1401 ₽
+- **KANGA** — [Колумбия Ла Эсперанза Папайо](https://www.kanga.ru/catalog/filter/kolumbiya-la-esperanza-papayo-250g/) — от 1450 ₽
+- **KANGA** — [Колумбия Лас Нубес Розовый Бурбон](https://www.kanga.ru/catalog/filter/kolumbiya-las-nubes-rozovyy-burbon-250g/) — от 1353 ₽
+- **KANGA** — [Колумбия Наранхо Гейша](https://www.kanga.ru/catalog/filter/kolumbiya-naranho-geysha-100g/) — от 858 ₽
+- **KANGA** — [Колумбия Санта Мария](https://www.kanga.ru/catalog/filter/kolumbiya-santa-mariya-250g/) — от 887 ₽
+- **KANGA** — [Колумбия Санта Мария эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-santa-mariya-espresso-1kg/) — от 2317 ₽
+- **KANGA** — [Колумбия Супремо 1 кг](https://www.kanga.ru/catalog/espresso/kolumbiya-supremo-1kg/) — от 3029 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Арбуз](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-arbuz-250g/) — от 1417 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Белая Гейша](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-belaya-geysha-250g/) — от 1142 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Бурбон Ахи](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-burbon-ahi-250g/) — от 1672 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Бурбон Ахи эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-el-pleyser-burbon-ahi-espresso-1kg/) — от 6455 ₽
 - **KANGA** — [Колумбия Эль Плэйсер Бурбон Ахи эспрессо 250г](https://www.kanga.ru/catalog/espresso/kolumbiya-el-pleyser-burbon-ahi-espresso-250g/) — от 1661 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Бурбон Райядо](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-burbon-rayyado-250g/) — от 1672 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Ежевика](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-ezhevika-250g/) — от 1417 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Маракуйя](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-marakuyya-250g/) — от 1417 ₽
+- **KANGA** — [Колумбия Эль Плэйсер Персик](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-persik-250g/) — от 1417 ₽
+- **KANGA** — [Коста-Рика Тарразу SHB 1 кг](https://www.kanga.ru/catalog/espresso/kosta-rika-tarrazu-shb-1kg/) — от 3258 ₽
+- **KANGA** — [Коста-Рика Тарразу SHB 250 г](https://www.kanga.ru/catalog/espresso/kosta-rika-tarrazu-shb-250g/) — от 865 ₽
+- **KANGA** — [Мексика Бухо](https://www.kanga.ru/catalog/filter/meksika-buho-250g/) — от 948 ₽
+- **KANGA** — [Никарагуа Марагоджип 1 кг](https://www.kanga.ru/catalog/espresso/nikaragua-maragodzhip-1kg/) — от 3250 ₽
+- **KANGA** — [Перу Амазонас эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/peru-amazonas-espresso-1kg/) — от 3896 ₽
+- **KANGA** — [Перу Бурбон 216](https://www.kanga.ru/catalog/filter/peru-burbon-216-250g/) — от 802 ₽
+- **KANGA** — [Перу Сантуарио Кахамарка 1 кг](https://www.kanga.ru/catalog/espresso/peru-santuario-kahamarka-1kg/) — от 2816 ₽
+- **KANGA** — [Перу Сантуарио Кахамарка 250г](https://www.kanga.ru/catalog/espresso/peru-santuario-kahamarka-250g/) — от 704 ₽
+- **KANGA** — [Руанда Гашьюшья Хилл 6](https://www.kanga.ru/catalog/filter/ruanda-gashyushya-hill-6-250g/) — от 932 ₽
+- **KANGA** — [Руанда Кабуе](https://www.kanga.ru/catalog/filter/ruanda-kabue-250g/) — от 755 ₽
+- **KANGA** — [Руанда Кабуе эспрессо 1кг](https://www.kanga.ru/catalog/espresso/ruanda-kabue-espresso-1kg/) — от 2832 ₽
+- **KANGA** — [Руанда Мбуе фильтр](https://www.kanga.ru/catalog/filter/ruanda-mbue-filtr-250g/) — от 928 ₽
+- **KANGA** — [Руанда Мбуе эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/ruanda-mbue-espresso-1kg/) — от 3544 ₽
+- **KANGA** — [Руанда Мбуе эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-mbue-espresso-250g/) — от 924 ₽
+- **KANGA** — [Руанда Ньякибанда](https://www.kanga.ru/catalog/filter/ruanda-nyakibanda-250g/) — от 651 ₽
+- **KANGA** — [Руанда Ньякибанда эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/ruanda-nyakibanda-espresso-1kg/) — от 2418 ₽
+- **KANGA** — [Руанда Ньякибанда эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-nyakibanda-espresso-250g/) — от 642 ₽
+- **KANGA** — [Руанда Пиберри](https://www.kanga.ru/catalog/filter/ruanda-piberri-250g/) — от 588 ₽
+- **KANGA** — [Руанда Пиберри эспрессо 1кг](https://www.kanga.ru/catalog/espresso/ruanda-piberri-espresso-1kg/) — от 2395 ₽
+- **KANGA** — [Руанда Пиберри эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-piberri-espresso-250g/) — от 637 ₽
+- **KANGA** — [Руанда Хани Нова лот 3](https://www.kanga.ru/catalog/filter/ruanda-hani-nova-lot-3-250g/) — от 746 ₽
+- **KANGA** — [Уганда Вугар Элгон](https://www.kanga.ru/catalog/filter/uganda-vugar-elgon-250g/) — от 752 ₽
+- **KANGA** — [Эфиопия Банко Готити](https://www.kanga.ru/catalog/filter/efiopiya-banko-gotiti-250g/) — от 1148 ₽
+- **KANGA** — [Эфиопия Бенса Логита Сегера эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-bensa-logita-segera-espresso-1kg/) — от 3335 ₽
+- **KANGA** — [Эфиопия Бенса Логита Сегера эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-bensa-logita-segera-espresso-250g/) — от 860 ₽
+- **KANGA** — [Эфиопия Гигеса 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-gigesa-1kg/) — от 2665 ₽
+- **KANGA** — [Эфиопия Гигеса 250г](https://www.kanga.ru/catalog/espresso/efiopiya-gigesa-250g/) — от 704 ₽
+- **KANGA** — [Эфиопия Иергачифф Ред Думерсо эспрессо 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-red-dumerso-espresso-1kg/) — от 2839 ₽
+- **KANGA** — [Эфиопия Иергачифф Ред Думерсо эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-red-dumerso-espresso-250g/) — от 748 ₽
+- **KANGA** — [Эфиопия Иергачифф Рекусе эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-rekuse-espresso-1kg/) — от 3631 ₽
+- **KANGA** — [Эфиопия Иергачифф Рекусе эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-rekuse-espresso-250g/) — от 944 ₽
+- **KANGA** — [Эфиопия Конга](https://www.kanga.ru/catalog/filter/efiopiya-konga-250g/) — от 1049 ₽
+- **KANGA** — [Эфиопия Магаррисса Челбеса 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-magarrissa-chelbesa-1kg/) — от 4787 ₽
+- **KANGA** — [Эфиопия Магаррисса Челбеса фильтр](https://www.kanga.ru/catalog/filter/efiopiya-magarrissa-chelbesa-filtr-250g/) — от 1256 ₽
+- **KANGA** — [Эфиопия Сакаро 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-sakaro-1kg/) — от 4222 ₽
+- **KANGA** — [Эфиопия Сидамо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-1kg/) — от 2300 ₽
+- **KANGA** — [Эфиопия Сидамо Айла Бомбе 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-ayla-bombe-1kg/) — от 3142 ₽
+- **KANGA** — [Эфиопия Сидамо Айла Бомбе 250г](https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-ayla-bombe-250g/) — от 829 ₽
+- **KANGA** — [Эфиопия Сукэ Куто](https://www.kanga.ru/catalog/filter/efiopiya-suke-kuto-250g/) — от 880 ₽
+- **KANGA** — [Эфиопия Сукэ Куто эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-suke-kuto-espresso-1kg/) — от 3280 ₽
+- **KANGA** — [Эфиопия Сукэ Куто эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-suke-kuto-espresso-250g/) — от 869 ₽
 - **Mad Heads** — [Guji Uraga Anaerobic](https://madheadscoffee.com/p/XYmsYS9rKbW-858f81e9) — от 581 ₽
 - **Mad Heads** — [Guji Uraga Carbonic *GUR COLLAB](https://madheadscoffee.com/p/7kLMsxkrR1e-a180abf9) — от 644 ₽
 - **Mad Heads** — [Guji Uraga Oro Yeast](https://madheadscoffee.com/p/6CwfrbHtgnm-8c58fdfc) — от 581 ₽
@@ -83,11 +194,9 @@
 - **Specialty.ru (собственная обжарка)** — [Микале Бразилия Серра-да-Мантикейра Рио-Верде, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-braziliya-serra-da-mantikeyra-rio-verde-espresso-200-gr/) — от 811 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Китай Юньнань Синган, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kitay-yunnan-singan-filtr-200-g/) — от 860 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Колумбия Рисаральда Пачамама кастильо Новый год, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-risaralda-pachamama-kastilo-novyy-god-filtr-200-g/) — от 740 ₽
-- **Specialty.ru (собственная обжарка)** — [Микале Колумбия Рисаральда Пачамама кастильо Новый год, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kolumbiya-risaralda-pachamama-kastilo-novyy-god-espresso-200-g/) — от 740 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Коста-Рика Тарразу Трес Эрманас, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-kosta-rika-tarrazu-tres-ermanas-filtr-200-g/) — от 730 ₽
-- **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Гедеб Ворка Сакаро Новый год, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-novyy-god-espresso-200-g/) — от 795 ₽
 - **Specialty.ru (собственная обжарка)** — [Микале Эфиопия Гедеб Ворка Сакаро, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-mikale-efiopiya-gedeb-vorka-sakaro-espresso-200-g/) — от 790 ₽
-- **Specialty.ru (собственная обжарка)** — [Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-blend-kofeynyy-glintveyn-filtr-100-g/) — от 540 ₽
+- **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Вьетнам Тай Нгуен, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-vetnam-tay-nguen-espresso-250-g/) — от 673 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Вьетнам Блю Сон Ла, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-vetnam-blyu-son-la-espresso-200-gr/) — от 950 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Гватемала Перископ Сан Педро, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gvatemala-periskop-san-pedro-espresso-200-g/) — от 1020 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Гондурас Ронни Габри, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-gonduras-ronni-gabri-filtr-200-g/) — от 969 ₽
@@ -134,74 +243,156 @@
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Эфиопия Мукера 200 часов, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-mukera-200-chasov-filtr-250-g/) — от 1195 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Эфиопия Татату 72 часа, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-tatatu-72-chasa-espresso-250-g/) — от 1300 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Эфиопия Челчеле, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-chelchele-filtr-250-g/) — от 1120 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Бразилия Минас Жерайс Эспиньо, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-braziliya-minas-zherays-espino-filtr-200-g/) — от 750 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Индонезия Ява Бондовосо Клунчинг, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-indoneziya-yava-bondovoso-klunching-filtr-200-g/) — от 1550 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Йемен Хараз, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-yemen-kharaz-filtr-200-g/) — от 2600 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Кения Киамбу Каринга, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-kiambu-karinga-filtr-200-g/) — от 1260 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Кения Киамбу Мтаро, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-kiambu-mtaro-filtr-200-g/) — от 1475 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Кения Ньери Гичатаини, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-neri-gichataini-filtr-200-g/) — от 1175 ₽
 - **Specialty.ru (собственная обжарка)** — [Янки Сиерра Кения Ньери Тирику, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-keniya-neri-tiriku-espresso-200-g/) — от 889 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Колумбия Киндио Ла Дивиса, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-kindio-la-divisa-filtr-200-g/) — от 1285 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Колумбия Уила Ла Юнион Гейша, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-uila-la-yunion-geysha-filtr-100-g/) — от 1320 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Колумбия Уила Санта Ана натуральная анаэробная, фильтр, 100 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-kolumbiya-uila-santa-ana-naturalnaya-anaerobnaya-filtr-100-g/) — от 1485 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Малави Чипале Ньяса, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-malavi-chipale-nyasa-filtr-200-g/) — от 800 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Руанда Гатсибо Гитоки, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-ruanda-gatsibo-gitoki-filtr-200-g/) — от 1360 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Руанда Карисимби, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-ruanda-karisimbi-filtr-200-g/) — от 960 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Руанда Карисимби, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-ruanda-karisimbi-espresso-200-g/) — от 960 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Эфиопия Гуджи Адола, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-gudzhi-adola-filtr-200-g/) — от 1215 ₽
-- **Specialty.ru (собственная обжарка)** — [Янки Сиерра Эфиопия Иргачефф Акация, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-irgacheff-akatsiya-filtr-200-g/) — от 1215 ₽
-- **Stereo Coffee** — [Смесь "2 Арабики Классическа"](https://stereo.coffee/shop/tproduct/592281615-910476508477-smes-2-arabiki-klassicheska) — от 450 ₽
-- **Tasty Coffee** — [Гватемала SL28 Санта-Ана](https://shop.tastycoffee.ru/coffee/guatemala-sl28-santa-ana) — от 1079 ₽
-- **Tasty Coffee** — [Гватемала Ла Эсмеральда](https://shop.tastycoffee.ru/coffee/espresso-guatemala-la-esmeralda) — от 1099 ₽
-- **Tasty Coffee** — [Гватемала Эль Сол](https://shop.tastycoffee.ru/coffee/guatemala-el-sol) — от 1129 ₽
-- **Tasty Coffee** — [Кения Ичамара](https://shop.tastycoffee.ru/coffee/espresso-kenya-ichamara) — от 1079 ₽
-- **Tasty Coffee** — [Колумбия Папайо Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-papayo-quebraditas) — от 1619 ₽
-- **Tasty Coffee** — [Руанда Ругали](https://shop.tastycoffee.ru/coffee/rwanda-rugali-2026) — от 859 ₽
-- **Torrefacto** — [Эфиопия Конга
-Свежеобжаренный кофе](https://www.torrefacto.ru/catalog/roasted/efiopiya-konga/) — от 1190 ₽
-- **Триптих** — [Китай Тяньюй](https://triptychcoffee.com/filter/tproduct/926277129913-kitai-tyanyui) — от 1086 ₽
-- **Триптих** — [Колумбия Хайро Арсила · Вишня](https://triptychcoffee.com/filter/tproduct/229703822973-kolumbiya-hairo-arsila-vishnya) — от 1660 ₽
-- **Триптих** — [Колумбия Хайро Арсила · Ягода](https://triptychcoffee.com/filter/tproduct/785812123413-kolumbiya-hairo-arsila-yagoda) — от 1660 ₽
-- **Триптих** — [Колумбия Эль Плейсер · Гейша](https://triptychcoffee.com/filter/tproduct/667554937813-kolumbiya-el-pleiser-geisha) — от 2133 ₽
-- **The Welder Catherine** — [Галараствор Боливия Ла Линда](https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_la_linda/) — от 670 ₽
-- **The Welder Catherine** — [Колумбия Мартинес из бочки](https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_martines_iz_bochki/) — от 1691 ₽
-- **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-jan-bosko-batch-bryu) — от 706 ₽
-- **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-nyamashike-hills) — от 809 ₽
-- **Yankee Sierra** — [Ethiopia Chelechele](https://yankeesierra.ru/catalog/espresso/Ethiopia-Chelechele) — от 790 ₽
-- **Yankee Sierra** — [Kenya Mount](https://yankeesierra.ru/catalog/filter/Kenya-Mount) — от 990 ₽
-- **Yankee Sierra** — [Rwanda Kilimbi Honey](https://yankeesierra.ru/catalog/filter/Rwanda-Kilimbi-Honey) — от 1150 ₽
-- **Zerno Coffee Roasters** — [Новогодний СЭТ](https://zerno.spb.ru/coffee/922477231583-novogodnii-set) — от 2715 ₽
 
-## Изменения этой проверки: +6 / −25
+## Изменения этой проверки: +133 / −11
 
-- ➕ **Tasty Coffee** — [Колумбия Таби Лас-Флорес](https://shop.tastycoffee.ru/coffee/colombia-tabi-las-flores) (снова в продаже)
-- ➕ **Tasty Coffee** — [Бурунди Матситси Анаэробный](https://shop.tastycoffee.ru/coffee/burundi-matsitsi-anaerobic) (снова в продаже)
-- ➕ **Silky Drum** — [Гондурас Мириам Александра, гейша натуральная](https://www.silkydrum.ru/catalog/honduras-miriam-alexandra-geisha-natural) (снова в продаже)
-- ➕ **Yankee Sierra** — [Kenya Thiriku](https://yankeesierra.ru/catalog/espresso/tproduct/556698544-393735115251-kenya-thiriku) (снова в продаже)
-- ➕ **Bolshe Coffee Roasters** — [Какао Кокосовый микс](https://bolshecoffee.ru/tproduct/1-246461685803-kakao-kokosovii-miks) (снова в продаже)
-- ➕ **The Welder Catherine** — [Галараствор Боливия Ла Линда](https://theweldercatherine.ru/catalog/galarastvor/galarastvor_boliviya_la_linda/)
-- ➖ **Bolshe Coffee Roasters** — Купи Слона (пропал с сайта)
-- ➖ **Bolshe Coffee Roasters** — Руанда Ньяругенге (нет в наличии)
-- ➖ **Bolshe Coffee Roasters** — Эфиопия Дара (пропал с сайта)
-- ➖ **Choose Coffee** — Кения / Маунт (пропал с сайта)
-- ➖ **Silky Drum** — Панама Котова, ферма Рио Кристал, пакамара (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Ботаника Колумбия Уила, эспрессо, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Ингрессо Сальвадор Аучапан SHG, эспрессо, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Микале Колумбия Уила Хулиан Коллазос, фильтр, 100 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Нефть Перу Амазонас Монте Верде, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Сок Бразилия Минас-Жерайс Флавио Рейс, фильтр, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Субмарина Бленд Как шампанское, только кофе, фильтр, 100 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Субмарина Бленд Мандариновый пунш, фильтр, 100 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Бразилия Минас-Жерайс Госто, эспрессо, 200 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Бразилия Минас-Жерайс Ранчо Гранде, эспрессо, 200 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Триптих Гондурас Ла-Пас Ла Валентина, эспрессо, 200 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Янки Сиерра Малави Чипале Ньяса, эспрессо, 200 г (пропал с сайта)
-- ➖ **Tasty Coffee** — Клин Скин (пропал с сайта)
-- ➖ **Tasty Coffee** — Руанда Шийира (пропал с сайта)
-- ➖ **Tasty Coffee** — Яркий микролот для эспрессо (пропал с сайта)
-- ➖ **Триптих** — Бразилия Ранчо Гранде (пропал с сайта)
-- ➖ **Триптих** — Колумбия Эксельсо Декаф (пропал с сайта)
-- ➖ **The Welder Catherine** — Эфиопия Лалиса (пропал с сайта)
-- ➖ **The Welder Catherine** — Эфиопия Лалиса (пропал с сайта)
-- ➖ **West 4 Coffee** — Каталог (пропал с сайта)
-- ➖ **Yankee Sierra** — Colombia Diofanor Ruiz (нет в наличии)
+- ➕ **Tasty Coffee** — [Клин Скин](https://shop.tastycoffee.ru/coffee/cleanskin) (снова в продаже)
+- ➕ **Tasty Coffee** — [Яркий микролот для эспрессо](https://shop.tastycoffee.ru/coffee/espresso-coffee?page=6) (снова в продаже)
+- ➕ **KANGA** — [Гватемала без кофеина (Декаф) Эспрессо 1кг](https://www.kanga.ru/catalog/espresso/gvatemala-bez-kofeina-dekaf-espresso-1kg/)
+- ➕ **KANGA** — [Колумбия Де Ла Тьеррита Катурра без кофеина (Декаф)](https://www.kanga.ru/catalog/filter/kolumbiya-de-la-territa-katurra-bez-kofeina-dekaf-250g/)
+- ➕ **KANGA** — [Колумбия Супремо 1 кг](https://www.kanga.ru/catalog/espresso/kolumbiya-supremo-1kg/)
+- ➕ **KANGA** — [Колумбия Супремо 250 г](https://www.kanga.ru/catalog/espresso/kolumbiya-supremo-250g/) (снова в продаже)
+- ➕ **KANGA** — [Никарагуа Марагоджип 1 кг](https://www.kanga.ru/catalog/espresso/nikaragua-maragodzhip-1kg/)
+- ➕ **KANGA** — [Бленд №7 1 кг](https://www.kanga.ru/catalog/espresso/blend-no7-1kg/)
+- ➕ **KANGA** — [Бразилия Феникс Натти Чоко 1 кг](https://www.kanga.ru/catalog/espresso/braziliya-feniks-natti-choko-1kg/)
+- ➕ **KANGA** — [Коста-Рика Тарразу SHB 1 кг](https://www.kanga.ru/catalog/espresso/kosta-rika-tarrazu-shb-1kg/)
+- ➕ **KANGA** — [Коста-Рика Тарразу SHB 250 г](https://www.kanga.ru/catalog/espresso/kosta-rika-tarrazu-shb-250g/)
+- ➕ **KANGA** — [Бленд №3 1 кг](https://www.kanga.ru/catalog/espresso/blend-no3-1kg/)
+- ➕ **KANGA** — [Эфиопия Сидамо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-1kg/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Бурбон Ахи](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-burbon-ahi-250g/)
+- ➕ **KANGA** — [Эфиопия Магаррисса Челбеса 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-magarrissa-chelbesa-1kg/)
+- ➕ **KANGA** — [Эфиопия Сидамо Айла Бомбе 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-ayla-bombe-1kg/)
+- ➕ **KANGA** — [Эфиопия Сидамо Айла Бомбе 250г](https://www.kanga.ru/catalog/espresso/efiopiya-sidamo-ayla-bombe-250g/)
+- ➕ **KANGA** — [Кения Рунгето Каримикуи АБ фильтр](https://www.kanga.ru/catalog/filter/keniya-rungeto-karimikui-ab-filtr-250/)
+- ➕ **KANGA** — [Бразилия Феникс Фрутти 1 кг](https://www.kanga.ru/catalog/espresso/braziliya-feniks-frutti-1kg/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Арбуз](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-arbuz-250g/)
+- ➕ **KANGA** — [Бленд №5 1кг](https://www.kanga.ru/catalog/espresso/blend-no5-1kg/)
+- ➕ **KANGA** — [Бленд №5 250г](https://www.kanga.ru/catalog/espresso/blend-no5-250g/)
+- ➕ **KANGA** — [Руанда Мбуе фильтр](https://www.kanga.ru/catalog/filter/ruanda-mbue-filtr-250g/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Ежевика](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-ezhevika-250g/)
+- ➕ **KANGA** — [Перу Амазонас эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/peru-amazonas-espresso-1kg/)
+- ➕ **KANGA** — [Руанда Гашару](https://www.kanga.ru/catalog/filter/ruanda-gasharu-250g/) (снова в продаже)
+- ➕ **KANGA** — [Эфиопия Банко Готити](https://www.kanga.ru/catalog/filter/efiopiya-banko-gotiti-250g/)
+- ➕ **KANGA** — [Колумбия Ла Эсперанза Папайо](https://www.kanga.ru/catalog/filter/kolumbiya-la-esperanza-papayo-250g/)
+- ➕ **KANGA** — [Эфиопия Сукэ Куто](https://www.kanga.ru/catalog/filter/efiopiya-suke-kuto-250g/)
+- ➕ **KANGA** — [Перу Сантуарио Кахамарка 250г](https://www.kanga.ru/catalog/espresso/peru-santuario-kahamarka-250g/)
+- ➕ **KANGA** — [Перу Сантуарио Кахамарка 1 кг](https://www.kanga.ru/catalog/espresso/peru-santuario-kahamarka-1kg/)
+- ➕ **KANGA** — [Колумбия Де Ла Тьеррита Розовый Бурбон](https://www.kanga.ru/catalog/filter/kolumbiya-de-la-territa-rozovyy-burbon-250g/)
+- ➕ **KANGA** — [Бурунди Бурасира 1753](https://www.kanga.ru/catalog/filter/burundi-burasira-1753-250g/)
+- ➕ **KANGA** — [Кения Мтаро АБ](https://www.kanga.ru/catalog/filter/keniya-mtaro-ab-250g/)
+- ➕ **KANGA** — [Эфиопия Гигеса 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-gigesa-1kg/)
+- ➕ **KANGA** — [Эфиопия Гигеса 250г](https://www.kanga.ru/catalog/espresso/efiopiya-gigesa-250g/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Персик](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-persik-250g/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Маракуйя](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-marakuyya-250g/)
+- ➕ **KANGA** — [Перу Бурбон 216](https://www.kanga.ru/catalog/filter/peru-burbon-216-250g/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Бурбон Райядо](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-burbon-rayyado-250g/)
+- ➕ **KANGA** — [Эфиопия Иергачифф Рекусе эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-rekuse-espresso-1kg/)
+- ➕ **KANGA** — [Эфиопия Иергачифф Рекусе эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-rekuse-espresso-250g/)
+- ➕ **KANGA** — [Мексика Бухо](https://www.kanga.ru/catalog/filter/meksika-buho-250g/)
+- ➕ **KANGA** — [Эфиопия Бенса Логита Сегера эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-bensa-logita-segera-espresso-1kg/)
+- ➕ **KANGA** — [Эфиопия Бенса Логита Сегера эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-bensa-logita-segera-espresso-250g/)
+- ➕ **KANGA** — [Эфиопия Магаррисса Челбеса фильтр](https://www.kanga.ru/catalog/filter/efiopiya-magarrissa-chelbesa-filtr-250g/)
+- ➕ **KANGA** — [Руанда Пиберри](https://www.kanga.ru/catalog/filter/ruanda-piberri-250g/)
+- ➕ **KANGA** — [Руанда Кабуе](https://www.kanga.ru/catalog/filter/ruanda-kabue-250g/)
+- ➕ **KANGA** — [Колумбия Санта Мария](https://www.kanga.ru/catalog/filter/kolumbiya-santa-mariya-250g/)
+- ➕ **KANGA** — [Руанда Мбуе эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/ruanda-mbue-espresso-1kg/)
+- ➕ **KANGA** — [Руанда Мбуе эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-mbue-espresso-250g/)
+- ➕ **KANGA** — [Эфиопия Иергачифф Ред Думерсо эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-red-dumerso-espresso-250g/)
+- ➕ **KANGA** — [Эфиопия Иергачифф Ред Думерсо эспрессо 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-iergachiff-red-dumerso-espresso-1kg/)
+- ➕ **KANGA** — [Бразилия Ситио Санта Марта](https://www.kanga.ru/catalog/filter/braziliya-sitio-santa-marta-250g/)
+- ➕ **KANGA** — [Эфиопия Сукэ Куто эспрессо 250г](https://www.kanga.ru/catalog/espresso/efiopiya-suke-kuto-espresso-250g/)
+- ➕ **KANGA** — [Эфиопия Сукэ Куто эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/efiopiya-suke-kuto-espresso-1kg/)
+- ➕ **KANGA** — [Бурунди Муинга 1кг](https://www.kanga.ru/catalog/espresso/burundi-muinga-1kg/)
+- ➕ **KANGA** — [Бурунди Муинга 250г](https://www.kanga.ru/catalog/espresso/burundi-muinga-250g/)
+- ➕ **KANGA** — [Колумбия Ла Резерва Бурбон Ахи](https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-burbon-ahi-250g/)
+- ➕ **KANGA** — [Руанда Ньякибанда](https://www.kanga.ru/catalog/filter/ruanda-nyakibanda-250g/)
+- ➕ **KANGA** — [Бленд Смородина 1кг](https://www.kanga.ru/catalog/espresso/blend-smorodina-1kg/)
+- ➕ **KANGA** — [Бленд Смородина 250г](https://www.kanga.ru/catalog/espresso/blend-smorodina-250g/)
+- ➕ **KANGA** — [Руанда Ньякибанда эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/ruanda-nyakibanda-espresso-1kg/)
+- ➕ **KANGA** — [Руанда Ньякибанда эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-nyakibanda-espresso-250g/)
+- ➕ **KANGA** — [Колумбия Де Ла Тьеррита Розовый Бурбон эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-de-la-territa-rozovyy-burbon-espresso-1kg/)
+- ➕ **KANGA** — [Колумбия Де Ла Тьеррита Розовый Бурбон эспрессо 250г](https://www.kanga.ru/catalog/espresso/kolumbiya-de-la-territa-rozovyy-burbon-espresso-250g/)
+- ➕ **KANGA** — [Руанда Хани Нова лот 3](https://www.kanga.ru/catalog/filter/ruanda-hani-nova-lot-3-250g/)
+- ➕ **KANGA** — [Колумбия Каука](https://www.kanga.ru/catalog/filter/kolumbiya-kauka-250g/)
+- ➕ **KANGA** — [Руанда Гашьюшья Хилл 6](https://www.kanga.ru/catalog/filter/ruanda-gashyushya-hill-6-250g/)
+- ➕ **KANGA** — [Колумбия Ла Резерва Пасифлора](https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-pasiflora-250g/)
+- ➕ **KANGA** — [Колумбия Ла Резерва Фрутос Де Уесо](https://www.kanga.ru/catalog/filter/kolumbiya-la-rezerva-frutos-de-ueso-250g/)
+- ➕ **KANGA** — [Бразилия Фазенда Сантуарио](https://www.kanga.ru/catalog/filter/braziliya-fazenda-santuario-250g/)
+- ➕ **KANGA** — [Колумбия Санта Мария эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-santa-mariya-espresso-1kg/)
+- ➕ **KANGA** — [Кения Ичимара АА](https://www.kanga.ru/catalog/filter/keniya-ichimara-aa-250g/)
+- ➕ **KANGA** — [Колумбия Наранхо Гейша](https://www.kanga.ru/catalog/filter/kolumbiya-naranho-geysha-100g/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Белая Гейша](https://www.kanga.ru/catalog/filter/kolumbiya-el-pleyser-belaya-geysha-250g/)
+- ➕ **KANGA** — [Колумбия Лас Нубес Розовый Бурбон](https://www.kanga.ru/catalog/filter/kolumbiya-las-nubes-rozovyy-burbon-250g/)
+- ➕ **KANGA** — [Уганда Вугар Элгон](https://www.kanga.ru/catalog/filter/uganda-vugar-elgon-250g/)
+- ➕ **KANGA** — [Ангола Кибала](https://www.kanga.ru/catalog/filter/angola-kibala-250g/)
+- ➕ **KANGA** — [Бленд Персик эспрессо 1кг](https://www.kanga.ru/catalog/espresso/blend-persik-espresso-1kg/)
+- ➕ **KANGA** — [Бленд Персик эспрессо 250г](https://www.kanga.ru/catalog/espresso/blend-persik-espresso-250g/) (снова в продаже)
+- ➕ **KANGA** — [Бленд Блюберри Пай 1 кг](https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-1kg/)
+- ➕ **KANGA** — [Бленд Блюберри Пай 250 г](https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-250g/)
+- ➕ **KANGA** — [Бленд Лимонный Пирог 1кг](https://www.kanga.ru/catalog/espresso/blend-limonnyy-pirog-1kg/)
+- ➕ **KANGA** — [Бленд Лимонный Пирог 250г](https://www.kanga.ru/catalog/espresso/blend-limonnyy-pirog-250g/)
+- ➕ **KANGA** — [Эфиопия Конга](https://www.kanga.ru/catalog/filter/efiopiya-konga-250g/)
+- ➕ **KANGA** — [Бленд Персик фильтр](https://www.kanga.ru/catalog/filter/blend-persik-filtr-250g/)
+- ➕ **KANGA** — [Бленд Сладкий](https://www.kanga.ru/catalog/filter/blend-sladkiy-250g/)
+- ➕ **KANGA** — [Кения Каганда АА](https://www.kanga.ru/catalog/filter/keniya-kaganda-aa-250g/)
+- ➕ **KANGA** — [Кения Кимаратия АБ](https://www.kanga.ru/catalog/filter/keniya-kimaratiya-ab-250g/)
+- ➕ **KANGA** — [Кения Рунгето Киангу АБ](https://www.kanga.ru/catalog/filter/keniya-rungeto-kiangu-ab-250g/)
+- ➕ **KANGA** — [Кения Мутека Мусуани АБ](https://www.kanga.ru/catalog/filter/keniya-muteka-musuani-ab-250g/)
+- ➕ **KANGA** — [Кения Рунгето Каримикуи АБ эспрессо 1 кг](https://www.kanga.ru/catalog/espresso/keniya-rungeto-karimikui-ab-espresso-1kg/)
+- ➕ **KANGA** — [Кения Рунгето Каримикуи АБ эспрессо 250 г](https://www.kanga.ru/catalog/espresso/keniya-rungeto-karimikui-ab-espresso-250g/)
+- ➕ **KANGA** — [Кения Кагумо АА](https://www.kanga.ru/catalog/filter/keniya-kagumo-aa-250g/)
+- ➕ **KANGA** — [Китай Хуангуан Пуэр](https://www.kanga.ru/catalog/filter/kitay-huanguan-puer-250g/)
+- ➕ **KANGA** — [Бленд Ежевика 1кг](https://www.kanga.ru/catalog/espresso/blend-ezhevika-1kg/)
+- ➕ **KANGA** — [Бленд Ежевика 250г](https://www.kanga.ru/catalog/espresso/blend-ezhevika-250g/)
+- ➕ **KANGA** — [Бленд Маракуйя 1кг](https://www.kanga.ru/catalog/espresso/blend-marakuyya-1kg/)
+- ➕ **KANGA** — [Бленд Маракуйя 250г](https://www.kanga.ru/catalog/espresso/blend-marakuyya-250g/)
+- ➕ **KANGA** — [Колумбия Ла Резерва Пасифлора эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-la-rezerva-pasiflora-espresso-1kg/)
+- ➕ **KANGA** — [Кения Тату Истейтс АБ 1кг](https://www.kanga.ru/catalog/espresso/keniya-tatu-isteyts-ab-1kg/)
+- ➕ **KANGA** — [Индонезия Суматра Каро эспрессо 1кг](https://www.kanga.ru/catalog/espresso/indoneziya-sumatra-karo-espresso-1kg/)
+- ➕ **KANGA** — [Бленд Пряный 1кг](https://www.kanga.ru/catalog/espresso/blend-pryanyy-1kg/)
+- ➕ **KANGA** — [Эфиопия Сакаро 1кг](https://www.kanga.ru/catalog/espresso/efiopiya-sakaro-1kg/)
+- ➕ **KANGA** — [Кения Иберо 1кг](https://www.kanga.ru/catalog/espresso/keniya-ibero-1kg/)
+- ➕ **KANGA** — [Руанда Кабуе эспрессо 1кг](https://www.kanga.ru/catalog/espresso/ruanda-kabue-espresso-1kg/)
+- ➕ **KANGA** — [Колумбия Каука эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-kauka-espresso-1kg/)
+- ➕ **KANGA** — [Колумбия Эль Плэйсер Бурбон Ахи эспрессо 1кг](https://www.kanga.ru/catalog/espresso/kolumbiya-el-pleyser-burbon-ahi-espresso-1kg/)
+- ➕ **KANGA** — [Гондурас Хани Марагоджип 1 кг](https://www.kanga.ru/catalog/espresso/gonduras-hani-maragodzhip-1kg/)
+- ➕ **KANGA** — [Гондурас Хани Марагоджип 250г](https://www.kanga.ru/catalog/espresso/gonduras-hani-maragodzhip-250g/)
+- ➕ **KANGA** — [Кения Маунт 1кг](https://www.kanga.ru/catalog/espresso/keniya-maunt-1kg/)
+- ➕ **KANGA** — [Руанда Пиберри эспрессо 1кг](https://www.kanga.ru/catalog/espresso/ruanda-piberri-espresso-1kg/)
+- ➕ **KANGA** — [Руанда Пиберри эспрессо 250г](https://www.kanga.ru/catalog/espresso/ruanda-piberri-espresso-250g/)
+- ➕ **Fauno Coffee** — [Эфиопия Бомбе](https://fauno.coffee/catalog/ethiopia-bombe)
+- ➕ **Fauno Coffee** — [Сальвадор Салаверрия](https://fauno.coffee/catalog/el-salvador-salaverria)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Кения Маунт АБ, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-keniya-maunt-ab-filtr-200-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Руанда Мутетели, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-ruanda-muteteli-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Бразилия Ранчо Гранде Перископ, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-braziliya-rancho-grande-periskop-filtr-200-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Индонезия Суматра, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-indoneziya-sumatra-filtr-200-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Коста-Рика Тарразу Ла Пастора, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-kosta-rika-tarrazu-la-pastora-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Китай Симао Меллоу, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-kitay-simao-mellou-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Эфиопия Гуджи Гр. 2, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-efiopiya-gudzhi-gr-2-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Лаос Болавен Гр.1, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-laos-bolaven-gr-1-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Мексика Чьяпас, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-meksika-chyapas-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Колумбия Уила Омблигон, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-kolumbiya-uila-ombligon-filtr-200-gr/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Кения Маунт АБ, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-keniya-maunt-ab-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Вьетнам Тай Нгуен, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-coffee-roasters-vetnam-tay-nguen-espresso-250-g/)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нева Кофе Ростерс Перу Амазонас, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neva-kofe-rosters-peru-amazonas-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нефть Мексика Наярит Сан Кристобал, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-meksika-nayarit-san-kristobal-espresso-250-g/) (снова в продаже)
+- ➕ **Specialty.ru (собственная обжарка)** — [Нефть Эфиопия Гедео Челбеса, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-neft-efiopiya-gedeo-chelbesa-espresso-250-g/) (снова в продаже)
+- ➕ **Bittersweet** — [КЕНИЯ КИАНГУНДО АА](https://bittersweet.coffee/kofe/tproduct/1732061791-691727433231-keniya-kiangundo-aa)
+- ➕ **Bittersweet** — [ИНДОНЕЗИЯ СУМАТРА ГАЙО](https://bittersweet.coffee/kofe/tproduct/1732061791-612879786231-indoneziya-sumatra-gaio)
+- ➖ **Bolshe Coffee Roasters** — Венесуэла Брисас Дель Хиль (нет в наличии)
+- ➖ **Bolshe Coffee Roasters** — Как раньше только лучше (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Kof Мексика Чьяпас Кисая, эспрессо, 250 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Ботаника Колумбия Рисаральда Уайт Спайс, фильтр, 200 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Колумбия Рисаральда Пачамама кастильо Новый год, эспрессо, 200 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Микале Эфиопия Гедеб Ворка Сакаро Новый год, эспрессо, 200 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Субмарина Бленд Кофейный глинтвейн, фильтр, 100 г (пропал с сайта)
+- ➖ **Specialty.ru (собственная обжарка)** — Триптих Колумбия Ла Парада Альберто Мартинез, фильтр, 200 г (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Юнат Мексика Чьяпас, эспрессо 250 гр. (нет в наличии)
+- ➖ **Specialty.ru (собственная обжарка)** — Янки Сиерра Бразилия Минас Жерайс Эспиньо, эспрессо, 200 г (пропал с сайта)
+- ➖ **Stereo Coffee** — Доминикана Барона (АА) (нет в наличии)
