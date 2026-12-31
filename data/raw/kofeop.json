@@ -3,10 +3,10 @@
   "id": "kofeop",
   "platform": "bitrix+generic",
   "items": 39,
-  "seconds": 862.7,
+  "seconds": 603.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-30T06:53:36+00:00"
+  "at": "2026-12-31T06:41:59+00:00"
  },
  "items": [
   {
@@ -248,23 +248,6 @@
    ]
   },
   {
-   "url": "https://kofeop.ru/catalog/coffee/gedeb-voreda/",
-   "name": "Гедеб Вореда",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/eba/k6l959h11tlph75o0bdjf95b8qrjfjb5.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 1070.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://kofeop.ru/catalog/coffee/matunda/",
    "name": "Матунда",
    "description": "",
@@ -277,6 +260,23 @@
     {
      "weight_g": null,
      "price": 890.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/gedeb-voreda/",
+   "name": "Гедеб Вореда",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/eba/k6l959h11tlph75o0bdjf95b8qrjfjb5.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 1070.0,
      "available": true
     }
    ]
@@ -311,23 +311,6 @@
     {
      "weight_g": null,
      "price": 1054.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://kofeop.ru/catalog/coffee/kofe-v-zernakh-dlya-kofemashiny/",
-   "name": "Кофе в зернах",
-   "description": "",
-   "image": "https://kofeop.ru/upload/iblock/44f/nb1rnwjtmkuqx2vfwpxcmna8n63gp0kw.png",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 820.0,
      "available": true
     }
    ]
@@ -379,6 +362,23 @@
     {
      "weight_g": null,
      "price": 890.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://kofeop.ru/catalog/coffee/kofe-v-zernakh-dlya-kofemashiny/",
+   "name": "Кофе в зернах",
+   "description": "",
+   "image": "https://kofeop.ru/upload/iblock/44f/nb1rnwjtmkuqx2vfwpxcmna8n63gp0kw.png",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 820.0,
      "available": true
     }
    ]

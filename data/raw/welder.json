@@ -2,22 +2,22 @@
  "status": {
   "id": "welder",
   "platform": "bitrix+generic",
-  "items": 112,
-  "seconds": 1226.8,
+  "items": 111,
+  "seconds": 810.3,
   "ok": true,
   "error": null,
-  "at": "2026-12-30T06:55:20+00:00"
+  "at": "2026-12-31T06:41:14+00:00"
  },
  "items": [
   {
-   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskaya_svadba_ekvador_1/",
-   "name": "Ассорти «Цыганская свадьба» Эквадор",
-   "description": "Ассорти «Цыганская свадьба» Эквадор",
-   "image": "https://theweldercatherine.ru/upload/iblock/24b/jgj06uvwrt9hni5hy2ryqgtntvxx3i1t/Assorti_TSyganskaya_svadba_Ekvador-_2_.png",
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_vtoraya_panama/",
+   "name": "Ассорти «Цыганское приданое: часть вторая» Панама",
+   "description": "Ассорти «Цыганское приданое: часть вторая»",
+   "image": "https://theweldercatherine.ru/upload/iblock/f65/h9yd9yszh9bup6q7nk5oyeojc11tx3xo/Assorti-_TSyganskoe-pridanoe_-chast-vtoraya_.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
    "specs": {
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Finca Soledad",
+    "Ферма": "ОПИСАНИЕ ФЕРМ",
     "Обжарка": "фильтр"
    },
    "gallery": [],
@@ -25,7 +25,28 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 2705.0,
+     "price": 3445.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_pervaya_panama/",
+   "name": "Ассорти «Цыганское приданое: часть первая» Панама",
+   "description": "Ассорти «Цыганское приданое: часть первая»",
+   "image": "https://theweldercatherine.ru/upload/iblock/64f/36gq4gshuobpwwxx94ful0bu5irmboqm/Assorti-_TSyganskoe-pridanoe_-chast-pervaya_.png",
+   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
+   "specs": {
+    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
+    "Ферма": "Видео",
+    "Обжарка": "фильтр"
+   },
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3435.0,
      "available": true
     }
    ]
@@ -56,14 +77,14 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_pervaya_panama/",
-   "name": "Ассорти «Цыганское приданое: часть первая» Панама",
-   "description": "Ассорти «Цыганское приданое: часть первая»",
-   "image": "https://theweldercatherine.ru/upload/iblock/64f/36gq4gshuobpwwxx94ful0bu5irmboqm/Assorti-_TSyganskoe-pridanoe_-chast-pervaya_.png",
+   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskaya_svadba_ekvador_1/",
+   "name": "Ассорти «Цыганская свадьба» Эквадор",
+   "description": "Ассорти «Цыганская свадьба» Эквадор",
+   "image": "https://theweldercatherine.ru/upload/iblock/24b/jgj06uvwrt9hni5hy2ryqgtntvxx3i1t/Assorti_TSyganskaya_svadba_Ekvador-_2_.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
    "specs": {
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Видео",
+    "Ферма": "Finca Soledad",
     "Обжарка": "фильтр"
    },
    "gallery": [],
@@ -71,28 +92,7 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 3435.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://theweldercatherine.ru/catalog/dorogoy_kofe/assorti_tsyganskoe_pridanoe_chast_vtoraya_panama/",
-   "name": "Ассорти «Цыганское приданое: часть вторая» Панама",
-   "description": "Ассорти «Цыганское приданое: часть вторая»",
-   "image": "https://theweldercatherine.ru/upload/iblock/f65/h9yd9yszh9bup6q7nk5oyeojc11tx3xo/Assorti-_TSyganskoe-pridanoe_-chast-vtoraya_.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Дорогой кофе / Дорогой кофе",
-   "specs": {
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "ОПИСАНИЕ ФЕРМ",
-    "Обжарка": "фильтр"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3445.0,
+     "price": 2705.0,
      "available": true
     }
    ]
@@ -340,31 +340,6 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/peru_san_khose_de_lordes/",
-   "name": "Перу Сан Хосе де Лордес",
-   "description": "Кофе Перу Сан Хосе де Лордес",
-   "image": "https://theweldercatherine.ru/upload/iblock/dbf/25tsfk5qce3rau9ylw1sxd4v0xqn7dni/250g-_1_-_-2026_10_30T124423.129.png",
-   "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
-   "specs": {
-    "Разновидность": "катурра",
-    "Регион": "Кахамарка",
-    "Сбор урожая": "Август 2025",
-    "Способ обработки": "мытый",
-    "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Ферма": "Кооператив ферм в Сан Хосе де Лордес",
-    "Обжарка": "эспрессо"
-   },
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3639.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://theweldercatherine.ru/catalog/dlya_filtra/kolumbiya_reynbou_dekaf/",
    "name": "Колумбия Рэйнбоу декаф",
    "description": "Кофе Колумбия Рэйнбоу декаф",
@@ -439,25 +414,25 @@
    ]
   },
   {
-   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/kolumbiya_el_chispa_iz_bochki/",
-   "name": "Колумбия Эль Чиспа из бочки",
-   "description": "Кофе Колумбия Эль Чиспа из бочки",
-   "image": "https://theweldercatherine.ru/upload/iblock/b69/2ckp5o7de3a1f7dh8tp3l3r3o3zqnysd/250g_1_64_.png",
+   "url": "https://theweldercatherine.ru/catalog/dlya_espresso/braziliya_mozambino_iz_bochki/",
+   "name": "Бразилия Мозамбиньо из бочки",
+   "description": "Кофе Бразилия Мозамбиньо из бочки",
+   "image": "https://theweldercatherine.ru/upload/iblock/ec3/stdpjy9txk8id0gwhs04lz2k42ytq10c/250g-_1_-_41_.png",
    "category": "Главная страница / Главная страница / Каталог / Каталог / Для эспрессо / Для эспрессо",
    "specs": {
-    "Разновидность": "кастильо, катурра, колумбия",
-    "Регион": "Уила, Тимана",
-    "Сбор урожая": "Март 2025",
-    "Способ обработки": "мытый",
+    "Разновидность": "бурбон",
+    "Регион": "Минас Жерайс",
+    "Сбор урожая": "Сентябрь 2025",
+    "Способ обработки": "натуральный",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
-    "Обжарка": "фильтр, эспрессо"
+    "Обжарка": "эспрессо"
    },
    "gallery": [],
    "available": true,
    "variants": [
     {
      "weight_g": null,
-     "price": 1382.0,
+     "price": 1466.0,
      "available": true
     }
    ]
@@ -815,8 +790,8 @@
    "specs": {
     "Разновидность": "Бурбон, Типика, Катимор",
     "Регион": "Долина Конвенций",
-    "Сбор урожая": "Апрель 2025",
-    "Способ обработки": "мытый",
+    "Сбор урожая": "Март 2026",
+    "Способ обработки": "натуральный",
     "Вкус": "терруара, заложенный в зерно природой, а также, из простого кофе сделать нечто",
     "Ферма": "Оценщик",
     "Обжарка": "под молочко"
