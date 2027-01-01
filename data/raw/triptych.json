@@ -3,12 +3,40 @@
   "id": "triptych",
   "platform": "tilda",
   "items": 90,
-  "seconds": 188.2,
+  "seconds": 81.9,
   "ok": true,
   "error": null,
-  "at": "2026-12-31T06:29:02+00:00"
+  "at": "2027-01-01T06:59:19+00:00"
  },
  "items": [
+  {
+   "url": "https://triptychcoffee.com/pik/tproduct/149026940223-kofeinii-boks-triptih-vs-byornin",
+   "name": "Кофейный бокс ТРИПТИХ vs BЁRNIN",
+   "description": "Два конкурента. Один бокс. Один победитель. Или нет?\nТРИПТИХ и BЁRNIN обжарили один и тот же лот по-разному и спрятали результат в пачках под номерами 1 и 2. Попробуйте оба вслепую, выберите тот, что понравился больше, и проголосуйте на сайте.\nЧто внутри\nДве пачки одного лота, обжаренные двумя компаниями под фильтр, общий вес 200 г\nНастольная игра о жизни обжарочной компании: поле, фигурки, кубики\nДрип-кофе\nДоступ к голосованию\nРегион, обработка, разновидность и вкусовые дескрипторы скрыты до конца голосования, чтобы ничто не мешало слепой дегустации.\nТираж ограничен.\nКак устроена битва и где голосовать →",
+   "image": "https://static.tildacdn.com/stor3333-3431-4331-a433-336463356337/eb2f0ccfa1b5d48e9161f5f323735d56.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2500.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/little-goat/tproduct/181455066913-drip-paketi-thank-you-little-goat",
+   "name": "Дрип-пакеты Thank you, little goat!",
+   "description": "Эфиопия Йемасера в дрип-пакетах, 6 × 12 г, в коробке с козой Калди. Черника, виноград, красный чай.\nРабота из коллекции MMXXVII. По легенде кофе открыл эфиопский пастух Калди: его козы наелись красных ягод с одного куста и всю ночь не могли уснуть. Поэтому на коробке та самая коза и подпись Thank you, little goat!\nСтанция Йемасера стоит в Оромии, кофе растёт на высоте 1900–2100 метров. Натуральная обработка: ягоды 10–15 дней сохли целиком на приподнятых кроватях. В чашке черника, виноград и красный чай.\nВнутри 6 дрип-пакетов по 12 г. Пакет вешается на край кружки, горячая вода льётся небольшими порциями. Шесть спокойных чашек дома, в дороге или в офисе.",
+   "image": "https://static.tildacdn.com/stor6130-3633-4636-b636-623465376139/056111c93e8f26de9a37b1bccc03d4f1.jpg",
+   "available": false,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 700.0,
+     "available": false
+    }
+   ]
+  },
   {
    "url": "https://triptychcoffee.com/filter/tproduct/911948725213-batch-bryu",
    "name": "БАТЧ-БРЮ",
@@ -499,359 +527,6 @@
     {
      "weight_g": 1000,
      "price": 3360.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/little-goat/tproduct/181455066913-drip-paketi-thank-you-little-goat",
-   "name": "Дрип-пакеты Thank you, little goat!",
-   "description": "Эфиопия Йемасера в дрип-пакетах, 6 × 12 г, в коробке с козой Калди. Черника, виноград, красный чай.\nРабота из коллекции MMXXVII. По легенде кофе открыл эфиопский пастух Калди: его козы наелись красных ягод с одного куста и всю ночь не могли уснуть. Поэтому на коробке та самая коза и подпись Thank you, little goat!\nСтанция Йемасера стоит в Оромии, кофе растёт на высоте 1900–2100 метров. Натуральная обработка: ягоды 10–15 дней сохли целиком на приподнятых кроватях. В чашке черника, виноград и красный чай.\nВнутри 6 дрип-пакетов по 12 г. Пакет вешается на край кружки, горячая вода льётся небольшими порциями. Шесть спокойных чашек дома, в дороге или в офисе.",
-   "image": "https://static.tildacdn.com/stor6130-3633-4636-b636-623465376139/056111c93e8f26de9a37b1bccc03d4f1.jpg",
-   "available": false,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 700.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/pik/tproduct/149026940223-kofeinii-boks-triptih-vs-byornin",
-   "name": "Кофейный бокс ТРИПТИХ vs BЁRNIN",
-   "description": "Два конкурента. Один бокс. Один победитель. Или нет?\nТРИПТИХ и BЁRNIN обжарили один и тот же лот по-разному и спрятали результат в пачках под номерами 1 и 2. Попробуйте оба вслепую, выберите тот, что понравился больше, и проголосуйте на сайте.\nЧто внутри\nДве пачки одного лота, обжаренные двумя компаниями под фильтр, общий вес 200 г\nНастольная игра о жизни обжарочной компании: поле, фигурки, кубики\nДрип-кофе\nДоступ к голосованию\nРегион, обработка, разновидность и вкусовые дескрипторы скрыты до конца голосования, чтобы ничто не мешало слепой дегустации.\nТираж ограничен.\nКак устроена битва и где голосовать →",
-   "image": "https://static.tildacdn.com/stor3333-3431-4331-a433-336463356337/eb2f0ccfa1b5d48e9161f5f323735d56.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2500.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/espresso/tproduct/167871795463-braziliya-gosto",
-   "name": "Бразилия Госто",
-   "description": "Сухофрукты, орехи, шоколад\nГосто собран из лотов нескольких регионов штата Минас-Жерайс, натуральная обработка. Это эспрессо, на который можно опереться каждый день.\nВ чашке сухофрукты, орехи и шоколад. Плотный сладкий эспрессо с низкой кислотностью, особенно хорош с молоком.",
-   "image": "https://static.tildacdn.com/stor3966-6633-4734-b132-356533316465/dc81daa826aaa20646abd649c5262e9e.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 750.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2720.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/espresso/tproduct/299322650093-efiopiya-gudzhi",
-   "name": "Эфиопия Гуджи",
-   "description": "Орехи, тёмные ягоды, шоколад\nГуджи, юг Эфиопии. Местные разновидности хейрлум, которые растут здесь веками.\nВ эспрессо орехи, тёмные ягоды и шоколад. Сладкая ягодная Эфиопия с заметной кислотностью и лёгким телом.",
-   "image": "https://static.tildacdn.com/stor6232-6537-4634-b939-373130653163/513d74da8aca23df5bd9156675b90221.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 730.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2675.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/espresso/tproduct/330990616933-efiopiya-dara",
-   "name": "Эфиопия Дара",
-   "description": "Абрикос, апельсин, чёрный чай\nДара из Сидамо, одного из классических кофейных регионов Эфиопии. Разновидности куруме и дега, натуральная обработка.\nВ эспрессо абрикос, апельсин и чёрный чай. Яркий сочный эспрессо, который хорош и сам по себе, и с молоком.",
-   "image": "https://static.tildacdn.com/stor6237-3963-4031-b431-623936636165/ae6c44b9266a1ce9805b6079234c9d0a.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 800.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2855.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/espresso/tproduct/849283885553-nikaragua-matagalpa",
-   "name": "Никарагуа Матагальпа",
-   "description": "Вишнёвое варенье, молочный шоколад, какао\nМатагальпа, горный север Никарагуа. Лот высшего грейда SHG: кофе вырос высоко в горах, ягоды собрали вручную, а зерно откалибровали по скрину 17/18.\nКатурра, мытая обработка. Чистый, понятный кофе без экспериментов.\nВ эспрессо вишнёвое варенье, молочный шоколад и какао. Сладкий плотный эспрессо, который хорошо дружит с молоком.",
-   "image": "https://static.tildacdn.com/stor6165-6263-4464-b936-643138303466/b2128027104bd4a3e0aa80f01e413205.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 799.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 2851.0,
-     "available": false
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/espresso/tproduct/573559783633-gonduras-la-valentina",
-   "name": "Гондурас Ла Валентина",
-   "description": "Смородина, шоколад, красный апельсин\nФинка Ла Валентина в департаменте Ла-Пас, Гондурас. Ферму ведёт Карлос Мехиас, кофе растёт на высоте около 1500–1700 метров, где прохладно и ягоды зреют медленно.\nКатуаи, обработка хани: с ягод снимают кожицу, а зерно сушат вместе с частью сладкой слизи.\nВ эспрессо смородина, шоколад и красный апельсин. Сладкий ягодный эспрессо, хорош и в чистом виде, и с молоком.",
-   "image": "https://static.tildacdn.com/stor3334-3338-4763-b337-636263613933/8504a36a02190e5cbbba4f13e815815d.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 200,
-     "price": 927.0,
-     "available": true
-    },
-    {
-     "weight_g": 1000,
-     "price": 3407.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/666579701393-thank-you-little-goat",
-   "name": "Thank you, little goat!",
-   "description": "Футболка коллекции MMXXVII · Art Dealers · ТРИПТИХ\nФутболка к коллекции MMXXVII. На спине коза из легенды о пастухе Калди, по дуге надпись Thank you, little goat! и подпись KALDI · ETHIOPIA · ARABICA. На груди маленькая коза.\nМолочно-белый хлопок, крой oversize со спущенным плечом. Один размер.",
-   "image": "https://static.tildacdn.com/stor3239-3162-4161-a131-363061373836/64e0c5e03eb3f4ed7b419114eb7cf78c.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/181966210123-longsliv-la-nascita-di-venere",
-   "name": "Лонгслив «La Nascita di Venere»",
-   "description": "Серия Went For Coffee · Сандро Боттичелли\nРаковина из «Рождения Венеры» Сандро Боттичелли, пересобранная в графику. Самая узнаваемая деталь картины, без самой Венеры: так вкус лота узнаётся по одной ноте.\nНа спине название работы, марка с фрагментом оригинала и подписи серии.",
-   "image": "https://static.tildacdn.com/stor6336-3632-4934-a136-316464373565/814b3f1a3cb6fd0578d135369670029d.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/500161244143-futbolka-la-nascita-di-venere",
-   "name": "Футболка «La Nascita di Venere»",
-   "description": "Серия Went For Coffee · Сандро Боттичелли\nРаковина из «Рождения Венеры» Сандро Боттичелли, пересобранная в графику. Самая узнаваемая деталь картины, без самой Венеры: так вкус лота узнаётся по одной ноте.\nНа спине название работы, марка с фрагментом оригинала и подписи серии.",
-   "image": "https://static.tildacdn.com/stor3932-6434-4036-b161-306464356266/cff2557b83050b1aa5687b9bf6ec2bc7.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/931519205963-longsliv-graphics",
-   "name": "Лонгслив «Graphics»",
-   "description": "Серия Went For Coffee · Кит Харинг\nСолнце на ножках и цифры «85» по мотивам работы Кита Харинга. Линия, которую узнаёшь с другого конца улицы, переведённая в один цвет.\nНа спине графика, марка с фрагментом оригинала и подписи серии.",
-   "image": "https://static.tildacdn.com/stor3435-3938-4366-b465-663661336236/c53c65cb91e1ad436b88a6195760218c.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/853711911443-futbolka-graphics",
-   "name": "Футболка «Graphics»",
-   "description": "Серия Went For Coffee · Кит Харинг\nСолнце на ножках и цифры «85» по мотивам работы Кита Харинга. Линия, которую узнаёшь с другого конца улицы, переведённая в один цвет.\nНа спине графика, марка с фрагментом оригинала и подписи серии.",
-   "image": "https://static.tildacdn.com/stor6262-3163-4231-b561-643564643432/c4f09ef2e43f5976ada4def61397e47a.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/662051308513-longsliv-daisies",
-   "name": "Лонгслив «Daisies»",
-   "description": "Серия Artists of Taste · Кирилл Кривенцов\nРомашки по картине Кирилла Кривенцова, сооснователя ТРИПТИХ. Та же работа живёт на коробке наших дрип-пакетов.\nНа спине букет, марка с фрагментом картины и подписи серии.",
-   "image": "https://static.tildacdn.com/stor3135-3930-4734-a132-343330333438/4fab4d16c7d2fba6abc0330e0f7bd7d1.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 3800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/208541831643-futbolka-daisies",
-   "name": "Футболка «Daisies»",
-   "description": "Серия Artists of Taste · Кирилл Кривенцов\nРомашки по картине Кирилла Кривенцова, сооснователя ТРИПТИХ. Та же работа живёт на коробке наших дрип-пакетов.\nНа спине букет, марка с фрагментом картины и подписи серии.",
-   "image": "https://static.tildacdn.com/stor6331-6231-4030-a662-653763336163/57ae76fd08cb0c4c426992bb398459d2.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 2800.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/158596823653-beisbolka-la-danse",
-   "name": "Бейсболка «La Danse»",
-   "description": "Вышивка по картине Анри Матисса · Art Dealers\nХоровод из «Танца» Анри Матисса, вышитый чёрной нитью на бежевом твиле. Пять фигур, которые держатся за руки и не могут остановиться. Почти как утро с хорошим кофе.\nСзади подпись Art Dealers, тоже вышивкой. Шоколадный козырёк, металлическая пряжка, размер регулируется.",
-   "image": "https://static.tildacdn.com/stor3366-3831-4334-b739-316334653639/9b31c0086072d17c5a1642ff3bfa14f0.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2200.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/merch/tproduct/955914766033-chashka-zhyolud",
-   "name": "Чашка ЖЁЛУДЬ",
-   "description": "Чашка ручной работы от Маши («Сигурд и Мария»)\nУтолщённое дно — не просто форма: оно забирает часть тепла напитка на себя, поэтому чашка не обжигает руки, а кофе раскрывается комфортной температурой уже с первого глотка.\nОграниченный тираж.",
-   "image": "https://static.tildacdn.com/stor3038-3465-4532-a539-316434303832/351e9b2aa74609d957314aee9c5330d1.png",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 3000.0,
-     "available": true
-    }
-   ]
-  },
-  {
-   "url": "https://triptychcoffee.com/triptych-week/tproduct/165147049203-triptih-nedeli",
-   "name": "Триптих недели",
-   "description": "Кения Гичерори, Руанда Нова, Гватемала Атитлан. Вес каждого лота выбираешь сам\nТри лота под фильтр. Кения, Руанда и Гватемала.\nКения Гичерори. Апельсин, ежевика, чернослив.\nРуанда Нова. Малина, яблоко, шоколад.\nГватемала Атитлан. Белое вино, тёмные ягоды, шоколад.\nВыбери 200 г или 1 кг для каждого лота и один помол на весь набор. В цене уже учтена скидка 20% от суммы трёх лотов.\nВсего 30 наборов. Обновляем по понедельникам.",
-   "image": "https://static.tildacdn.com/stor3866-3832-4131-b634-393761613738/9e5a3856fce553d88253087b6055fb0c.jpg",
-   "available": true,
-   "variants": [
-    {
-     "weight_g": null,
-     "price": 2508.0,
      "available": true
     }
    ]
@@ -1510,6 +1185,331 @@
      "weight_g": null,
      "price": 1300.0,
      "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/espresso/tproduct/167871795463-braziliya-gosto",
+   "name": "Бразилия Госто",
+   "description": "Сухофрукты, орехи, шоколад\nГосто собран из лотов нескольких регионов штата Минас-Жерайс, натуральная обработка. Это эспрессо, на который можно опереться каждый день.\nВ чашке сухофрукты, орехи и шоколад. Плотный сладкий эспрессо с низкой кислотностью, особенно хорош с молоком.",
+   "image": "https://static.tildacdn.com/stor3966-6633-4734-b132-356533316465/dc81daa826aaa20646abd649c5262e9e.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 750.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2720.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/espresso/tproduct/299322650093-efiopiya-gudzhi",
+   "name": "Эфиопия Гуджи",
+   "description": "Орехи, тёмные ягоды, шоколад\nГуджи, юг Эфиопии. Местные разновидности хейрлум, которые растут здесь веками.\nВ эспрессо орехи, тёмные ягоды и шоколад. Сладкая ягодная Эфиопия с заметной кислотностью и лёгким телом.",
+   "image": "https://static.tildacdn.com/stor6232-6537-4634-b939-373130653163/513d74da8aca23df5bd9156675b90221.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 730.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2675.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/espresso/tproduct/330990616933-efiopiya-dara",
+   "name": "Эфиопия Дара",
+   "description": "Абрикос, апельсин, чёрный чай\nДара из Сидамо, одного из классических кофейных регионов Эфиопии. Разновидности куруме и дега, натуральная обработка.\nВ эспрессо абрикос, апельсин и чёрный чай. Яркий сочный эспрессо, который хорош и сам по себе, и с молоком.",
+   "image": "https://static.tildacdn.com/stor6237-3963-4031-b431-623936636165/ae6c44b9266a1ce9805b6079234c9d0a.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 800.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2855.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/espresso/tproduct/849283885553-nikaragua-matagalpa",
+   "name": "Никарагуа Матагальпа",
+   "description": "Вишнёвое варенье, молочный шоколад, какао\nМатагальпа, горный север Никарагуа. Лот высшего грейда SHG: кофе вырос высоко в горах, ягоды собрали вручную, а зерно откалибровали по скрину 17/18.\nКатурра, мытая обработка. Чистый, понятный кофе без экспериментов.\nВ эспрессо вишнёвое варенье, молочный шоколад и какао. Сладкий плотный эспрессо, который хорошо дружит с молоком.",
+   "image": "https://static.tildacdn.com/stor6165-6263-4464-b936-643138303466/b2128027104bd4a3e0aa80f01e413205.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 799.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 2851.0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/espresso/tproduct/573559783633-gonduras-la-valentina",
+   "name": "Гондурас Ла Валентина",
+   "description": "Смородина, шоколад, красный апельсин\nФинка Ла Валентина в департаменте Ла-Пас, Гондурас. Ферму ведёт Карлос Мехиас, кофе растёт на высоте около 1500–1700 метров, где прохладно и ягоды зреют медленно.\nКатуаи, обработка хани: с ягод снимают кожицу, а зерно сушат вместе с частью сладкой слизи.\nВ эспрессо смородина, шоколад и красный апельсин. Сладкий ягодный эспрессо, хорош и в чистом виде, и с молоком.",
+   "image": "https://static.tildacdn.com/stor3334-3338-4763-b337-636263613933/8504a36a02190e5cbbba4f13e815815d.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 200,
+     "price": 927.0,
+     "available": true
+    },
+    {
+     "weight_g": 1000,
+     "price": 3407.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/666579701393-thank-you-little-goat",
+   "name": "Thank you, little goat!",
+   "description": "Футболка коллекции MMXXVII · Art Dealers · ТРИПТИХ\nФутболка к коллекции MMXXVII. На спине коза из легенды о пастухе Калди, по дуге надпись Thank you, little goat! и подпись KALDI · ETHIOPIA · ARABICA. На груди маленькая коза.\nМолочно-белый хлопок, крой oversize со спущенным плечом. Один размер.",
+   "image": "https://static.tildacdn.com/stor3239-3162-4161-a131-363061373836/64e0c5e03eb3f4ed7b419114eb7cf78c.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/181966210123-longsliv-la-nascita-di-venere",
+   "name": "Лонгслив «La Nascita di Venere»",
+   "description": "Серия Went For Coffee · Сандро Боттичелли\nРаковина из «Рождения Венеры» Сандро Боттичелли, пересобранная в графику. Самая узнаваемая деталь картины, без самой Венеры: так вкус лота узнаётся по одной ноте.\nНа спине название работы, марка с фрагментом оригинала и подписи серии.",
+   "image": "https://static.tildacdn.com/stor6336-3632-4934-a136-316464373565/814b3f1a3cb6fd0578d135369670029d.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/500161244143-futbolka-la-nascita-di-venere",
+   "name": "Футболка «La Nascita di Venere»",
+   "description": "Серия Went For Coffee · Сандро Боттичелли\nРаковина из «Рождения Венеры» Сандро Боттичелли, пересобранная в графику. Самая узнаваемая деталь картины, без самой Венеры: так вкус лота узнаётся по одной ноте.\nНа спине название работы, марка с фрагментом оригинала и подписи серии.",
+   "image": "https://static.tildacdn.com/stor3932-6434-4036-b161-306464356266/cff2557b83050b1aa5687b9bf6ec2bc7.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/931519205963-longsliv-graphics",
+   "name": "Лонгслив «Graphics»",
+   "description": "Серия Went For Coffee · Кит Харинг\nСолнце на ножках и цифры «85» по мотивам работы Кита Харинга. Линия, которую узнаёшь с другого конца улицы, переведённая в один цвет.\nНа спине графика, марка с фрагментом оригинала и подписи серии.",
+   "image": "https://static.tildacdn.com/stor3435-3938-4366-b465-663661336236/c53c65cb91e1ad436b88a6195760218c.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/853711911443-futbolka-graphics",
+   "name": "Футболка «Graphics»",
+   "description": "Серия Went For Coffee · Кит Харинг\nСолнце на ножках и цифры «85» по мотивам работы Кита Харинга. Линия, которую узнаёшь с другого конца улицы, переведённая в один цвет.\nНа спине графика, марка с фрагментом оригинала и подписи серии.",
+   "image": "https://static.tildacdn.com/stor6262-3163-4231-b561-643564643432/c4f09ef2e43f5976ada4def61397e47a.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/662051308513-longsliv-daisies",
+   "name": "Лонгслив «Daisies»",
+   "description": "Серия Artists of Taste · Кирилл Кривенцов\nРомашки по картине Кирилла Кривенцова, сооснователя ТРИПТИХ. Та же работа живёт на коробке наших дрип-пакетов.\nНа спине букет, марка с фрагментом картины и подписи серии.",
+   "image": "https://static.tildacdn.com/stor3135-3930-4734-a132-343330333438/4fab4d16c7d2fba6abc0330e0f7bd7d1.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 3800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/208541831643-futbolka-daisies",
+   "name": "Футболка «Daisies»",
+   "description": "Серия Artists of Taste · Кирилл Кривенцов\nРомашки по картине Кирилла Кривенцова, сооснователя ТРИПТИХ. Та же работа живёт на коробке наших дрип-пакетов.\nНа спине букет, марка с фрагментом картины и подписи серии.",
+   "image": "https://static.tildacdn.com/stor6331-6231-4030-a662-653763336163/57ae76fd08cb0c4c426992bb398459d2.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 2800.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/158596823653-beisbolka-la-danse",
+   "name": "Бейсболка «La Danse»",
+   "description": "Вышивка по картине Анри Матисса · Art Dealers\nХоровод из «Танца» Анри Матисса, вышитый чёрной нитью на бежевом твиле. Пять фигур, которые держатся за руки и не могут остановиться. Почти как утро с хорошим кофе.\nСзади подпись Art Dealers, тоже вышивкой. Шоколадный козырёк, металлическая пряжка, размер регулируется.",
+   "image": "https://static.tildacdn.com/stor3366-3831-4334-b739-316334653639/9b31c0086072d17c5a1642ff3bfa14f0.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2200.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/merch/tproduct/955914766033-chashka-zhyolud",
+   "name": "Чашка ЖЁЛУДЬ",
+   "description": "Чашка ручной работы от Маши («Сигурд и Мария»)\nУтолщённое дно — не просто форма: оно забирает часть тепла напитка на себя, поэтому чашка не обжигает руки, а кофе раскрывается комфортной температурой уже с первого глотка.\nОграниченный тираж.",
+   "image": "https://static.tildacdn.com/stor3038-3465-4532-a539-316434303832/351e9b2aa74609d957314aee9c5330d1.png",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 3000.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://triptychcoffee.com/triptych-week/tproduct/165147049203-triptih-nedeli",
+   "name": "Триптих недели",
+   "description": "Кения Гичерори, Руанда Нова, Гватемала Атитлан. Вес каждого лота выбираешь сам\nТри лота под фильтр. Кения, Руанда и Гватемала.\nКения Гичерори. Апельсин, ежевика, чернослив.\nРуанда Нова. Малина, яблоко, шоколад.\nГватемала Атитлан. Белое вино, тёмные ягоды, шоколад.\nВыбери 200 г или 1 кг для каждого лота и один помол на весь набор. В цене уже учтена скидка 20% от суммы трёх лотов.\nВсего 30 наборов. Обновляем по понедельникам.",
+   "image": "https://static.tildacdn.com/stor3866-3832-4131-b634-393761613738/9e5a3856fce553d88253087b6055fb0c.jpg",
+   "available": true,
+   "variants": [
+    {
+     "weight_g": null,
+     "price": 2508.0,
+     "available": true
     }
    ]
   },

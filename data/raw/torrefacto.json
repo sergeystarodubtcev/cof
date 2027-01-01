@@ -3,10 +3,10 @@
   "id": "torrefacto",
   "platform": "bitrix+generic",
   "items": 560,
-  "seconds": 1322.5,
+  "seconds": 1020.0,
   "ok": true,
   "error": null,
-  "at": "2026-12-31T06:47:56+00:00"
+  "at": "2027-01-01T07:14:57+00:00"
  },
  "items": [
   {
@@ -113,11 +113,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 420.0,
-     "available": false
-    },
-    {
-     "weight_g": 100,
      "price": 1000.0,
      "available": false
     },
@@ -129,11 +124,6 @@
     {
      "weight_g": 500,
      "price": 3060.0,
-     "available": false
-    },
-    {
-     "weight_g": null,
-     "price": 420.0,
      "available": false
     },
     {
@@ -322,6 +312,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 300.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 730.0,
      "available": true
     },
@@ -333,6 +328,11 @@
     {
      "weight_g": 500,
      "price": 2210.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 300.0,
      "available": true
     },
     {
@@ -2228,6 +2228,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 350.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 820.0,
      "available": true
     },
@@ -2239,6 +2244,11 @@
     {
      "weight_g": 500,
      "price": 2520.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 350.0,
      "available": true
     },
     {
@@ -2275,6 +2285,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 350.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 850.0,
      "available": true
     },
@@ -2286,6 +2301,11 @@
     {
      "weight_g": 500,
      "price": 2590.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 350.0,
      "available": true
     },
     {
@@ -3909,11 +3929,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 360.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 860.0,
      "available": true
     },
@@ -3925,11 +3940,6 @@
     {
      "weight_g": 500,
      "price": 2620.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 360.0,
      "available": true
     },
     {
@@ -4016,6 +4026,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 570.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 1340.0,
      "available": true
     },
@@ -4027,6 +4042,11 @@
     {
      "weight_g": 500,
      "price": 4130.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 570.0,
      "available": true
     },
     {
@@ -9318,11 +9338,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 310.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 750.0,
      "available": true
     },
@@ -9334,11 +9349,6 @@
     {
      "weight_g": 500,
      "price": 2270.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 310.0,
      "available": true
     },
     {
@@ -9374,6 +9384,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 340.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 800.0,
      "available": true
     },
@@ -9385,6 +9400,11 @@
     {
      "weight_g": 500,
      "price": 2440.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 340.0,
      "available": true
     },
     {
@@ -10516,6 +10536,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 1050.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 2470.0,
      "available": true
     },
@@ -10527,6 +10552,11 @@
     {
      "weight_g": 500,
      "price": 7680.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 1050.0,
      "available": true
     },
     {
@@ -11376,11 +11406,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 440.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 1030.0,
      "available": true
     },
@@ -11392,11 +11417,6 @@
     {
      "weight_g": 500,
      "price": 3170.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 440.0,
      "available": true
     },
     {
@@ -11680,11 +11700,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 330.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 790.0,
      "available": true
     },
@@ -11696,11 +11711,6 @@
     {
      "weight_g": 500,
      "price": 2400.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 330.0,
      "available": true
     },
     {
@@ -11902,11 +11912,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 520.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 1230.0,
      "available": true
     },
@@ -11918,11 +11923,6 @@
     {
      "weight_g": 500,
      "price": 3770.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 520.0,
      "available": true
     },
     {
@@ -11986,11 +11986,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 390.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 930.0,
      "available": true
     },
@@ -12002,11 +11997,6 @@
     {
      "weight_g": 500,
      "price": 2830.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 390.0,
      "available": true
     },
     {
@@ -13411,6 +13401,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 320.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 760.0,
      "available": true
     },
@@ -13422,6 +13417,11 @@
     {
      "weight_g": 500,
      "price": 2310.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 320.0,
      "available": true
     },
     {
@@ -13892,6 +13892,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 340.0,
+     "available": true
+    },
+    {
+     "weight_g": 100,
      "price": 800.0,
      "available": true
     },
@@ -13903,6 +13908,11 @@
     {
      "weight_g": 500,
      "price": 2430.0,
+     "available": true
+    },
+    {
+     "weight_g": null,
+     "price": 340.0,
      "available": true
     },
     {
@@ -13982,11 +13992,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 340.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 820.0,
      "available": true
     },
@@ -13998,11 +14003,6 @@
     {
      "weight_g": 500,
      "price": 2480.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 340.0,
      "available": true
     },
     {
@@ -14372,11 +14372,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 390.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 920.0,
      "available": true
     },
@@ -14388,11 +14383,6 @@
     {
      "weight_g": 500,
      "price": 2800.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 390.0,
      "available": true
     },
     {
@@ -16363,11 +16353,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 500.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 1180.0,
      "available": true
     },
@@ -16379,11 +16364,6 @@
     {
      "weight_g": 500,
      "price": 3620.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 500.0,
      "available": true
     },
     {
@@ -16825,6 +16805,11 @@
    "variants": [
     {
      "weight_g": null,
+     "price": 580.0,
+     "available": false
+    },
+    {
+     "weight_g": 100,
      "price": 1360.0,
      "available": false
     },
@@ -16836,6 +16821,11 @@
     {
      "weight_g": 500,
      "price": 4200.0,
+     "available": false
+    },
+    {
+     "weight_g": null,
+     "price": 580.0,
      "available": false
     },
     {
@@ -16920,11 +16910,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 440.0,
-     "available": true
-    },
-    {
-     "weight_g": 100,
      "price": 1050.0,
      "available": true
     },
@@ -16936,11 +16921,6 @@
     {
      "weight_g": 500,
      "price": 3210.0,
-     "available": true
-    },
-    {
-     "weight_g": null,
-     "price": 440.0,
      "available": true
     },
     {
@@ -17162,11 +17142,6 @@
    "variants": [
     {
      "weight_g": null,
-     "price": 650.0,
-     "available": false
-    },
-    {
-     "weight_g": 100,
      "price": 1540.0,
      "available": false
     },
@@ -17178,11 +17153,6 @@
     {
      "weight_g": 500,
      "price": 4770.0,
-     "available": false
-    },
-    {
-     "weight_g": null,
-     "price": 650.0,
      "available": false
     },
     {

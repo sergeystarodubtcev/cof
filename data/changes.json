@@ -33735,5 +33735,96 @@
     "reason": "пропал с сайта"
    }
   ]
+ },
+ {
+  "at": "2027-01-01T07:18:20+00:00",
+  "added": [
+   {
+    "id": "d728fa6df491",
+    "roaster": "caffeinelab",
+    "name": "Гватемала Блю Аярза для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-101929441382-gvatemala-blyu-ayarza-dlya-filtra",
+    "back": true
+   }
+  ],
+  "removed": [
+   {
+    "id": "985e75311c16",
+    "roaster": "specialtyru",
+    "name": "Ботаника Руанда Мутетели, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-ruanda-muteteli-espresso-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "1c33875da7c6",
+    "roaster": "specialtyru",
+    "name": "Ботаника Уганда Ибанда, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-botanika-uganda-ibanda-espresso-200-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "c51ddf494905",
+    "roaster": "specialtyru",
+    "name": "Сварщица Екатерина Гондурас Танаири, фильтр, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-svarshchitsa-ekaterina-gonduras-tanairi-filtr-250-g/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "26ef02776c25",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Бурунди Рувубу Анаэробный, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-burundi-ruvubu-anaerobnyy-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "d186eb466888",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Розовая Гейша Монтеверде, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-rozovaya-geysha-monteverde-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "1528657d88e5",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Сидра Кебрадитас, фильтр, 100 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-sidra-kebraditas-filtr-100-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "cda53d1c94fd",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Колумбия Тайра, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-kolumbiya-tayra-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c5cf311ce32b",
+    "roaster": "specialtyru",
+    "name": "Тэйсти Кофе Эфиопия Татату 72 часа, эспрессо, 250 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-tatatu-72-chasa-espresso-250-g/",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f03933c9af6f",
+    "roaster": "specialtyru",
+    "name": "Юнат Бурунди Муйинга Бутихинда, эспрессо 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-burundi-muyinga-butikhinda-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "d9b9df389df6",
+    "roaster": "specialtyru",
+    "name": "Юнат Кения Руби Слоупс, эспрессо 250 гр.",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yunat-keniya-rubi-sloups-espresso-250-gr/",
+    "reason": "нет в наличии"
+   },
+   {
+    "id": "5a5d0a7ef09e",
+    "roaster": "specialtyru",
+    "name": "Янки Сиерра Эфиопия Иргачефф Арича, эспрессо, 200 г",
+    "url": "https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-yanki-sierra-efiopiya-irgacheff-espresso-200-gr/",
+    "reason": "нет в наличии"
+   }
+  ]
  }
 ]
