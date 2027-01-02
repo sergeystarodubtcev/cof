@@ -1,6 +1,6 @@
-# Обновление каталога 2027-01-01T07:18:20+00:00
+# Обновление каталога 2027-01-02T06:52:51+00:00
 
-Товаров: 1907, лотов у ≥2 обжарщиков: 148
+Товаров: 1844, лотов у ≥2 обжарщиков: 132
 
 ## Обжарщики
 
@@ -9,8 +9,8 @@
 | Tasty Coffee | generic | 92 | ok |
 | TAB | bitrix+generic | 0 | скрыт: данные устарели |
 | СОК — студия обжарки кофе | bitrix+generic | 47 | ok |
-| Триптих | tilda | 35 | ok |
-| Caffeine Lab | tilda | 36 | ok |
+| Триптих | tilda | 20 | ok |
+| Caffeine Lab | tilda | 23 | ok |
 | HQ! coffee | woocommerce+generic | 0 | нет данных |
 | KOF | unreachable | 0 | нет данных |
 | Roastberry | generic | 0 | нет данных |
@@ -25,19 +25,19 @@
 | Double B | tilda+generic | 0 | нет данных |
 | KANGA | generic | 153 | ok |
 | H2O | unreachable | 106 | старые данные |
-| Fauno Coffee | tilda | 36 | ok |
-| Stereo Coffee | tilda | 45 | ok |
+| Fauno Coffee | tilda | 31 | ok |
+| Stereo Coffee | tilda | 27 | ok |
 | Specialty.ru (собственная обжарка) | bitrix+generic | 269 | ok |
-| Bolshe Coffee Roasters | tilda | 57 | ok |
+| Bolshe Coffee Roasters | tilda | 47 | ok |
 | Zerno Coffee Roasters | tilda | 46 | ok |
 | Мануфактура Кофе | bitrix+generic | 0 | нет данных |
 | The Welder Catherine | bitrix+generic | 76 | ok |
 | Neva Coffee Roasters | bitrix+generic | 67 | ok |
-| Choose Coffee | tilda | 29 | ok |
+| Choose Coffee | unreachable | 29 | старые данные |
 | West 4 Coffee | generic | 22 | ok |
 | Lebo | tilda | 35 | ok |
 | QQ Coffee | generic | 0 | скрыт: данные устарели |
-| Botanica Coffee | tilda | 58 | ok |
+| Botanica Coffee | tilda | 56 | ok |
 | Знак Кофе | generic | 0 | нет данных |
 | Bernin | generic | 0 | нет данных |
 | Bittersweet | tilda | 6 | ok |
@@ -47,7 +47,7 @@
 | Mad Heads | generic | 13 | ok |
 | Кофе Сова | unreachable | 0 | нет данных |
 
-## Новые лоты (203)
+## Новые лоты (185)
 
 - **Bittersweet** — [ИНДОНЕЗИЯ СУМАТРА ГАЙО](https://bittersweet.coffee/kofe/tproduct/1732061791-612879786231-indoneziya-sumatra-gaio) — от 3023 ₽
 - **Bittersweet** — [КЕНИЯ КИАНГУНДО АА](https://bittersweet.coffee/kofe/tproduct/1732061791-691727433231-keniya-kiangundo-aa) — от 3273 ₽
@@ -56,13 +56,7 @@
 - **Bolshe Coffee Roasters** — [Не трогай, это на Новый Год](https://bolshecoffee.ru/coffee/tproduct/512384010-587778863973-ne-trogai-eto-na-novii-god) — от 232 ₽
 - **Caffeine Lab** — [Руанда Килимби хани для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-532782576747-ruanda-kilimbi-hani-dlya-filtra) — от 955 ₽
 - **Fauno Coffee** — [Colombia Felipe Arcila](https://fauno.coffee/catalog/colombia-felipe-arcila) — от 1365 ₽
-- **Fauno Coffee** — [Сальвадор Салаверрия](https://fauno.coffee/catalog/el-salvador-salaverria) — от 1677 ₽
 - **Fauno Coffee** — [Эфиопия Бомбе](https://fauno.coffee/catalog/ethiopia-bombe) — от 1417 ₽
-- **H2O** — [Основа Cream Latte Вишня Амарена-рикотта-какао](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_vishnya_amarena_rikotta_kakao_0_5kg/) — от 1000 ₽
-- **H2O** — [Основа Cream Latte Каштановый монбан](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_kashtanovyy_monban_0_5kg/) — от 1000 ₽
-- **H2O** — [Основа Cream Latte Сбитень с медом и девятью специями](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_sbiten_s_medom_i_devyatyu_spetsiyami_0_5kg/) — от 1000 ₽
-- **H2O** — [Основа Cream Latte Черемуховый торт](https://h2ocompany.ru/catalog/vkusoaromaticheskaya_smes_cream_latte_cheremukhovyy_tort_0_5kg/) — от 1000 ₽
-- **H2O** — [Френч-Пресс](https://h2ocompany.ru/catalog/french_press_morion_600_ml/) — от 1050 ₽
 - **KANGA** — [Ангола Кибала](https://www.kanga.ru/catalog/filter/angola-kibala-250g/) — от 744 ₽
 - **KANGA** — [Бленд Блюберри Пай 1 кг](https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-1kg/) — от 3326 ₽
 - **KANGA** — [Бленд Блюберри Пай 250 г](https://www.kanga.ru/catalog/espresso/blend-blyuberri-pay-250g/) — от 880 ₽
@@ -205,13 +199,6 @@
 - **Specialty.ru (собственная обжарка)** — [Субмарина Сальвадор Перископ Санта Тереза, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-salvador-periskop-santa-tereza-espresso-200-g/) — от 1000 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Сидамо Айла Бомбе, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-ayla-bombe-filtr-200-g/) — от 1000 ₽
 - **Specialty.ru (собственная обжарка)** — [Субмарина Эфиопия Сидамо Декаф, эспрессо, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-submarina-efiopiya-sidamo-dekaf-espresso-200-g/) — от 1065 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Индонезия Ачех Ату Линтанг, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-indoneziya-achekh-atu-lintang-filtr-200-g/) — от 1079 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Кения Кириньяга Барагви, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-keniya-kirinyaga-baragvi-filtr-200-g/) — от 1065 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Коста-Рика Центральная долина Ансоу, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-kosta-rika-tsentralnaya-dolina-ansou-filtr-200-g/) — от 980 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Танзания Сонгве Нсога, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-tanzaniya-songve-nsoga-filtr-200-g/) — от 865 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Эфиопия Иргачеффе Идидо, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-efiopiya-irgacheffe-idido-filtr-200-g/) — от 1100 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Эфиопия Йемасера Thank you, little goat! (с платком), фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-efiopiya-yemasera-thank-you-little-goat-s-platkom-filtr-200-g/) — от 1770 ₽
-- **Specialty.ru (собственная обжарка)** — [Триптих Эфиопия Оромия Йемасера, фильтр, 200 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-triptikh-efiopiya-oromiya-yemasera-filtr-200-g/) — от 925 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Бурунди Матситси Анаэробный, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-burundi-matsitsi-anaerobnyy-filtr-250-g/) — от 1075 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Индонезия Суматра Жасмин Каро, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-indoneziya-sumatra-zhasmin-karo-filtr-250-g/) — от 1190 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Кения Кириаини, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-keniya-kiriaini-espresso-250-g/) — от 1099 ₽
@@ -231,11 +218,7 @@
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Эфиопия Гуджи, эспрессо, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-gudzhi-espresso-250-g/) — от 890 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Эфиопия Мукера 200 часов, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-mukera-200-chasov-filtr-250-g/) — от 1195 ₽
 - **Specialty.ru (собственная обжарка)** — [Тэйсти Кофе Эфиопия Челчеле, фильтр, 250 г](https://specialty.ru/coffee/kofe-v-zyernakh-i-molotyy/kofe-teysti-kofe-efiopiya-chelchele-filtr-250-g/) — от 1120 ₽
-- **Stereo Coffee** — [Смесь "2 Арабики Классическа"](https://stereo.coffee/shop/tproduct/592281615-910476508477-smes-2-arabiki-klassicheska) — от 450 ₽
 - **Tasty Coffee** — [Гватемала SL28 Санта-Ана](https://shop.tastycoffee.ru/coffee/guatemala-sl28-santa-ana) — от 1079 ₽
-- **Tasty Coffee** — [Гватемала Ла Эсмеральда](https://shop.tastycoffee.ru/coffee/espresso-guatemala-la-esmeralda) — от 1099 ₽
-- **Tasty Coffee** — [Гватемала Эль Сол](https://shop.tastycoffee.ru/coffee/guatemala-el-sol) — от 1129 ₽
-- **Tasty Coffee** — [Кения Ичамара](https://shop.tastycoffee.ru/coffee/espresso-kenya-ichamara) — от 1079 ₽
 - **Tasty Coffee** — [Колумбия Папайо Кебрадитас](https://shop.tastycoffee.ru/coffee/colombia-papayo-quebraditas) — от 1619 ₽
 - **Tasty Coffee** — [Руанда Ругали](https://shop.tastycoffee.ru/coffee/rwanda-rugali-2026) — от 859 ₽
 - **Torrefacto** — [Эфиопия Конга
@@ -250,18 +233,71 @@
 - **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-jan-bosko-batch-bryu) — от 706 ₽
 - **West 4 Coffee** — [Каталог](https://west4.coffee/kofe/skidki/ruanda-nyamashike-hills) — от 809 ₽
 - **Yankee Sierra** — [Ethiopia Chelechele](https://yankeesierra.ru/catalog/espresso/Ethiopia-Chelechele) — от 790 ₽
+- **Yankee Sierra** — [Kenya Mount](https://yankeesierra.ru/catalog/filter/Kenya-Mount) — от 990 ₽
+- **Yankee Sierra** — [Rwanda Kilimbi Honey](https://yankeesierra.ru/catalog/filter/Rwanda-Kilimbi-Honey) — от 1150 ₽
 
-## Изменения этой проверки: +1 / −11
+## Изменения этой проверки: +0 / −63
 
-- ➕ **Caffeine Lab** — [Гватемала Блю Аярза для фильтра](https://caffeinelab.ru/coffee/filter/tproduct/835664773-101929441382-gvatemala-blyu-ayarza-dlya-filtra) (снова в продаже)
-- ➖ **Specialty.ru (собственная обжарка)** — Ботаника Руанда Мутетели, эспрессо, 200 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Ботаника Уганда Ибанда, эспрессо, 200 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Сварщица Екатерина Гондурас Танаири, фильтр, 250 г (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Бурунди Рувубу Анаэробный, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Колумбия Розовая Гейша Монтеверде, фильтр, 100 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Колумбия Сидра Кебрадитас, фильтр, 100 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Колумбия Тайра, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Тэйсти Кофе Эфиопия Татату 72 часа, эспрессо, 250 г (пропал с сайта)
-- ➖ **Specialty.ru (собственная обжарка)** — Юнат Бурунди Муйинга Бутихинда, эспрессо 250 гр. (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Юнат Кения Руби Слоупс, эспрессо 250 гр. (нет в наличии)
-- ➖ **Specialty.ru (собственная обжарка)** — Янки Сиерра Эфиопия Иргачефф Арича, эспрессо, 200 г (нет в наличии)
+- ➖ **Bolshe Coffee Roasters** — Бразилия Коликоли (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Декаф (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Жидкость для очистки молочных систем (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Особый лот Колумбия Сидра (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Особый лот Эфиопия Демби (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Порошок для очистки от кофейных масел (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Свеча из натурального пчелиного воска (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Сервер стеклянный (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Фильтры Hario VCF-02-100W белые (пропал с сайта)
+- ➖ **Bolshe Coffee Roasters** — Эфиопия Дара (пропал с сайта)
+- ➖ **Botanica Coffee** — Средство для мойки мол. системы (пропал с сайта)
+- ➖ **Botanica Coffee** — Френч-пресс Timemore (пропал с сайта)
+- ➖ **Caffeine Lab** — Бразилия Суль-ди-Минас (пропал с сайта)
+- ➖ **Caffeine Lab** — Гватемала Блю Аярза для эспрессо (пропал с сайта)
+- ➖ **Caffeine Lab** — Гватемала Л15 Пампохила для фильтра (пропал с сайта)
+- ➖ **Caffeine Lab** — Гондурас SHG для эспрессо (пропал с сайта)
+- ➖ **Caffeine Lab** — Гондурас SHG для эспрессо (пропал с сайта)
+- ➖ **Caffeine Lab** — Кения АА Гичерори под фильтр (пропал с сайта)
+- ➖ **Caffeine Lab** — Кения АА под фильтр (пропал с сайта)
+- ➖ **Caffeine Lab** — Кения АА под эспрессо (пропал с сайта)
+- ➖ **Caffeine Lab** — Кения АБ Каримикуи под фильтр (пропал с сайта)
+- ➖ **Caffeine Lab** — Китай Тяньюй для фильтра (пропал с сайта)
+- ➖ **Caffeine Lab** — Коста-Рика Ла Пантера для эспрессо (пропал с сайта)
+- ➖ **Caffeine Lab** — Мексика Ки-Соя Декаф для фильтра (пропал с сайта)
+- ➖ **Caffeine Lab** — Эфиопия Сидамо для эспрессо (пропал с сайта)
+- ➖ **Fauno Coffee** — Ecuanya Filtro Blend (пропал с сайта)
+- ➖ **Fauno Coffee** — Ethimen Filtro Blend (пропал с сайта)
+- ➖ **Fauno Coffee** — Ethiopia Sidama (пропал с сайта)
+- ➖ **Fauno Coffee** — Kenya Gichataini C (пропал с сайта)
+- ➖ **Fauno Coffee** — Сальвадор Салаверрия (пропал с сайта)
+- ➖ **Stereo Coffee** — Бразилия Камосин (пропал с сайта)
+- ➖ **Stereo Coffee** — Бразилия Можиана (пропал с сайта)
+- ➖ **Stereo Coffee** — Бразилия Санта Иннес (пропал с сайта)
+- ➖ **Stereo Coffee** — Гватемала ДЭКАФ (пропал с сайта)
+- ➖ **Stereo Coffee** — Индонезия Суматра Керинчи Нат (пропал с сайта)
+- ➖ **Stereo Coffee** — Индонезия Суматра Керинчи хани (пропал с сайта)
+- ➖ **Stereo Coffee** — Какао Бобы 100гр (пропал с сайта)
+- ➖ **Stereo Coffee** — Кения AB Центральная Провинция (пропал с сайта)
+- ➖ **Stereo Coffee** — Кения Киагундо АА (пропал с сайта)
+- ➖ **Stereo Coffee** — Колумбия Карамбола (пропал с сайта)
+- ➖ **Stereo Coffee** — Перу Монтеверде (пропал с сайта)
+- ➖ **Stereo Coffee** — Смесь "2 Арабики Классическа" (пропал с сайта)
+- ➖ **Stereo Coffee** — Смесь "2 Арабики Крепкая" (пропал с сайта)
+- ➖ **Stereo Coffee** — Смесь "2 Арабики Мягкая" (пропал с сайта)
+- ➖ **Stereo Coffee** — Смесь Арабики Италия (пропал с сайта)
+- ➖ **Stereo Coffee** — Смесь Терраса (пропал с сайта)
+- ➖ **Stereo Coffee** — Эфиопия Вури (пропал с сайта)
+- ➖ **Stereo Coffee** — Эфиопия Готити гр.1 (пропал с сайта)
+- ➖ **Триптих** — Бразилия Госто (пропал с сайта)
+- ➖ **Триптих** — Гватемала Ла Лагуна (пропал с сайта)
+- ➖ **Триптих** — Гондурас Ла Валентина (пропал с сайта)
+- ➖ **Триптих** — Индонезия Манделинг (пропал с сайта)
+- ➖ **Триптих** — Йемен Аль Хайма (пропал с сайта)
+- ➖ **Триптих** — Кения Гичерори (пропал с сайта)
+- ➖ **Триптих** — Колумбия Карлос Плаза (пропал с сайта)
+- ➖ **Триптих** — Колумбия Перископ Лот 1 (пропал с сайта)
+- ➖ **Триптих** — Колумбия Перископ Лот 2 (пропал с сайта)
+- ➖ **Триптих** — Руанда Гашару (пропал с сайта)
+- ➖ **Триптих** — Танзания Мбилиндино (пропал с сайта)
+- ➖ **Триптих** — Триптих недели (пропал с сайта)
+- ➖ **Триптих** — Эфиопия Гуджи (пропал с сайта)
+- ➖ **Триптих** — Эфиопия Дара (пропал с сайта)
+- ➖ **Триптих** — Эфиопия Идидо (пропал с сайта)

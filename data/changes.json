@@ -33826,5 +33826,452 @@
     "reason": "нет в наличии"
    }
   ]
+ },
+ {
+  "at": "2027-01-02T06:52:51+00:00",
+  "added": [],
+  "removed": [
+   {
+    "id": "0f4d4e323df4",
+    "roaster": "bolshe",
+    "name": "Бразилия Коликоли",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-185577874171-braziliya-kolikoli",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "bc1d47551010",
+    "roaster": "bolshe",
+    "name": "Декаф",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512429115-750635329783-dekaf",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5c80fe9389f6",
+    "roaster": "bolshe",
+    "name": "Жидкость для очистки молочных систем",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/1874321531-463978764272-zhidkost-dlya-ochistki-molochnih-sistem",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a6648b560ef0",
+    "roaster": "bolshe",
+    "name": "Особый лот Колумбия Сидра",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-726905513472-osobii-lot-kolumbiya-sidra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7b8a8d8b5f6a",
+    "roaster": "bolshe",
+    "name": "Особый лот Эфиопия Демби",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-560875416893-osobii-lot-efiopiya-dembi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "55bd1962a3f2",
+    "roaster": "bolshe",
+    "name": "Порошок для очистки от кофейных масел",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/1874321531-963620174522-poroshok-dlya-ochistki-ot-kofeinih-masel",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "d8f4ade9c931",
+    "roaster": "bolshe",
+    "name": "Свеча из натурального пчелиного воска",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/477792610-660371429343-svecha-iz-naturalnogo-pchelinogo-voska",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3d52f19c0af0",
+    "roaster": "bolshe",
+    "name": "Сервер стеклянный",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/477792449-363940847822-server-steklyannii",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "719c40dc03fe",
+    "roaster": "bolshe",
+    "name": "Фильтры Hario VCF-02-100W белые",
+    "url": "https://bolshecoffee.ru/gadgets/tproduct/477792449-602970607181-filtri-hario-vcf-02-100w-belie",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5a316333a238",
+    "roaster": "bolshe",
+    "name": "Эфиопия Дара",
+    "url": "https://bolshecoffee.ru/coffee/tproduct/512384010-711203908961-efiopiya-dara",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c5d759e1a4cf",
+    "roaster": "botanica",
+    "name": "Средство для мойки мол. системы",
+    "url": "https://botanicacoffee.ru/tproduct/1-284698339291-sredstvo-dlya-moiki-mol-sistemi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "55c4c8d1d045",
+    "roaster": "botanica",
+    "name": "Френч-пресс Timemore",
+    "url": "https://botanicacoffee.ru/tproduct/1-754685212001-french-press-timemore",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "500b0c029f37",
+    "roaster": "caffeinelab",
+    "name": "Бразилия Суль-ди-Минас",
+    "url": "https://caffeinelab.ru/order-opt-online/tproduct/346641889-195164818401-braziliya-sul-di-minas",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2d1a82063811",
+    "roaster": "caffeinelab",
+    "name": "Гватемала Блю Аярза для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-687928832941-gvatemala-blyu-ayarza-dlya-espresso",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "68f45bd47074",
+    "roaster": "caffeinelab",
+    "name": "Гватемала Л15 Пампохила для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-908509695883-gvatemala-l15-pampohila-dlya-filtra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "7749bb110b31",
+    "roaster": "caffeinelab",
+    "name": "Гондурас SHG для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-154533572981-gonduras-shg-dlya-espresso",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "29db2671cb51",
+    "roaster": "caffeinelab",
+    "name": "Гондурас SHG для эспрессо",
+    "url": "https://caffeinelab.ru/order-opt-online/tproduct/346641889-873903533601-gonduras-shg-dlya-espresso",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f41b11847015",
+    "roaster": "caffeinelab",
+    "name": "Кения АА Гичерори под фильтр",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-634806168333-keniya-aa-gicherori-pod-filtr",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3374767584ac",
+    "roaster": "caffeinelab",
+    "name": "Кения АА под фильтр",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-838372907062-keniya-aa-pod-filtr",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "fd3cab82e673",
+    "roaster": "caffeinelab",
+    "name": "Кения АА под эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-448947635282-keniya-aa-pod-espresso",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "91cfb2d931b4",
+    "roaster": "caffeinelab",
+    "name": "Кения АБ Каримикуи под фильтр",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-332729255863-keniya-ab-karimikui-pod-filtr",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "99373c722e6a",
+    "roaster": "caffeinelab",
+    "name": "Китай Тяньюй для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-647475887753-kitai-tyanyui-dlya-filtra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3ab8ef4c237d",
+    "roaster": "caffeinelab",
+    "name": "Коста-Рика Ла Пантера для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-726633056547-kosta-rika-la-pantera-dlya-espresso",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "faf98a6dc8b0",
+    "roaster": "caffeinelab",
+    "name": "Мексика Ки-Соя Декаф для фильтра",
+    "url": "https://caffeinelab.ru/coffee/filter/tproduct/835664773-269681479273-meksika-ki-soya-dekaf-dlya-filtra",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c7c3c77ad40c",
+    "roaster": "caffeinelab",
+    "name": "Эфиопия Сидамо для эспрессо",
+    "url": "https://caffeinelab.ru/coffee/espresso/tproduct/834531917-197534986902-efiopiya-sidamo-dlya-espresso",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "f5510dfc33f5",
+    "roaster": "fauno",
+    "name": "Ecuanya Filtro Blend",
+    "url": "https://fauno.coffee/catalog/ecuanya-filtro-blend",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "dfbeb341e900",
+    "roaster": "fauno",
+    "name": "Ethimen Filtro Blend",
+    "url": "https://fauno.coffee/catalog/ethimen-filtro-blend",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0ae4cc41b5c3",
+    "roaster": "fauno",
+    "name": "Ethiopia Sidama",
+    "url": "https://fauno.coffee/catalog/ethiopia-sidama",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "fff1bb0c8076",
+    "roaster": "fauno",
+    "name": "Kenya Gichataini C",
+    "url": "https://fauno.coffee/catalog/kenya-gichataini-c",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "3683226abc8e",
+    "roaster": "fauno",
+    "name": "Сальвадор Салаверрия",
+    "url": "https://fauno.coffee/catalog/el-salvador-salaverria",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "62a13d75a3e0",
+    "roaster": "stereo",
+    "name": "Бразилия Камосин",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-836435711272-braziliya-camocim-biodynamic",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "e64e84001b52",
+    "roaster": "stereo",
+    "name": "Бразилия Можиана",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-833409828782-braziliya-mozhiana",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "899e19fe3665",
+    "roaster": "stereo",
+    "name": "Бразилия Санта Иннес",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-369157346602-braziliya-santa-innes",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "2c8fdf8ac9a6",
+    "roaster": "stereo",
+    "name": "Гватемала ДЭКАФ",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-126227537862-gvatemala-dekaf",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0ce094b30c05",
+    "roaster": "stereo",
+    "name": "Индонезия Суматра Керинчи Нат",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-659366385841-indoneziya-sumatra-kerinchi-nat",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c31072f145d8",
+    "roaster": "stereo",
+    "name": "Индонезия Суматра Керинчи хани",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-267064586511-indoneziya-sumatra-kerinchi-hani",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "71e65b0c62ad",
+    "roaster": "stereo",
+    "name": "Какао Бобы 100гр",
+    "url": "https://stereo.coffee/shop/tproduct/575354283-317726320713-kakao-bobi-100gr",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8ae583da7cdc",
+    "roaster": "stereo",
+    "name": "Кения AB Центральная Провинция",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-952217617012-keniya-ab-tsentralnaya-provintsiya",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c24335979951",
+    "roaster": "stereo",
+    "name": "Кения Киагундо АА",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-518317428093-keniya-kiagundo-aa",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "b43d276737c6",
+    "roaster": "stereo",
+    "name": "Колумбия Карамбола",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-731774738282-kolumbiya-karambola",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "139bb4a824f8",
+    "roaster": "stereo",
+    "name": "Перу Монтеверде",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-836228605712-peru-monteverde",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9ca1fab2eb66",
+    "roaster": "stereo",
+    "name": "Смесь \"2 Арабики Классическа\"",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-910476508477-smes-2-arabiki-klassicheska",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0f1f787f3ede",
+    "roaster": "stereo",
+    "name": "Смесь \"2 Арабики Крепкая\"",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-973298372992-smes-2-arabiki-krepkaya",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "1797f19d2ad8",
+    "roaster": "stereo",
+    "name": "Смесь \"2 Арабики Мягкая\"",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-546217508911-smes-2-arabiki-myagkaya",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "222cf4a60db0",
+    "roaster": "stereo",
+    "name": "Смесь Арабики Италия",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-636215636552-smes-arabiki-italiya",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9081887b70e2",
+    "roaster": "stereo",
+    "name": "Смесь Терраса",
+    "url": "https://stereo.coffee/shop/tproduct/586174496-180880672332-smes-terrasa",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "372ef0a836a3",
+    "roaster": "stereo",
+    "name": "Эфиопия Вури",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-999500105092-efiopiya-vuri",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "936a81cc8c58",
+    "roaster": "stereo",
+    "name": "Эфиопия Готити гр.1",
+    "url": "https://stereo.coffee/shop/tproduct/592281615-431046493643-efiopiya-gotiti-gr1",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0abdb9089b43",
+    "roaster": "triptych",
+    "name": "Бразилия Госто",
+    "url": "https://triptychcoffee.com/espresso/tproduct/167871795463-braziliya-gosto",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5ea8cd81ef82",
+    "roaster": "triptych",
+    "name": "Гватемала Ла Лагуна",
+    "url": "https://triptychcoffee.com/filter/tproduct/168181105983-gvatemala-la-laguna",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "c4e903ff55da",
+    "roaster": "triptych",
+    "name": "Гондурас Ла Валентина",
+    "url": "https://triptychcoffee.com/espresso/tproduct/573559783633-gonduras-la-valentina",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "a70ab93e8ab3",
+    "roaster": "triptych",
+    "name": "Индонезия Манделинг",
+    "url": "https://triptychcoffee.com/filter/tproduct/834592373493-indoneziya-mandeling",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "9143dd56ba47",
+    "roaster": "triptych",
+    "name": "Йемен Аль Хайма",
+    "url": "https://triptychcoffee.com/perfectionism/tproduct/333540958543-iemen-al-haima",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "086a6de2c799",
+    "roaster": "triptych",
+    "name": "Кения Гичерори",
+    "url": "https://triptychcoffee.com/filter/tproduct/689544076993-keniya-gicherori",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "4b09df5e47be",
+    "roaster": "triptych",
+    "name": "Колумбия Карлос Плаза",
+    "url": "https://triptychcoffee.com/filter/tproduct/253587430853-kolumbiya-karlos-plaza",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "279c9ffc270b",
+    "roaster": "triptych",
+    "name": "Колумбия Перископ Лот 1",
+    "url": "https://triptychcoffee.com/filter/tproduct/391482519203-kolumbiya-periskop-lot-1",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "47558068b370",
+    "roaster": "triptych",
+    "name": "Колумбия Перископ Лот 2",
+    "url": "https://triptychcoffee.com/filter/tproduct/918976287313-kolumbiya-periskop-lot-2",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "5432dbcb3bc7",
+    "roaster": "triptych",
+    "name": "Руанда Гашару",
+    "url": "https://triptychcoffee.com/filter/tproduct/159685644103-ruanda-gasharu",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "6db8f3bf411b",
+    "roaster": "triptych",
+    "name": "Танзания Мбилиндино",
+    "url": "https://triptychcoffee.com/filter/tproduct/452735452403-tanzaniya-mbilindino",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "63b8b4e5cf88",
+    "roaster": "triptych",
+    "name": "Триптих недели",
+    "url": "https://triptychcoffee.com/triptych-week/tproduct/165147049203-triptih-nedeli",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "0aa9ca7e2fae",
+    "roaster": "triptych",
+    "name": "Эфиопия Гуджи",
+    "url": "https://triptychcoffee.com/espresso/tproduct/299322650093-efiopiya-gudzhi",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "763031b4d13e",
+    "roaster": "triptych",
+    "name": "Эфиопия Дара",
+    "url": "https://triptychcoffee.com/espresso/tproduct/330990616933-efiopiya-dara",
+    "reason": "пропал с сайта"
+   },
+   {
+    "id": "8ee275cdbd55",
+    "roaster": "triptych",
+    "name": "Эфиопия Идидо",
+    "url": "https://triptychcoffee.com/filter/tproduct/385842597583-efiopiya-idido",
+    "reason": "пропал с сайта"
+   }
+  ]
  }
 ]

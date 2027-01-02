@@ -3,10 +3,10 @@
   "id": "neva",
   "platform": "bitrix+generic",
   "items": 111,
-  "seconds": 1139.3,
+  "seconds": 1711.5,
   "ok": true,
   "error": null,
-  "at": "2027-01-01T07:18:20+00:00"
+  "at": "2027-01-02T06:52:51+00:00"
  },
  "items": [
   {
@@ -2959,23 +2959,6 @@
    ]
   },
   {
-   "url": "https://nevacoffee.ru/catalog/coffee/regular/",
-   "name": "Regular 250 гр.",
-   "description": "",
-   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/920/2000_2000_140cd750bba9870f18aada2478b24840a/xxjb6m2al4zb5e9vkmxlfozswokxgf93.webp",
-   "category": "",
-   "specs": {},
-   "gallery": [],
-   "available": true,
-   "variants": [
-    {
-     "weight_g": 250,
-     "price": 573.0,
-     "available": true
-    }
-   ]
-  },
-  {
    "url": "https://nevacoffee.ru/catalog/coffee/aziatskoe-nikhao/",
    "name": "Азиатское Нихао 200гр",
    "description": "",
@@ -2988,6 +2971,23 @@
     {
      "weight_g": 200,
      "price": 528.0,
+     "available": true
+    }
+   ]
+  },
+  {
+   "url": "https://nevacoffee.ru/catalog/coffee/regular/",
+   "name": "Regular 250 гр.",
+   "description": "",
+   "image": "https://nevacoffee.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/920/2000_2000_140cd750bba9870f18aada2478b24840a/xxjb6m2al4zb5e9vkmxlfozswokxgf93.webp",
+   "category": "",
+   "specs": {},
+   "gallery": [],
+   "available": true,
+   "variants": [
+    {
+     "weight_g": 250,
+     "price": 573.0,
      "available": true
     }
    ]

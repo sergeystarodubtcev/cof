@@ -3,10 +3,10 @@
   "id": "tasty",
   "platform": "generic",
   "items": 461,
-  "seconds": 675.5,
+  "seconds": 981.3,
   "ok": true,
   "error": null,
-  "at": "2027-01-01T07:09:13+00:00"
+  "at": "2027-01-02T06:38:54+00:00"
  },
  "items": [
   {
@@ -2305,7 +2305,7 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 999.0,
+     "price": 1049.0,
      "available": true
     }
    ]
@@ -2324,7 +2324,7 @@
    "variants": [
     {
      "weight_g": 250,
-     "price": 969.0,
+     "price": 999.0,
      "available": true
     }
    ]
